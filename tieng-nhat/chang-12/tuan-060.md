@@ -45,7 +45,7 @@ Thứ Hai. Chị Sato đi ngang phòng họp thấy cửa sổ mở toang. Trong
 - **リン:** わたしじゃありません。風が <ruby>強<rt>つよ</rt></ruby>いので、<ruby>開<rt>あ</rt></ruby>いたんだと 思います。
 - **佐藤さん:** じゃあ、<ruby>閉<rt>し</rt></ruby>めてください。
 - **リン:** はい。……<ruby>閉<rt>し</rt></ruby>めても、すぐ <ruby>開<rt>あ</rt></ruby>きます。ちゃんと <ruby>閉<rt>し</rt></ruby>まりません。
-- **佐藤さん:** あ、下の 部品が 外れていますね。<ruby>業者<rt>ぎょうしゃ</rt></ruby>に 言いましょう。
+- **佐藤さん:** あ、<ruby>下<rt>した</rt></ruby>の 部品が <ruby>外<rt>はず</rt></ruby>れていますね。<ruby>業者<rt>ぎょうしゃ</rt></ruby>に 言いましょう。
 - **リン:** 佐藤さん、プロジェクターの ケーブルも 外れています。
 - **佐藤さん:** それも 風ですか。
 - **リン:** ……いえ、それは <ruby>掃除<rt>そうじ</rt></ruby>の とき、わたしが 外しました。すみません。
@@ -228,15 +228,15 @@ Thứ Ba. Linh đang xếp tài liệu trong phòng họp thì đụng đổ c�
 | ドアが <ruby>開<rt>あ</rt></ruby>く | ドアを <ruby>開<rt>あ</rt></ruby>ける |
 | ドアが <ruby>閉<rt>し</rt></ruby>まる | ドアを <ruby>閉<rt>し</rt></ruby>める |
 | 電気が つく | 電気を つける |
-| 電気が 消える | 電気を 消す |
+| 電気が <ruby>消<rt>き</rt></ruby>える | 電気を <ruby>消<rt>け</rt></ruby>す |
 | 車が 止まる | 車を 止める |
 | パソコンが <ruby>壊<rt>こわ</rt></ruby>れる | パソコンを <ruby>壊<rt>こわ</rt></ruby>す |
 | コップが 落ちる | コップを 落とす |
 | 服が <ruby>汚<rt>よご</rt></ruby>れる | 服を <ruby>汚<rt>よご</rt></ruby>す |
-| <ruby>紙<rt>かみ</rt></ruby>が 入る | <ruby>紙<rt>かみ</rt></ruby>を 入れる |
+| <ruby>紙<rt>かみ</rt></ruby>が <ruby>入<rt>はい</rt></ruby>る | <ruby>紙<rt>かみ</rt></ruby>を <ruby>入<rt>い</rt></ruby>れる |
 | 服が <ruby>乾<rt>かわ</rt></ruby>く | 服を <ruby>乾<rt>かわ</rt></ruby>かす |
 
-Mẹo: đuôi **す** là phía có người làm (消す, <ruby>壊<rt>こわ</rt></ruby>す, 落とす, <ruby>汚<rt>よご</rt></ruby>す, <ruby>乾<rt>かわ</rt></ruby>かす, ぬらす). Đuôi **れる** phần lớn là phía tự nó (<ruby>壊<rt>こわ</rt></ruby>れる, <ruby>汚<rt>よご</rt></ruby>れる, ぬれる, 外れる); 入れる thì ngược lại, phải nhớ riêng.
+Mẹo: đuôi **す** là phía có người làm (消す, <ruby>壊<rt>こわ</rt></ruby>す, 落とす, <ruby>汚<rt>よご</rt></ruby>す, <ruby>乾<rt>かわ</rt></ruby>かす, ぬらす). Đuôi **れる** phần lớn là phía tự nó (<ruby>壊<rt>こわ</rt></ruby>れる, <ruby>汚<rt>よご</rt></ruby>れる, ぬれる, <ruby>外<rt>はず</rt></ruby>れる); 入れる thì ngược lại, phải nhớ riêng.
 
 ### 4. Luyện sâu (8 phút)
 
@@ -325,12 +325,12 @@ Thứ Tư. Linh đi vào phòng họp định chuẩn bị, nhưng thấy mọi 
 
 - **リン:** 田中さん、<ruby>壁<rt>かべ</rt></ruby>に ポスターが <ruby>貼<rt>は</rt></ruby>ってありますね。
 - **田中さん:** ええ、朝、<ruby>貼<rt>は</rt></ruby>っておきました。
-- **リン:** <ruby>棚<rt>たな</rt></ruby>の 上に 花も <ruby>飾<rt>かざ</rt></ruby>ってあります。これも 田中さんですか。
-- **田中さん:** いえ、花は 佐藤さんです。<ruby>窓<rt>まど</rt></ruby>の 外の 木も、佐藤さんが <ruby>植<rt>う</rt></ruby>えたんですよ。
-- **リン:** <ruby>床<rt>ゆか</rt></ruby>も きれいに してあります。わたしは 何を したら いいですか。
+- **リン:** <ruby>棚<rt>たな</rt></ruby>の <ruby>上<rt>うえ</rt></ruby>に 花も <ruby>飾<rt>かざ</rt></ruby>ってあります。これも 田中さんですか。
+- **田中さん:** いえ、花は 佐藤さんです。<ruby>窓<rt>まど</rt></ruby>の <ruby>外<rt>そと</rt></ruby>の 木も、佐藤さんが <ruby>植<rt>う</rt></ruby>えたんですよ。
+- **リン:** <ruby>床<rt>ゆか</rt></ruby>も きれいに してあります。わたしは <ruby>何<rt>なに</rt></ruby>を したら いいですか。
 - **田中さん:** <ruby>奥<rt>おく</rt></ruby>（phía trong）の ドアを 見てください。<ruby>鍵<rt>かぎ</rt></ruby>が <ruby>掛<rt>か</rt></ruby>かっていますか。
 - **リン:** いいえ、<ruby>開<rt>あ</rt></ruby>いています。
-- **田中さん:** じゃあ、<ruby>鍵<rt>かぎ</rt></ruby>を <ruby>掛<rt>か</rt></ruby>けてください。お<ruby>客様<rt>きゃくさま</rt></ruby>が <ruby>間違<rt>まちが</rt></ruby>えて 入りますから。
+- **田中さん:** じゃあ、<ruby>鍵<rt>かぎ</rt></ruby>を <ruby>掛<rt>か</rt></ruby>けてください。お<ruby>客様<rt>きゃくさま</rt></ruby>が <ruby>間違<rt>まちが</rt></ruby>えて <ruby>入<rt>はい</rt></ruby>りますから。
 
 **Hỏi:** (1) Ai dán áp phích? (2) Việc còn lại cho Linh là gì?
 
@@ -452,7 +452,7 @@ Thứ Năm. Anh Tanaka cần pin cho điều khiển. Đồ dùng chung do Linh 
 
 - **田中さん:** リンさん、<ruby>予備<rt>よび</rt></ruby>の 電池は どこですか。
 - **リン:** <ruby>備品<rt>びひん</rt></ruby>の <ruby>棚<rt>たな</rt></ruby>に しまってあります。ふたに「電池」と 書いてある <ruby>箱<rt>はこ</rt></ruby>です。
-- **田中さん:** ふたは <ruby>開<rt>あ</rt></ruby>いていますが、中は <ruby>空<rt>から</rt></ruby>（trống）ですよ。
+- **田中さん:** ふたは <ruby>開<rt>あ</rt></ruby>いていますが、<ruby>中<rt>なか</rt></ruby>は <ruby>空<rt>から</rt></ruby>（trống）ですよ。
 - **リン:** え？じゃあ、<ruby>隅<rt>すみ</rt></ruby>の <ruby>箱<rt>はこ</rt></ruby>は？
 - **田中さん:** ありました！……あ。先週、わたしが 使って、<ruby>元<rt>もと</rt></ruby>の <ruby>場所<rt>ばしょ</rt></ruby>に <ruby>戻<rt>もど</rt></ruby>すのを <ruby>忘<rt>わす</rt></ruby>れました。すみません。
 - **リン:** いえ、<ruby>大丈夫<rt>だいじょうぶ</rt></ruby>です。「使ったら、<ruby>戻<rt>もど</rt></ruby>してください」と 書いて、<ruby>棚<rt>たな</rt></ruby>に <ruby>貼<rt>は</rt></ruby>っておきますね。
@@ -506,7 +506,7 @@ Cùng một cửa đang mở, hai cách nói:
 
 **Bạn thấy gì giống nhau?** Cả hai đều tả cái đang thấy. Câu nào ngầm có người?
 
-Vì vậy, muốn báo sự cố thì dùng ています. 水が 出ています (nước đang chảy, không ai định thế).
+Vì vậy, muốn báo sự cố thì dùng ています. 水が <ruby>出<rt>で</rt></ruby>ています (nước đang chảy, không ai định thế).
 
 Người ta hỏi "đóng nhé?" mà bạn cố ý mở: いいえ、<ruby>開<rt>あ</rt></ruby>けてあるんです. Nói vậy là giải thích có lý do.
 
@@ -517,7 +517,7 @@ Người ta hỏi "đóng nhé?" mà bạn cố ý mở: いいえ、<ruby>開<r
 3. "Đồ dùng chung được cất gọn gàng."
 4. "Nắp bị tuột." (đang thấy)
 5. Chọn: あ、電気が（ ついています / つけてあります ）ね。だれか いるんでしょうか。
-6. Chọn: お<ruby>客様<rt>きゃくさま</rt></ruby>が 来ますから、エアコンは（ つけて / ついて ）あります。
+6. Chọn: お<ruby>客様<rt>きゃくさま</rt></ruby>が <ruby>来<rt>き</rt></ruby>ますから、エアコンは（ つけて / ついて ）あります。
 7. "Xin trả về chỗ cũ."
 
 <details>
@@ -576,14 +576,14 @@ Sáng thứ Sáu. Linh đọc tờ thông báo dán ở cửa thang máy rồi h
 > <ruby>今日<rt>きょう</rt></ruby> <ruby>3時<rt>さんじ</rt></ruby>から <ruby>4時<rt>よじ</rt></ruby>まで、エレベーターを <ruby>点検<rt>てんけん</rt></ruby>します。この 時間は <ruby>停止<rt>ていし</rt></ruby>しますので、<ruby>使用<rt>しよう</rt></ruby>できません。
 > <ruby>緊急<rt>きんきゅう</rt></ruby>の <ruby>場合<rt>ばあい</rt></ruby>は、<ruby>管理人<rt>かんりにん</rt></ruby>に 電話してください。
 
-- **リン:** 佐藤さん、<ruby>鈴木<rt>すずき</rt></ruby>さんは <ruby>3時<rt>さんじ</rt></ruby>に 来ますね。
+- **リン:** 佐藤さん、<ruby>鈴木<rt>すずき</rt></ruby>さんは <ruby>3時<rt>さんじ</rt></ruby>に <ruby>来<rt>き</rt></ruby>ますね。
 - **佐藤さん:** あ、エレベーターが 止まる 時間です。
 - **リン:** <ruby>会議室<rt>かいぎしつ</rt></ruby>は <ruby>5階<rt>ごかい</rt></ruby>です。もう 全部 用意してあるんですが、どうしましょうか。
 - **佐藤さん:** お<ruby>客様<rt>きゃくさま</rt></ruby>が <ruby>5階<rt>ごかい</rt></ruby>まで <ruby>歩<rt>ある</rt></ruby>くのは 大変です。<ruby>1階<rt>いっかい</rt></ruby>の 部屋を 使いましょう。
-- **リン:** <ruby>1階<rt>いっかい</rt></ruby>の 部屋が 空いていない <ruby>場合<rt>ばあい</rt></ruby>は？
+- **リン:** <ruby>1階<rt>いっかい</rt></ruby>の 部屋が <ruby>空<rt>あ</rt></ruby>いていない <ruby>場合<rt>ばあい</rt></ruby>は？
 - **佐藤さん:** その <ruby>場合<rt>ばあい</rt></ruby>は、<ruby>管理人<rt>かんりにん</rt></ruby>さんに <ruby>点検<rt>てんけん</rt></ruby>の 時間を <ruby>相談<rt>そうだん</rt></ruby>します。
 - **リン:** ……あ、空いています！ポスターと いすを <ruby>1階<rt>いっかい</rt></ruby>に <ruby>移<rt>うつ</rt></ruby>しますね。
-- **佐藤さん:** お<ruby>願<rt>ねが</rt></ruby>いします。<ruby>欠席<rt>けっせき</rt></ruby>する 人が いる <ruby>場合<rt>ばあい</rt></ruby>は、すぐ <ruby>教<rt>おし</rt></ruby>えてください。いすの <ruby>数<rt>かず</rt></ruby>（số lượng）が 変わりますから。
+- **佐藤さん:** お<ruby>願<rt>ねが</rt></ruby>いします。<ruby>欠席<rt>けっせき</rt></ruby>する <ruby>人<rt>ひと</rt></ruby>が いる <ruby>場合<rt>ばあい</rt></ruby>は、すぐ <ruby>教<rt>おし</rt></ruby>えてください。いすの <ruby>数<rt>かず</rt></ruby>（số lượng）が <ruby>変<rt>か</rt></ruby>わりますから。
 
 **Hỏi:** (1) Vì sao 3 giờ là vấn đề? (2) Nếu phòng tầng 1 đang có người dùng thì chị Sato tính sao?
 
@@ -629,7 +629,7 @@ Trục trặc là ở tòa nhà của mình, nên mình xoay xở trước. Ch�
 ### 4. Mẫu câu (8 phút)
 
 - <ruby>緊急<rt>きんきゅう</rt></ruby>の **<ruby>場合<rt>ばあい</rt></ruby>は**、電話してください。 = Trường hợp khẩn thì gọi điện.
-- 遅れる **<ruby>場合<rt>ばあい</rt></ruby>は**、<ruby>連絡<rt>れんらく</rt></ruby>してください。 = Nếu đến muộn thì báo.
+- <ruby>遅<rt>おく</rt></ruby>れる **<ruby>場合<rt>ばあい</rt></ruby>は**、<ruby>連絡<rt>れんらく</rt></ruby>してください。 = Nếu đến muộn thì báo.
 - 動かない **<ruby>場合<rt>ばあい</rt></ruby>は**、<ruby>再起動<rt>さいきどう</rt></ruby>してください。 = Trường hợp không chạy thì khởi động lại.
 
 **Bạn thấy gì giống nhau?** Trước <ruby>場合<rt>ばあい</rt></ruby> là danh từ hay động từ, ở dạng nào?
@@ -647,10 +647,10 @@ Tiếng Việt: "Trường hợp… xin…". Thứ tự y hệt.
 ### 5. Luyện (8 phút)
 
 1. "Trường hợp vắng mặt, xin liên lạc."
-2. "Trường hợp có lỗi, đừng dùng." (エラーが 出る; ないでください)
+2. "Trường hợp có lỗi, đừng dùng." (エラーが <ruby>出<rt>で</rt></ruby>る; ないでください)
 3. "Trường hợp hỏa hoạn, đừng dùng thang máy."
 4. "Trường hợp cần, tôi sẽ gửi." (<ruby>必要<rt>ひつよう</rt></ruby>)
-5. Chọn: 雨（ の / な ）<ruby>場合<rt>ばあい</rt></ruby>は、中で します。
+5. Chọn: 雨（ の / な ）<ruby>場合<rt>ばあい</rt></ruby>は、<ruby>中<rt>なか</rt></ruby>で します。
 6. Chọn câu không nên dùng <ruby>場合<rt>ばあい</rt></ruby>: (a) <ruby>故障<rt>こしょう</rt></ruby>した <ruby>場合<rt>ばあい</rt></ruby> (b) 昼に なった <ruby>場合<rt>ばあい</rt></ruby> (c) <ruby>欠席<rt>けっせき</rt></ruby>する <ruby>場合<rt>ばあい</rt></ruby>
 7. Đọc hiểu: この エレベーターは <ruby>使用<rt>しよう</rt></ruby>できません。<ruby>点検<rt>てんけん</rt></ruby>しています。
 
@@ -688,8 +688,8 @@ Phát âm: ばあい ba nhịp ば・あ・い. きんきゅう: ん trọn mộ
 ### 1. Kiểm tra tuần (15 phút)
 
 1. "Cửa mở." và "Mở cửa."
-2. Điền が hoặc を: <ruby>紙<rt>かみ</rt></ruby>（　） 入っていません。
-3. Điền が hoặc を: <ruby>紙<rt>かみ</rt></ruby>（　） 入れてください。
+2. Điền が hoặc を: <ruby>紙<rt>かみ</rt></ruby>（　） <ruby>入<rt>はい</rt></ruby>っていません。
+3. Điền が hoặc を: <ruby>紙<rt>かみ</rt></ruby>（　） <ruby>入<rt>い</rt></ruby>れてください。
 4. Chọn: すみません、カメラを（ <ruby>壊<rt>こわ</rt></ruby>れて / <ruby>壊<rt>こわ</rt></ruby>して ）しまいました。
 5. Sáng tới thấy máy photo hỏng, không biết vì sao. Báo một câu.
 6. Bạn làm ướt sổ của sếp. Nói.

@@ -23,6 +23,8 @@ Khóa tự học cho người Việt chưa biết chữ Nhật nào, cần nghe,
 | [Chặng 10](chang-10/README.md) | 47–51 | N4 | Nhờ vả và cảm ơn đúng mực |
 | [Chặng 11](chang-11/README.md) | 52–56 | N4 | Báo kế hoạch tuần trong họp |
 | [Chặng 12](chang-12/README.md) | 57–61 | N4 | Xử lý khi có trục trặc |
+| [Chặng 13](chang-13/README.md) | 62–66 | N4 | Truyền tin và dự đoán |
+| [Chặng 14](chang-14/README.md) | 67–71 | N4 | Họp nhìn lại sau một việc |
 <!-- /chang -->
 
 Khóa dài 48 chặng và đang được đưa lên lần lượt. Xem cả đường đi ở [lộ trình](lo-trinh.md); nguồn học thêm ở [tài nguyên học kèm](tai-nguyen.md).

@@ -24,7 +24,7 @@
 
 1. "Tôi lỡ làm hỏng cái ô mất rồi."
 2. "Cái ô bị hỏng." (chỉ kể chuyện, không nói ai làm)
-3. Thể た của: <ruby>押<rt>お</rt></ruby>す, 来る, する.
+3. Thể た của: <ruby>押<rt>お</rt></ruby>す, <ruby>来<rt>く</rt></ruby>る, する.
 4. "Máy in không dùng được." (thể khả năng)
 
 <details>
@@ -42,7 +42,7 @@
 Thứ Hai, 9 giờ 40. 10 giờ họp với <ruby>山本<rt>やまもと</rt></ruby>部長. Linh phải in tám bản tài liệu, mà máy in của phòng, ở tầng 4, đứng im. Anh Tanaka đi ngang.
 
 - **リン:** <ruby>田中<rt>たなか</rt></ruby>さん、すみません。プリンターが <ruby>動<rt>うご</rt></ruby>かないんです。
-- **田中さん:** エラーが 出ていますか。
+- **田中さん:** エラーが <ruby>出<rt>で</rt></ruby>ていますか。
 - **リン:** はい、エラーの <ruby>番号<rt>ばんごう</rt></ruby>が 出ています。
 - **田中さん:** いつからですか。朝は <ruby>動<rt>うご</rt></ruby>いていましたよ。
 - **リン:** <ruby>5分<rt>ごふん</rt></ruby>ぐらい前からです。ボタンを <ruby>押<rt>お</rt></ruby>しましたが、<ruby>動<rt>うご</rt></ruby>きません。<ruby>会議<rt>かいぎ</rt></ruby>は <ruby>10時<rt>じゅうじ</rt></ruby>からなんですが…。
@@ -111,8 +111,8 @@ Tiếng Việt: "nếu… thì", "khi nào… thì". Chữ た ở đây không 
 3. "Nếu máy in không chạy thì làm ơn gọi tôi." (<ruby>呼<rt>よ</rt></ruby>んでください)
 4. "Nếu có thời gian thì anh xem giúp tôi." (見てください)
 5. Chọn: 朝、エアコンが 止まっていました。わたしは エアコンを（ <ruby>動<rt>うご</rt></ruby>きました / <ruby>動<rt>うご</rt></ruby>かしました ）。
-6. Chọn: 急に パソコン（ が / を ） <ruby>動<rt>うご</rt></ruby>きました。
-7. Chọn câu có nghĩa "Nhỡ trời mưa thì tôi đi taxi": (a) もし 雨が <ruby>降<rt>ふ</rt></ruby>るら、タクシーで 行きます。 (b) もし 雨が <ruby>降<rt>ふ</rt></ruby>ったら、タクシーで 行きます。 (c) 雨が <ruby>降<rt>ふ</rt></ruby>ってから、タクシーで 行きます。
+6. Chọn: <ruby>急<rt>きゅう</rt></ruby>に パソコン（ が / を ） <ruby>動<rt>うご</rt></ruby>きました。
+7. Chọn câu có nghĩa "Nhỡ trời mưa thì tôi đi taxi": (a) もし 雨が <ruby>降<rt>ふ</rt></ruby>るら、タクシーで <ruby>行<rt>い</rt></ruby>きます。 (b) もし 雨が <ruby>降<rt>ふ</rt></ruby>ったら、タクシーで 行きます。 (c) 雨が <ruby>降<rt>ふ</rt></ruby>ってから、タクシーで 行きます。
 
 <details>
 <summary>Đáp án</summary>
@@ -171,8 +171,8 @@ Chiều thứ Hai. Máy tính của Linh đứng hình sau khi cập nhật. Anh
 - **リン:** <ruby>更新<rt>こうしん</rt></ruby>が 終わって、<ruby>再起動<rt>さいきどう</rt></ruby>してからです。
 - **佐藤さん:** データは <ruby>保存<rt>ほぞん</rt></ruby>しましたか。
 - **リン:** はい、<ruby>更新<rt>こうしん</rt></ruby>する前に <ruby>保存<rt>ほぞん</rt></ruby>しておきました。
-- **佐藤さん:** じゃあ、<ruby>電源<rt>でんげん</rt></ruby>の ケーブルを <ruby>抜<rt>ぬ</rt></ruby>いて、しばらく 待ってください。<ruby>10分<rt>じゅっぷん</rt></ruby> たったら（qua được 10 phút）、もう一度 <ruby>電源<rt>でんげん</rt></ruby>を 入れてください。それでも（dù vậy） だめだったら、田中さんに 聞いてください。
-- **リン:** 田中さんは 今、<ruby>席<rt>せき</rt></ruby>を 外しています。
+- **佐藤さん:** じゃあ、<ruby>電源<rt>でんげん</rt></ruby>の ケーブルを <ruby>抜<rt>ぬ</rt></ruby>いて、しばらく 待ってください。<ruby>10分<rt>じゅっぷん</rt></ruby> たったら（qua được 10 phút）、もう一度 <ruby>電源<rt>でんげん</rt></ruby>を <ruby>入<rt>い</rt></ruby>れてください。それでも（dù vậy） だめだったら、田中さんに 聞いてください。
+- **リン:** 田中さんは 今、<ruby>席<rt>せき</rt></ruby>を <ruby>外<rt>はず</rt></ruby>しています。
 - **佐藤さん:** じゃあ、<ruby>戻<rt>もど</rt></ruby>ったら 聞いてください。あ、朝の プリンターは どうなりましたか。
 - **リン:** <ruby>紙<rt>かみ</rt></ruby>が <ruby>詰<rt>つ</rt></ruby>まっていました。田中さんが 直してくれました。
 
@@ -223,7 +223,7 @@ Hôm nay không có mẫu mới. たら có hai nghĩa, xem việc đằng trư�
 
 | Câu | Việc trước たら | Nghĩa |
 |---|---|---|
-| エラーが 出たら、<ruby>呼<rt>よ</rt></ruby>んでください。 | có thể ra, có thể không | **nếu** |
+| エラーが <ruby>出<rt>で</rt></ruby>たら、<ruby>呼<rt>よ</rt></ruby>んでください。 | có thể ra, có thể không | **nếu** |
 | <ruby>5時<rt>ごじ</rt></ruby>に なったら、<ruby>帰<rt>かえ</rt></ruby>ります。 | chắc chắn sẽ tới | **khi, sau khi** |
 | 田中さんが <ruby>戻<rt>もど</rt></ruby>ったら、聞きます。 | sẽ về, chỉ chưa biết lúc nào | **khi, sau khi** |
 
@@ -235,7 +235,7 @@ So với てから: てから nhấn **thứ tự** (xong A rồi mới B). た�
 
 ### 5. Luyện (8 phút)
 
-1. <ruby>家<rt>いえ</rt></ruby>に 着いたら、電話します。 "Nếu" hay "khi"?
+1. <ruby>家<rt>いえ</rt></ruby>に <ruby>着<rt>つ</rt></ruby>いたら、電話します。 "Nếu" hay "khi"?
 2. パスワードを <ruby>忘<rt>わす</rt></ruby>れたら、どうしますか。 "Nếu" hay "khi"?
 3. "Khi họp xong, tôi sẽ gọi anh." (終わる)
 4. "Đợi một lúc đi. Nếu vẫn không chạy thì rút dây ra."
@@ -305,7 +305,7 @@ Trưa thứ Tư. Linh sang みどり<ruby>商事<rt>しょうじ</rt></ruby> r�
 Ở đồn cảnh sát trước ga.
 
 - **リン:** すみません。黒くて、小さい <ruby>財布<rt>さいふ</rt></ruby>を 落としました。どろぼうが <ruby>盗<rt>ぬす</rt></ruby>んだかもしれません。
-- **<ruby>警察<rt>けいさつ</rt></ruby>の 人:** <ruby>大丈夫<rt>だいじょうぶ</rt></ruby>ですよ。さっき、学生さんが 届けてくれました。これですか。
+- **<ruby>警察<rt>けいさつ</rt></ruby>の <ruby>人<rt>ひと</rt></ruby>:** <ruby>大丈夫<rt>だいじょうぶ</rt></ruby>ですよ。さっき、学生さんが 届けてくれました。これですか。
 - **リン:** はい、それです！よかった…。
 
 **Hỏi:** (1) Anh Tanaka khuyên gì? (2) Ai đã mang ví tới đồn?
@@ -363,12 +363,12 @@ Với sếp, nói mềm hơn: どうしたら いいでしょうか.
 ### 5. Luyện (8 phút)
 
 1. "Tôi nên hỏi ai ạ?"
-2. "Tôi nên nộp cái này ở đâu ạ?" (出す)
+2. "Tôi nên nộp cái này ở đâu ạ?" (<ruby>出<rt>だ</rt></ruby>す)
 3. "Tôi nên liên lạc lúc mấy giờ ạ?" (<ruby>連絡<rt>れんらく</rt></ruby>する)
 4. Bạn đồng nghiệp đau đầu. Khuyên: "Nghỉ một chút xem?"
 5. Máy hỏng, bạn hỏi 部長. Chọn: (a) 部長、どうしたら どうですか。 (b) 部長、どうしたら いいでしょうか。 (c) 部長、聞いたら どうですか。
 6. Chọn từ: 電車に かばんを <ruby>忘<rt>わす</rt></ruby>れたら、（ <ruby>駅員<rt>えきいん</rt></ruby> / 店員 ）に 聞きます。
-7. Đổi thành lời xin chỉ cách: 何時に 行きますか。
+7. Đổi thành lời xin chỉ cách: 何時に <ruby>行<rt>い</rt></ruby>きますか。
 
 <details>
 <summary>Đáp án</summary>
@@ -422,10 +422,10 @@ Phát âm: どうしたら いいですか: ど・う dài; いい hai nhịp; c
 
 Bảy giờ sáng thứ Năm. Linh vừa dọn tới phòng gần công ty hôm Chủ nhật. Mở vòi mà không có nước, Linh gọi người quản lý tòa nhà.
 
-- **リン:** もしもし、<ruby>3階<rt>さんがい</rt></ruby>の リンです。<ruby>水道<rt>すいどう</rt></ruby>の 水が 出ないんですが…。
+- **リン:** もしもし、<ruby>3階<rt>さんがい</rt></ruby>の リンです。<ruby>水道<rt>すいどう</rt></ruby>の 水が <ruby>出<rt>で</rt></ruby>ないんですが…。
 - **<ruby>管理人<rt>かんりにん</rt></ruby>:** <ruby>今日<rt>きょう</rt></ruby>は <ruby>水道<rt>すいどう</rt></ruby>の <ruby>工事<rt>こうじ</rt></ruby>です。<ruby>12時<rt>じゅうにじ</rt></ruby>まで 出ませんよ。
 - **リン:** すみません、知りませんでした。どうしたら いいですか。
-- **<ruby>管理人<rt>かんりにん</rt></ruby>:** 外の <ruby>水道<rt>すいどう</rt></ruby>は 使えますよ。……あれ？ <ruby>3階<rt>さんがい</rt></ruby>の <ruby>窓<rt>まど</rt></ruby>から <ruby>煙<rt>けむり</rt></ruby>（khói）が 出ています。<ruby>火事<rt>かじ</rt></ruby>ですか！
+- **<ruby>管理人<rt>かんりにん</rt></ruby>:** <ruby>外<rt>そと</rt></ruby>の <ruby>水道<rt>すいどう</rt></ruby>は 使えますよ。……あれ？ <ruby>3階<rt>さんがい</rt></ruby>の <ruby>窓<rt>まど</rt></ruby>から <ruby>煙<rt>けむり</rt></ruby>（khói）が 出ています。<ruby>火事<rt>かじ</rt></ruby>ですか！
 - **リン:** あっ、パンを <ruby>焼<rt>や</rt></ruby>いていました！……すみません、ガスを 止めました。
 - **<ruby>管理人<rt>かんりにん</rt></ruby>:** <ruby>大丈夫<rt>だいじょうぶ</rt></ruby>ですか。
 - **リン:** はい。パンが <ruby>焼<rt>や</rt></ruby>けすぎましたが、<ruby>火事<rt>かじ</rt></ruby>じゃありません。
@@ -688,9 +688,9 @@ Viết ra giấy, làm hết rồi mới mở.
 9. "Máy điều hòa không chạy từ sáng nay."
 10. "Tôi đã bấm nút nhưng không được."
 11. Anh Tanaka không ở bàn, khách gọi điện hỏi. Nói gì?
-12. Sửa một chỗ sai: もし 雨が <ruby>降<rt>ふ</rt></ruby>るら、行きません。
+12. Sửa một chỗ sai: もし 雨が <ruby>降<rt>ふ</rt></ruby>るら、<ruby>行<rt>い</rt></ruby>きません。
 13. Thấy cháy. Kêu gì, gọi số nào?
-14. Đọc to, chữ của tuần 52 đến 55: 自信 ・ 旅行 ・ 発表する ・ 変わる ・ 夜中
+14. Đọc to, chữ của tuần 52 đến 55: 自信 ・ 旅行 ・ 発表する ・ <ruby>変<rt>か</rt></ruby>わる ・ 夜中
 
 <details>
 <summary>Đáp án và chỗ xem lại</summary>

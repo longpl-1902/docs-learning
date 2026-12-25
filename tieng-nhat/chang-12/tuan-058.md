@@ -41,15 +41,15 @@
 
 Hai tuần sau, sáng thứ Hai. Máy in cũ đã thay linh kiện mà vẫn hay kẹt giấy, nên phòng mua máy mới. Anh Tanaka làm mẫu cho Linh.
 
-- **<ruby>田中<rt>たなか</rt></ruby>さん:** 新しい プリンターが 来ましたよ。使い方を 説明しますね。
+- **<ruby>田中<rt>たなか</rt></ruby>さん:** 新しい プリンターが <ruby>来<rt>き</rt></ruby>ましたよ。使い方を 説明しますね。
 - **リン:** お<ruby>願<rt>ねが</rt></ruby>いします。
 - **田中さん:** この ボタンを <ruby>押<rt>お</rt></ruby>すと、<ruby>緑<rt>みどり</rt></ruby>の ランプが つきます。
 - **リン:** つきました。
-- **田中さん:** パソコンで 「<ruby>印刷<rt>いんさつ</rt></ruby>」を クリックすると、<ruby>自動的<rt>じどうてき</rt></ruby>に <ruby>紙<rt>かみ</rt></ruby>が 出ます。やってみてください。
+- **田中さん:** パソコンで 「<ruby>印刷<rt>いんさつ</rt></ruby>」を クリックすると、<ruby>自動的<rt>じどうてき</rt></ruby>に <ruby>紙<rt>かみ</rt></ruby>が <ruby>出<rt>で</rt></ruby>ます。やってみてください。
 - **リン:** はい。……あれ、止まりません！<ruby>部数<rt>ぶすう</rt></ruby>（số bản）が <ruby>100<rt>ひゃく</rt></ruby>に なっています。
 - **田中さん:** その 赤い ボタンを <ruby>押<rt>お</rt></ruby>すと、止まりますよ！
 - **リン:** 止まりました。すみません。これを <ruby>回<rt>まわ</rt></ruby>すと、どうなりますか。
-- **田中さん:** それを <ruby>回<rt>まわ</rt></ruby>すと、<ruby>部数<rt>ぶすう</rt></ruby>が 変わります。<ruby>印刷<rt>いんさつ</rt></ruby>する前に、<ruby>確認<rt>かくにん</rt></ruby>してくださいね。
+- **田中さん:** それを <ruby>回<rt>まわ</rt></ruby>すと、<ruby>部数<rt>ぶすう</rt></ruby>が <ruby>変<rt>か</rt></ruby>わります。<ruby>印刷<rt>いんさつ</rt></ruby>する前に、<ruby>確認<rt>かくにん</rt></ruby>してくださいね。
 
 **Hỏi:** (1) Máy đang đặt in bao nhiêu bản? (2) Muốn đổi số bản thì làm gì?
 
@@ -168,14 +168,14 @@ Phát âm: つく có つ, đầu lưỡi chạm răng. Đừng đọc thành "s
 
 Thứ Ba. Hôm qua in nhầm cả xấp giấy nên máy mới đã hết mực. Chị Sato nhờ Linh ra cửa hàng điện máy mua. Anh Tanaka chỉ đường.
 
-- **田中さん:** 会社を 出て、左に まっすぐ <ruby>進<rt>すす</rt></ruby>むと、<ruby>坂<rt>さか</rt></ruby>が あります。
+- **田中さん:** 会社を <ruby>出<rt>で</rt></ruby>て、左に まっすぐ <ruby>進<rt>すす</rt></ruby>むと、<ruby>坂<rt>さか</rt></ruby>が あります。
 - **リン:** <ruby>坂<rt>さか</rt></ruby>ですね。
-- **田中さん:** <ruby>坂<rt>さか</rt></ruby>を まっすぐ 行くと、<ruby>突<rt>つ</rt></ruby>き<ruby>当<rt>あ</rt></ruby>たりに <ruby>郵便局<rt>ゆうびんきょく</rt></ruby>が あります。そこを 右に <ruby>曲<rt>ま</rt></ruby>がると、<ruby>左側<rt>ひだりがわ</rt></ruby>に 店が ありますよ。
+- **田中さん:** <ruby>坂<rt>さか</rt></ruby>を まっすぐ <ruby>行<rt>い</rt></ruby>くと、<ruby>突<rt>つ</rt></ruby>き<ruby>当<rt>あ</rt></ruby>たりに <ruby>郵便局<rt>ゆうびんきょく</rt></ruby>が あります。そこを 右に <ruby>曲<rt>ま</rt></ruby>がると、<ruby>左側<rt>ひだりがわ</rt></ruby>に 店が ありますよ。
 - **リン:** <ruby>突<rt>つ</rt></ruby>き<ruby>当<rt>あ</rt></ruby>たりを 右、<ruby>左側<rt>ひだりがわ</rt></ruby>ですね。
 
 Bốn mươi phút sau.
 
-- **<ruby>佐藤<rt>さとう</rt></ruby>さん:** リンさん、遅かったですね。道が わかりませんでしたか。
+- **<ruby>佐藤<rt>さとう</rt></ruby>さん:** リンさん、<ruby>遅<rt>おそ</rt></ruby>かったですね。道が わかりませんでしたか。
 - **リン:** すみません。<ruby>坂<rt>さか</rt></ruby>の さくらが きれいに <ruby>咲<rt>さ</rt></ruby>いていて、<ruby>写真<rt>しゃしん</rt></ruby>を <ruby>撮<rt>と</rt></ruby>っていました。
 - **佐藤さん:** ふふ、<ruby>春<rt>はる</rt></ruby>ですからね。インク（mực in）は？
 - **リン:** ……あ。
@@ -301,7 +301,7 @@ Thứ Tư, giờ nghỉ trưa. Cả nhóm tính đi ngắm hoa thứ Bảy. Anh 
 - **<ruby>中村<rt>なかむら</rt></ruby>さん:** <ruby>天気予報<rt>てんきよほう</rt></ruby>は「くもり」だよ。
 - **リン:** くもりですか。……雨が <ruby>降<rt>ふ</rt></ruby>らなければ、<ruby>大丈夫<rt>だいじょうぶ</rt></ruby>ですね。
 - **田中さん:** うん。<ruby>晴<rt>は</rt></ruby>れれば、さくらが もっと きれいだよ。
-- **中村さん:** <ruby>寒<rt>さむ</rt></ruby>い（lạnh）よ。<ruby>温<rt>あたた</rt></ruby>かい お<ruby>茶<rt>ちゃ</rt></ruby>が あれば、行くけど。
+- **中村さん:** <ruby>寒<rt>さむ</rt></ruby>い（lạnh）よ。<ruby>温<rt>あたた</rt></ruby>かい お<ruby>茶<rt>ちゃ</rt></ruby>が あれば、<ruby>行<rt>い</rt></ruby>くけど。
 - **リン:** わたしが 水を <ruby>沸<rt>わ</rt></ruby>かして、お<ruby>茶<rt>ちゃ</rt></ruby>を 用意します。
 - **中村さん:** よし。じゃあ、行く。
 - **田中さん:** お<ruby>茶<rt>ちゃ</rt></ruby>だけで いいの？ 安いね。
@@ -357,14 +357,14 @@ Hai anh vào công ty cùng đợt nên nói trống không với nhau; Linh v�
 
 - Nhóm 1: âm cuối sang hàng え + ば: 行く → 行けば.
 - Nhóm 2: <ruby>晴<rt>は</rt></ruby>れる → <ruby>晴<rt>は</rt></ruby>れれば.
-- する → すれば, 来る → 来れば.
+- する → すれば, <ruby>来<rt>く</rt></ruby>る → 来れば.
 - Tính từ い: 安い → 安ければ. ない → なければ: <ruby>降<rt>ふ</rt></ruby>らない → <ruby>降<rt>ふ</rt></ruby>らなければ.
 
 Tiếng Việt: "có… thì mới…", "miễn là".
 
 **Dễ nhầm:** いい đổi thành **よければ**.
 
-Trước ば là một **hành động** thì vế sau tránh nhờ, rủ, ra lệnh. "Tới ga thì gọi nhé" là 駅に 着いたら、電話してください, không dùng 着けば. Trước ば là tính từ, ある hay ない thì nhờ, rủ được: よければ、行きませんか。
+Trước ば là một **hành động** thì vế sau tránh nhờ, rủ, ra lệnh. "Tới ga thì gọi nhé" là 駅に <ruby>着<rt>つ</rt></ruby>いたら、電話してください, không dùng 着けば. Trước ば là tính từ, ある hay ない thì nhờ, rủ được: よければ、行きませんか。
 
 ### 5. Luyện (8 phút)
 
@@ -428,13 +428,13 @@ Phát âm: はれれば: bốn nhịp は・れ・れ・ば, đừng nuốt mộ
 
 Thứ Năm, 5 giờ chiều. Hộp thuốc của phòng đã hết. Linh còn đang viết dở bản hướng dẫn phần mềm chấm giờ làm mới.
 
-- **佐藤さん:** リンさん、<ruby>薬箱<rt>くすりばこ</rt></ruby>（hộp thuốc）の <ruby>薬<rt>くすり</rt></ruby>が ありません。買いに 行ってくれませんか。
+- **佐藤さん:** リンさん、<ruby>薬箱<rt>くすりばこ</rt></ruby>（hộp thuốc）の <ruby>薬<rt>くすり</rt></ruby>が ありません。買いに <ruby>行<rt>い</rt></ruby>ってくれませんか。
 - **リン:** はい。どこで 買えば いいですか。
-- **佐藤さん:** 駅前の <ruby>薬局<rt>やっきょく</rt></ruby>で セールを しています。<ruby>品物<rt>しなもの</rt></ruby>を 二つ 買えば、<ruby>割引<rt>わりびき</rt></ruby>が ありますよ。セールは <ruby>今日<rt>きょう</rt></ruby>までです。
+- **佐藤さん:** 駅前の <ruby>薬局<rt>やっきょく</rt></ruby>で セールを しています。<ruby>品物<rt>しなもの</rt></ruby>を <ruby>二<rt>ふた</rt></ruby>つ 買えば、<ruby>割引<rt>わりびき</rt></ruby>が ありますよ。セールは <ruby>今日<rt>きょう</rt></ruby>までです。
 - **リン:** でも、新しい ソフトの 説明書が まだ できあがっていません。
 - **佐藤さん:** いつ できあがりますか。
 - **リン:** <ruby>頑張<rt>がんば</rt></ruby>れば、明日の 昼には できあがります。
-- **佐藤さん:** じゃあ、<ruby>薬<rt>くすり</rt></ruby>が 先です。……あ、その 前に、エアコンの <ruby>温度<rt>おんど</rt></ruby>を 少し 下げてください。この 部屋、<ruby>暑<rt>あつ</rt></ruby>い（nóng）ですね。
+- **佐藤さん:** じゃあ、<ruby>薬<rt>くすり</rt></ruby>が 先です。……あ、その 前に、エアコンの <ruby>温度<rt>おんど</rt></ruby>を <ruby>少<rt>すこ</rt></ruby>し <ruby>下<rt>さ</rt></ruby>げてください。この 部屋、<ruby>暑<rt>あつ</rt></ruby>い（nóng）ですね。
 
 **Hỏi:** (1) Mua thế nào thì được giảm? (2) Vì sao phải đi mua ngay?
 
@@ -550,13 +550,13 @@ Phát âm: じゅうぶん: じゅう dài, ぶん có ん trọn nhịp.
 
 Thứ Sáu. Linh viết xong hướng dẫn cho phần mềm chấm giờ làm mới. Anh Nakamura làm thử.
 
-- **中村さん:** この <ruby>手順<rt>てじゅん</rt></ruby>で やってみるね。一、「<ruby>検索<rt>けんさく</rt></ruby>」を クリックする。……何も 出ないよ。
+- **中村さん:** この <ruby>手順<rt>てじゅん</rt></ruby>で やってみるね。<ruby>一<rt>いち</rt></ruby>、「<ruby>検索<rt>けんさく</rt></ruby>」を クリックする。……何も <ruby>出<rt>で</rt></ruby>ないよ。
 - **リン:** え？ あ、<ruby>順番<rt>じゅんばん</rt></ruby>が <ruby>違<rt>ちが</rt></ruby>います。先に ログインしてください。
-- **中村さん:** ログインした。<ruby>次<rt>つぎ</rt></ruby>は <ruby>検索<rt>けんさく</rt></ruby>して、名前を 出す。
+- **中村さん:** ログインした。<ruby>次<rt>つぎ</rt></ruby>は <ruby>検索<rt>けんさく</rt></ruby>して、名前を <ruby>出<rt>だ</rt></ruby>す。
 - **リン:** はい。名前の 左に 赤い <ruby>印<rt>しるし</rt></ruby>が ありますか。
 - **中村さん:** ある。
 - **リン:** その <ruby>印<rt>しるし</rt></ruby>を クリックすると、<ruby>番号<rt>ばんごう</rt></ruby>が 出ます。<ruby>番号<rt>ばんごう</rt></ruby>を ここに <ruby>貼<rt>は</rt></ruby>り<ruby>付<rt>つ</rt></ruby>けると、今月の 時間が 出ます。
-- **中村さん:** 出た！ 一と 二の <ruby>順番<rt>じゅんばん</rt></ruby>を 変えれば、<ruby>完璧<rt>かんぺき</rt></ruby>（hoàn hảo）だよ。
+- **中村さん:** 出た！ 一と <ruby>二<rt>に</rt></ruby>の <ruby>順番<rt>じゅんばん</rt></ruby>を <ruby>変<rt>か</rt></ruby>えれば、<ruby>完璧<rt>かんぺき</rt></ruby>（hoàn hảo）だよ。
 - **リン:** ありがとうございます。すぐ 直します。
 
 **Hỏi:** (1) Bản hướng dẫn sai chỗ nào? (2) Dán số vào thì hiện ra gì?
@@ -604,7 +604,7 @@ Một bản hướng dẫn trên máy thường viết như sau:
 > 1. ログインします。
 > 2. 名前を <ruby>検索<rt>けんさく</rt></ruby>します。
 > 3. 名前の 左の <ruby>印<rt>しるし</rt></ruby>を クリックすると、<ruby>番号<rt>ばんごう</rt></ruby>が 出ます。
-> 4. <ruby>番号<rt>ばんごう</rt></ruby>を コピーして、下の <ruby>四角<rt>しかく</rt></ruby>（ô vuông）に <ruby>貼<rt>は</rt></ruby>り<ruby>付<rt>つ</rt></ruby>けます。
+> 4. <ruby>番号<rt>ばんごう</rt></ruby>を コピーして、<ruby>下<rt>した</rt></ruby>の <ruby>四角<rt>しかく</rt></ruby>（ô vuông）に <ruby>貼<rt>は</rt></ruby>り<ruby>付<rt>つ</rt></ruby>けます。
 
 **Bạn thấy gì giống nhau?** Mỗi dòng một việc, đánh số, cuối dòng ます.
 
@@ -661,11 +661,11 @@ Phát âm: てじゅん: じゅ là một nhịp, じゅん là hai.
 
 1. "Bấm nút này là giấy ra."
 2. "Không bấm thì đèn không sáng."
-3. Đổi sang ば: 行く, 来る, 安い, いい.
+3. Đổi sang ば: <ruby>行<rt>い</rt></ruby>く, <ruby>来<rt>く</rt></ruby>る, 安い, いい.
 4. "Nếu có thời gian thì xem giúp tôi."
 5. "Mua ở đâu thì được ạ?"
 6. "Rẽ trái ở cuối đường thì bên phải có hiệu thuốc."
-7. Chọn: 駅に（ 着くと / 着けば / 着いたら ）、電話してください。
+7. Chọn: 駅に（ <ruby>着<rt>つ</rt></ruby>くと / 着けば / 着いたら ）、電話してください。
 8. Điền が hoặc を: お<ruby>茶<rt>ちゃ</rt></ruby>を 飲みます。水（　） <ruby>沸<rt>わ</rt></ruby>かします。
 9. Điền が hoặc を: 仕事（　） <ruby>進<rt>すす</rt></ruby>みません。
 10. Chọn: この いすは よく（ <ruby>回<rt>まわ</rt></ruby>します / <ruby>回<rt>まわ</rt></ruby>ります ）。

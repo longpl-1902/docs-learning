@@ -48,7 +48,7 @@ Thứ Hai, giờ nghỉ. Cuối tháng 4, anh Tanaka sẽ sang Hà Nội làm vi
 - **田中さん:** でも、相手の 会社は <ruby>郊外<rt>こうがい</rt></ruby>に あるんです。
 - **リン:** <ruby>郊外<rt>こうがい</rt></ruby>の 会社なら、朝は 道が <ruby>混<rt>こ</rt></ruby>みますよ。会社の 近くの ビジネスホテルが <ruby>便利<rt>べんり</rt></ruby>です。
 - **田中さん:** うーん、<ruby>都会<rt>とかい</rt></ruby>の 夜も 見たいし…。
-- **リン:** じゃあ、<ruby>平日<rt>へいじつ</rt></ruby>は <ruby>郊外<rt>こうがい</rt></ruby>、<ruby>週末<rt>しゅうまつ</rt></ruby>は <ruby>町<rt>まち</rt></ruby>の 中は どうですか。
+- **リン:** じゃあ、<ruby>平日<rt>へいじつ</rt></ruby>は <ruby>郊外<rt>こうがい</rt></ruby>、<ruby>週末<rt>しゅうまつ</rt></ruby>は <ruby>町<rt>まち</rt></ruby>の <ruby>中<rt>なか</rt></ruby>は どうですか。
 - **田中さん:** それなら、<ruby>両方<rt>りょうほう</rt></ruby> できますね！
 
 **Hỏi:** (1) Anh Tanaka muốn gì sau giờ làm? (2) Cuối cùng anh chọn thế nào?
@@ -94,7 +94,7 @@ Thứ Hai, giờ nghỉ. Cuối tháng 4, anh Tanaka sẽ sang Hà Nội làm vi
 
 - <ruby>観光<rt>かんこう</rt></ruby>**なら**、古い <ruby>町<rt>まち</rt></ruby>が いいですよ。 = Nếu (anh nói chuyện) tham quan thì phố cổ.
 - <ruby>郊外<rt>こうがい</rt></ruby>の 会社**なら**、朝は <ruby>混<rt>こ</rt></ruby>みます。 = Công ty ngoại ô thì sáng đông đấy.
-- ハノイへ 行く**なら**、<ruby>傘<rt>かさ</rt></ruby>を 持って行った ほうが いいです。 = Nếu định đi Hà Nội thì nên mang ô.
+- ハノイへ <ruby>行<rt>い</rt></ruby>く**なら**、<ruby>傘<rt>かさ</rt></ruby>を 持って行った ほうが いいです。 = Nếu định đi Hà Nội thì nên mang ô.
 
 **Bạn thấy gì giống nhau?** Phần trước なら do ai nói ra trước?
 
@@ -106,7 +106,7 @@ Tiếng Việt: "nếu là chuyện… thì", "đã định… thì".
 
 Với động từ, lời khuyên thường làm **trước hoặc trong** việc kia: mang ô rồi mới đi.
 
-**Dễ nhầm:** "Tới Hà Nội **rồi** thì gọi" là 着いたら, không phải 着くなら.
+**Dễ nhầm:** "Tới Hà Nội **rồi** thì gọi" là <ruby>着<rt>つ</rt></ruby>いたら, không phải 着くなら.
 
 ### 5. Luyện (8 phút)
 
@@ -170,12 +170,12 @@ Phát âm: なら: ら đầu lưỡi chạm nhẹ một cái, đừng uốn th�
 
 Chiều thứ Ba. Anh Tanaka tính chuyện cuối tuần ở Việt Nam.
 
-- **田中さん:** <ruby>週末<rt>しゅうまつ</rt></ruby>は ハノイの 外にも 行きたいんです。<ruby>名所<rt>めいしょ</rt></ruby>を <ruby>教<rt>おし</rt></ruby>えてください。
+- **田中さん:** <ruby>週末<rt>しゅうまつ</rt></ruby>は ハノイの <ruby>外<rt>そと</rt></ruby>にも <ruby>行<rt>い</rt></ruby>きたいんです。<ruby>名所<rt>めいしょ</rt></ruby>を <ruby>教<rt>おし</rt></ruby>えてください。
 - **リン:** <ruby>海<rt>うみ</rt></ruby>が 好きなら、カットバ（Cát Bà）という <ruby>島<rt>しま</rt></ruby>が いいですよ。ハイフォンの <ruby>港<rt>みなと</rt></ruby>から <ruby>船<rt>ふね</rt></ruby>で 行きます。
 - **田中さん:** <ruby>島<rt>しま</rt></ruby>ですか。山や <ruby>森<rt>もり</rt></ruby>は？
 - **リン:** 森なら、クックフオン（Cúc Phương）です。朝 早く 行けば、鳥や チョウ（bướm）が 見られますよ。
 - **田中さん:** <ruby>歴史<rt>れきし</rt></ruby>も 好きです。
-- **リン:** じゃあ、<ruby>町<rt>まち</rt></ruby>の 中の 古い <ruby>城<rt>しろ</rt></ruby>も 見てください。近くに 大きい <ruby>湖<rt>みずうみ</rt></ruby>（Hồ Tây）が あります。<ruby>湖<rt>みずうみ</rt></ruby>の <ruby>周<rt>まわ</rt></ruby>りを <ruby>歩<rt>ある</rt></ruby>くと、気持ちが いいですよ。
+- **リン:** じゃあ、<ruby>町<rt>まち</rt></ruby>の <ruby>中<rt>なか</rt></ruby>の 古い <ruby>城<rt>しろ</rt></ruby>も 見てください。近くに 大きい <ruby>湖<rt>みずうみ</rt></ruby>（Hồ Tây）が あります。<ruby>湖<rt>みずうみ</rt></ruby>の <ruby>周<rt>まわ</rt></ruby>りを <ruby>歩<rt>ある</rt></ruby>くと、気持ちが いいですよ。
 - **田中さん:** 全部 行ったら、仕事の 時間が ありませんね。
 
 **Hỏi:** (1) Đi Cát Bà thì lên tàu ở đâu? (2) Muốn xem chim, bướm thì phải làm gì?
@@ -224,7 +224,7 @@ Bốn mẫu đều dịch được là "nếu". Hỏi theo thứ tự ba câu d�
 | ① Đang bắt lời người khác để khuyên? | **なら** | <ruby>海<rt>うみ</rt></ruby>なら、この <ruby>島<rt>しま</rt></ruby>です。 |
 | ② Quy luật, lần nào cũng vậy, sau đó không nhờ hay rủ? | **と** | この道を 行くと、<ruby>港<rt>みなと</rt></ruby>です。 |
 | ③ Điều kiện cần: có thế mới được? | **ば** | 早く 行けば、見られます。 |
-| Còn lại, hoặc "xong A rồi làm B" | **たら** | 着いたら、電話してください。 |
+| Còn lại, hoặc "xong A rồi làm B" | **たら** | <ruby>着<rt>つ</rt></ruby>いたら、電話してください。 |
 
 **Bạn thấy gì giống nhau?** Cả bốn đều đặt điều kiện trước, kết quả sau.
 
@@ -244,7 +244,7 @@ Câu 1–4 chỉ một lựa chọn đúng.
 
 1. 会社に（ 着くと / 着けば / 着くなら / 着いたら ）、メールを 送ってください。
 2. A: <ruby>温泉<rt>おんせん</rt></ruby>に 行きたいです。 B: <ruby>温泉<rt>おんせん</rt></ruby>に 行く（ と / なら ）、ここが いいですよ。
-3. 1に 1を 足す（ と / なら ）、2に なります。
+3. 1に 1を <ruby>足<rt>た</rt></ruby>す（ と / なら ）、2に なります。
 4. <ruby>会議室<rt>かいぎしつ</rt></ruby>を 使う（ と / なら ）、先に <ruby>佐藤<rt>さとう</rt></ruby>さんに 言ってください。
 5. この道を まっすぐ（ 行くと / 行けば / 行ったら ）、<ruby>湖<rt>みずうみ</rt></ruby>が あります。
 6. "Sắp đi Hải Phòng thì nên xem cảng." (見た ほうが いい)
@@ -307,7 +307,7 @@ Thứ Tư. Anh Tanaka lộ ra là đang lo, vì lần công tác trước không
 - **田中さん:** <ruby>写真<rt>しゃしん</rt></ruby>に <ruby>夢中<rt>むちゅう</rt></ruby>に なって、道で <ruby>転<rt>ころ</rt></ruby>びました。カメラは <ruby>壊<rt>こわ</rt></ruby>れるし、部長は <ruby>怒<rt>おこ</rt></ruby>るし。
 - **リン:** ああ…。
 - **田中さん:** ホテルの 部屋も うるさくて、<ruby>文句<rt>もんく</rt></ruby>を 言いたくても、<ruby>言葉<rt>ことば</rt></ruby>が わかりませんでした。
-- **リン:** ハノイでは、ベトナム<ruby>語<rt>ご</rt></ruby>が できなくても、<ruby>大丈夫<rt>だいじょうぶ</rt></ruby>ですよ。ホテルの 人は 英語が 話せます。
+- **リン:** ハノイでは、ベトナム<ruby>語<rt>ご</rt></ruby>が できなくても、<ruby>大丈夫<rt>だいじょうぶ</rt></ruby>ですよ。ホテルの <ruby>人<rt>ひと</rt></ruby>は 英語が 話せます。
 - **田中さん:** 道に バイクが 多いでしょう？
 - **リン:** 多くても、ゆっくり <ruby>歩<rt>ある</rt></ruby>けば <ruby>大丈夫<rt>だいじょうぶ</rt></ruby>です。でも、<ruby>歩<rt>ある</rt></ruby>きながら <ruby>写真<rt>しゃしん</rt></ruby>を <ruby>撮<rt>と</rt></ruby>ると、また <ruby>転<rt>ころ</rt></ruby>びますよ。
 - **田中さん:** ……いや、<ruby>転<rt>ころ</rt></ruby>んでも、<ruby>写真<rt>しゃしん</rt></ruby>は <ruby>撮<rt>と</rt></ruby>りたいです。
@@ -354,7 +354,7 @@ Thứ Tư. Anh Tanaka lộ ra là đang lo, vì lần công tác trước không
 
 ### 4. Mẫu câu (8 phút)
 
-- 雨が <ruby>降<rt>ふ</rt></ruby>っ**ても**、行きます。 = Dù mưa tôi vẫn đi.
+- 雨が <ruby>降<rt>ふ</rt></ruby>っ**ても**、<ruby>行<rt>い</rt></ruby>きます。 = Dù mưa tôi vẫn đi.
 - 高く**ても**、買います。 = Dù đắt tôi vẫn mua.
 - 休み**でも**、<ruby>働<rt>はたら</rt></ruby>きます。 = Dù ngày nghỉ vẫn làm.
 - <ruby>言葉<rt>ことば</rt></ruby>が わからな**くても**、買い物は できます。 = Dù không hiểu tiếng vẫn mua đồ được.
@@ -379,7 +379,7 @@ Thứ Tư. Anh Tanaka lộ ra là đang lo, vì lần công tác trước không
 4. "Khởi động lại rồi mà máy vẫn không chạy." (dùng ても: dù khởi động lại)
 5. Chọn: 安（ かったら / くても ）、あの 店では 買いません。
 6. Chọn: 安（ かったら / くても ）、買います。 (ý: rẻ thì mua)
-7. Đọc và hiểu: <ruby>文句<rt>もんく</rt></ruby>を 言っても、何も 変わりません。
+7. Đọc và hiểu: <ruby>文句<rt>もんく</rt></ruby>を 言っても、何も <ruby>変<rt>か</rt></ruby>わりません。
 8. "Dù không có thời gian, tôi vẫn ăn sáng."
 
 <details>
@@ -437,9 +437,9 @@ Thứ Năm. Linh xem lịch công tác của anh Tanaka và thấy có ngày ngh
 
 - **リン:** 田中さん、<ruby>4月<rt>しがつ</rt></ruby><ruby>30日<rt>さんじゅうにち</rt></ruby>と <ruby>5月<rt>ごがつ</rt></ruby><ruby>1日<rt>ついたち</rt></ruby>は ベトナムの <ruby>祝日<rt>しゅくじつ</rt></ruby>ですよ。
 - **田中さん:** えっ、会社は 休みですか。
-- **リン:** はい。だれに 電話しても、出ないと 思います。
+- **リン:** はい。だれに 電話しても、<ruby>出<rt>で</rt></ruby>ないと 思います。
 - **田中さん:** じゃあ、<ruby>観光<rt>かんこう</rt></ruby>します。店は やっていますか。
-- **リン:** コンビニは いつでも やっています。でも、どこへ 行っても、人が 多いですよ。
+- **リン:** コンビニは いつでも やっています。でも、どこへ <ruby>行<rt>い</rt></ruby>っても、<ruby>人<rt>ひと</rt></ruby>が 多いですよ。
 - **田中さん:** どんなに 多くても、行きます。食べ物は？
 - **リン:** 何を 食べても、おいしいですよ。
 - **田中さん:** <ruby>誰<rt>だれ</rt></ruby>でも 作れる <ruby>料理<rt>りょうり</rt></ruby>は ありますか。
@@ -507,10 +507,10 @@ Tiếng Việt y hệt: "**ai** hỏi **cũng** vậy". Từ để hỏi + cũng
 
 1. "Hỏi ai cũng không biết."
 2. "Đi đâu cũng đông người."
-3. "Đợi mấy cũng không tới." (待つ, 来る)
+3. "Đợi mấy cũng không tới." (待つ, <ruby>来<rt>く</rt></ruby>る)
 4. "Lúc nào cũng được, cứ gọi nhé."
 5. Chọn: この <ruby>機械<rt>きかい</rt></ruby>は <ruby>簡単<rt>かんたん</rt></ruby>ですから、（ <ruby>誰<rt>だれ</rt></ruby>も / <ruby>誰<rt>だれ</rt></ruby>でも ）使えます。
-6. Chọn: <ruby>何<rt>なん</rt></ruby>回 <ruby>再起動<rt>さいきどう</rt></ruby>し（ ても / たら ）、直りません。
+6. Chọn: <ruby>何<rt>なん</rt></ruby><ruby>回<rt>かい</rt></ruby> <ruby>再起動<rt>さいきどう</rt></ruby>し（ ても / たら ）、直りません。
 7. Đáp nhã hơn <ruby>何<rt>なん</rt></ruby>でも いいです khi được hỏi 飲み物は？ (bạn muốn trà)
 
 <details>
@@ -569,12 +569,12 @@ Thứ Sáu. Anh Nam gọi điện. Anh đang tìm phòng mới và gửi cho Lin
 - **ナム:** この 部屋、どう？駅から <ruby>徒歩<rt>とほ</rt></ruby> <ruby>5分<rt>ごふん</rt></ruby>。来月 <ruby>空<rt>あ</rt></ruby>くんだって。
 - **リン:** いいですね。でも、<ruby>和室<rt>わしつ</rt></ruby>（phòng kiểu Nhật）ですよ。
 - **ナム:** <ruby>畳<rt>たたみ</rt></ruby>の 部屋なら、ベッドは <ruby>要<rt>い</rt></ruby>らないね。
-- **リン:** この <ruby>押<rt>お</rt></ruby>し入れなら、<ruby>荷物<rt>にもつ</rt></ruby>も たくさん 入りますよ。
+- **リン:** この <ruby>押<rt>お</rt></ruby>し<ruby>入<rt>い</rt></ruby>れなら、<ruby>荷物<rt>にもつ</rt></ruby>も たくさん <ruby>入<rt>はい</rt></ruby>りますよ。
 - **ナム:** ただ、<ruby>周<rt>まわ</rt></ruby>りに 店が ないんだ。
 - **リン:** 店が <ruby>遠<rt>とお</rt></ruby>くても、駅に 近ければ、いいんじゃないですか。
 - **ナム:** 安かったら、<ruby>不便<rt>ふべん</rt></ruby>でも いい。いくらかな。
-- **リン:** ここに「<ruby>9万円<rt>きゅうまんえん</rt></ruby>」と 出ています。
-- **ナム:** 高い！<ruby>契約<rt>けいやく</rt></ruby>する前に、もう少し <ruby>探<rt>さが</rt></ruby>すよ。
+- **リン:** ここに「<ruby>9万円<rt>きゅうまんえん</rt></ruby>」と <ruby>出<rt>で</rt></ruby>ています。
+- **ナム:** 高い！<ruby>契約<rt>けいやく</rt></ruby>する前に、もう<ruby>少<rt>すこ</rt></ruby>し <ruby>探<rt>さが</rt></ruby>すよ。
 
 **Hỏi:** (1) Phòng cách ga bao xa? (2) Vì sao anh Nam chưa ký?
 
@@ -623,10 +623,10 @@ Mười câu. Chọn một, nói thành tiếng cả câu, rồi mới mở.
 
 1. 春に（ なると / なるなら ）、<ruby>暖<rt>あたた</rt></ruby>かく（ấm）なります。
 2. 部屋を <ruby>探<rt>さが</rt></ruby>す（ なら / と ）、ナムさんに 聞いてください。
-3. 駅に 着い（ たら / ても ）、電話してください。
+3. 駅に <ruby>着<rt>つ</rt></ruby>い（ たら / ても ）、電話してください。
 4. 駅から <ruby>遠<rt>とお</rt></ruby>（ くても / かったら ）、安ければ <ruby>借<rt>か</rt></ruby>ります。
 5. もう少し 安（ ければ / くても ）、<ruby>契約<rt>けいやく</rt></ruby>します。
-6. この ボタンを <ruby>押<rt>お</rt></ruby>す（ と / なら ）、電気が 消えます。
+6. この ボタンを <ruby>押<rt>お</rt></ruby>す（ と / なら ）、電気が <ruby>消<rt>き</rt></ruby>えます。
 7. 雨（ でも / なら ）、花見は します。
 8. どこに 住ん（ でも / だら ）、仕事は <ruby>同<rt>おな</rt></ruby>じです。
 9. A: 本を 買いたいです。 B: 本（ なら / でも ）、駅前の 店が いいですよ。
@@ -695,14 +695,14 @@ Phát âm: けいやく: け rồi kéo dài thêm một nhịp, không đọc r
 4. "Dù bận vẫn ăn sáng."
 5. "Đi lúc nào cũng đông."
 6. "Ai cũng làm được."
-7. Chọn: 着くなら / 着いたら、知らせます。
+7. Chọn: <ruby>着<rt>つ</rt></ruby>くなら / 着いたら、知らせます。
 8. Chọn: <ruby>1月<rt>いちがつ</rt></ruby>に なると / なるなら、<ruby>寒<rt>さむ</rt></ruby>く なります。
 9. Chọn: 安くても / 安ければ、<ruby>要<rt>い</rt></ruby>りません。
-10. A: <ruby>京都<rt>きょうと</rt></ruby>に 行きたいです。 Khuyên đi mùa xuân.
+10. A: <ruby>京都<rt>きょうと</rt></ruby>に <ruby>行<rt>い</rt></ruby>きたいです。 Khuyên đi mùa xuân.
 11. <ruby>郊外<rt>こうがい</rt></ruby> ngược với gì?
-12. Đọc và trả lời: このホテルは 駅から <ruby>徒歩<rt>とほ</rt></ruby> <ruby>3分<rt>さんぷん</rt></ruby>です。<ruby>周<rt>まわ</rt></ruby>りに 店が ありません。安いので、<ruby>出張<rt>しゅっちょう</rt></ruby>の 人が よく <ruby>泊<rt>と</rt></ruby>まります。 Ai hay ở đây, vì sao?
+12. Đọc và trả lời: このホテルは 駅から <ruby>徒歩<rt>とほ</rt></ruby> <ruby>3分<rt>さんぷん</rt></ruby>です。<ruby>周<rt>まわ</rt></ruby>りに 店が ありません。安いので、<ruby>出張<rt>しゅっちょう</rt></ruby>の <ruby>人<rt>ひと</rt></ruby>が よく <ruby>泊<rt>と</rt></ruby>まります。 Ai hay ở đây, vì sao?
 13. "Dù không hiểu tiếng Nhật, vẫn mua đồ được."
-14. Đọc to, chữ của tuần 58: 回る ・ 進む ・ 品物 ・ 順番 ・ 春
+14. Đọc to, chữ của tuần 58: <ruby>回<rt>まわ</rt></ruby>る ・ 進む ・ 品物 ・ 順番 ・ 春
 
 <details>
 <summary>Đáp án và chỗ xem lại</summary>

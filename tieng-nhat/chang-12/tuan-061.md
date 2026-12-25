@@ -1,7 +1,7 @@
 # Tuần 61. Tuần gom: xử lý khi có trục trặc
 
 <!-- nav -->
-[Mục lục khóa](../README.md) · [Chặng 12](README.md) · [← Tuần 60](../chang-12/tuan-060.md)
+[Mục lục khóa](../README.md) · [Chặng 12](README.md) · [← Tuần 60](../chang-12/tuan-060.md) · [Tuần 62 →](../chang-13/tuan-062.md)
 
 **Cuối tuần bạn làm được:** Báo sự cố máy móc cho sếp, xin chỉ dẫn, rồi hướng dẫn lại người khác.
 
@@ -30,7 +30,7 @@ Viết đáp án ra giấy, làm hết rồi mới mở.
 2. "Bấm nút này là đèn sáng."
 3. "Nếu rẻ thì tôi mua." (ば)
 4. "Dù khởi động lại, máy vẫn không chạy."
-5. Điền が hoặc を: 電気（　） 消えました。
+5. Điền が hoặc を: 電気（　） <ruby>消<rt>き</rt></ruby>えました。
 6. Điền が hoặc を: <ruby>電源<rt>でんげん</rt></ruby>（　） <ruby>切<rt>き</rt></ruby>ってください。
 7. Bạn làm rơi điện thoại của công ty. Báo.
 8. "Áp phích đã được dán sẵn."
@@ -65,7 +65,7 @@ Mỗi trạm mười phút: đọc to khung, làm năm câu, mở đáp án.
 
 **Trạm A. Nếu và dù:** たら, と, ば, なら, ても
 
-Khung: 着い**たら**、電話します。<ruby>押<rt>お</rt></ruby>す**と**、止まります。安けれ**ば**、買います。<ruby>海<rt>うみ</rt></ruby>**なら**、ここです。雨**でも**、行きます。
+Khung: <ruby>着<rt>つ</rt></ruby>い**たら**、電話します。<ruby>押<rt>お</rt></ruby>す**と**、止まります。安けれ**ば**、買います。<ruby>海<rt>うみ</rt></ruby>**なら**、ここです。雨**でも**、<ruby>行<rt>い</rt></ruby>きます。
 
 1. "Khi họp xong thì gửi mail cho tôi."
 2. "Rẽ phải là thấy ga." (駅が あります)
@@ -160,7 +160,7 @@ Còn vướng: xem tuần 57, ngày 4 và 5.
 **Trả lời thật về bạn**, nói thành tiếng và ghi âm, không viết trước.
 
 1. パソコンが 動かなかったら、どうしますか。
-2. 会社で 何か <ruby>壊<rt>こわ</rt></ruby>れたら、<ruby>誰<rt>だれ</rt></ruby>に 言いますか。
+2. 会社で <ruby>何<rt>なに</rt></ruby>か <ruby>壊<rt>こわ</rt></ruby>れたら、<ruby>誰<rt>だれ</rt></ruby>に 言いますか。
 3. 今、部屋の <ruby>窓<rt>まど</rt></ruby>は 開いていますか。
 4. 最近、何か <ruby>壊<rt>こわ</rt></ruby>しましたか。
 
@@ -218,7 +218,7 @@ So với lần đầu, bạn bắt thêm được gì? Ghi một dòng.
 
 - どうしましたか。
 - いつからですか。
-- 何を してみましたか。
+- <ruby>何<rt>なに</rt></ruby>を してみましたか。
 - データは <ruby>保存<rt>ほぞん</rt></ruby>してありますか。
 - ケーブルは <ruby>抜<rt>ぬ</rt></ruby>けていませんか。（<ruby>抜<rt>ぬ</rt></ruby>ける: tuột ra）
 - ほかの 部屋は 使えますか。
@@ -249,7 +249,7 @@ Nhóm chat của phòng, sáng nay có ba tin. Đọc lượt một không dừn
 
 > **リン**
 >
-> <ruby>皆<rt>みな</rt></ruby>さん、すみません。<ruby>会議室<rt>かいぎしつ</rt></ruby>の いすを 一つ <ruby>壊<rt>こわ</rt></ruby>してしまいました。<ruby>予備<rt>よび</rt></ruby>の いすは <ruby>隅<rt>すみ</rt></ruby>に <ruby>置<rt>お</rt></ruby>いてあります。<ruby>今日<rt>きょう</rt></ruby>は それを 使ってください。
+> <ruby>皆<rt>みな</rt></ruby>さん、すみません。<ruby>会議室<rt>かいぎしつ</rt></ruby>の いすを <ruby>一<rt>ひと</rt></ruby>つ <ruby>壊<rt>こわ</rt></ruby>してしまいました。<ruby>予備<rt>よび</rt></ruby>の いすは <ruby>隅<rt>すみ</rt></ruby>に <ruby>置<rt>お</rt></ruby>いてあります。<ruby>今日<rt>きょう</rt></ruby>は それを 使ってください。
 
 > **<ruby>佐藤<rt>さとう</rt></ruby>**
 >
@@ -316,7 +316,7 @@ Cuối cùng **chép lại bản đúng** một lần.
 
 - **リン:** 部長、今、よろしいでしょうか。
 - **山本部長:** はい、どうしましたか。
-- **リン:** <ruby>会議室<rt>かいぎしつ</rt></ruby>の プロジェクターの <ruby>画面<rt>がめん</rt></ruby>が 出ないんです。
+- **リン:** <ruby>会議室<rt>かいぎしつ</rt></ruby>の プロジェクターの <ruby>画面<rt>がめん</rt></ruby>が <ruby>出<rt>で</rt></ruby>ないんです。
 - **山本部長:** いつからですか。
 - **リン:** <ruby>1時半<rt>いちじはん</rt></ruby>ごろからです。<ruby>電源<rt>でんげん</rt></ruby>を <ruby>切<rt>き</rt></ruby>って、もう 一度 つけましたが、出ません。どうしたら いいでしょうか。
 - **山本部長:** ケーブルを <ruby>抜<rt>ぬ</rt></ruby>いて、もう 一度 つないでみてください。それでも だめなら、<ruby>2階<rt>にかい</rt></ruby>の 部屋を 使いましょう。
@@ -327,10 +327,10 @@ Cuối cùng **chép lại bản đúng** một lần.
 - **リン:** 田中さん、手伝っていただけませんか。
 - **田中さん:** いいですよ。どうすれば いいですか。
 - **リン:** まず、プロジェクターの <ruby>電源<rt>でんげん</rt></ruby>を <ruby>切<rt>き</rt></ruby>ってください。<ruby>次<rt>つぎ</rt></ruby>に、ケーブルを <ruby>抜<rt>ぬ</rt></ruby>いてください。
-- **田中さん:** <ruby>抜<rt>ぬ</rt></ruby>きました。……あ、これ、少し 外れていましたよ。
+- **田中さん:** <ruby>抜<rt>ぬ</rt></ruby>きました。……あ、これ、<ruby>少<rt>すこ</rt></ruby>し <ruby>外<rt>はず</rt></ruby>れていましたよ。
 - **リン:** じゃあ、それが <ruby>原因<rt>げんいん</rt></ruby>ですね。それから、もう 一度、<ruby>奥<rt>おく</rt></ruby>（phía trong cùng）まで つないでください。
 - **田中さん:** はい、つなぎました。
-- **リン:** 最後に、<ruby>電源<rt>でんげん</rt></ruby>を 入れてください。この ボタンを <ruby>押<rt>お</rt></ruby>すと、<ruby>画面<rt>がめん</rt></ruby>が 出ます。
+- **リン:** 最後に、<ruby>電源<rt>でんげん</rt></ruby>を <ruby>入<rt>い</rt></ruby>れてください。この ボタンを <ruby>押<rt>お</rt></ruby>すと、<ruby>画面<rt>がめん</rt></ruby>が 出ます。
 - **田中さん:** ……出ました！
 - **リン:** ありがとうございます。部長に <ruby>報告<rt>ほうこく</rt></ruby>します。
 
@@ -539,4 +539,4 @@ Mở bản ghi mốc ở tuần 56, nghe liền với hôm nay. Viết một đi
 ---
 
 <!-- nav -->
-[Mục lục khóa](../README.md) · [Chặng 12](README.md) · [← Tuần 60](../chang-12/tuan-060.md)
+[Mục lục khóa](../README.md) · [Chặng 12](README.md) · [← Tuần 60](../chang-12/tuan-060.md) · [Tuần 62 →](../chang-13/tuan-062.md)
