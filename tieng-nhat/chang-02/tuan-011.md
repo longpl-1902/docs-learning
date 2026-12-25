@@ -267,12 +267,12 @@ Hai công ty さくらシステム và みどり<ruby>商事<rt>しょうじ</rt
 
 > **<ruby>自己紹介<rt>じこしょうかい</rt></ruby>: ナム**
 >
-> はじめまして。みどり<ruby>商事<rt>しょうじ</rt></ruby>の <ruby>総務部<rt>そうむぶ</rt></ruby>の ナムです。ベトナムから きました。リーダーです。
+> はじめまして。みどり<ruby>商事<rt>しょうじ</rt></ruby>の <ruby>総務部<rt>そうむぶ</rt></ruby>の ナムです。ベトナムから きました。リーダーです。\
 > しごとは <ruby>8時半<rt>はちじはん</rt></ruby>から <ruby>5時半<rt>ごじはん</rt></ruby>までです。<ruby>趣味<rt>しゅみ</rt></ruby>は スポーツです。よろしく おねがいします。
 
 > **<ruby>自己紹介<rt>じこしょうかい</rt></ruby>: <ruby>田中<rt>たなか</rt></ruby>**
 >
-> はじめまして。さくらシステムの <ruby>田中<rt>たなか</rt></ruby>です。<ruby>開発部<rt>かいはつぶ</rt></ruby>の エンジニアです。
+> はじめまして。さくらシステムの <ruby>田中<rt>たなか</rt></ruby>です。<ruby>開発部<rt>かいはつぶ</rt></ruby>の エンジニアです。\
 > しごとは <ruby>9時<rt>くじ</rt></ruby>から <ruby>6時<rt>ろくじ</rt></ruby>までです。<ruby>木曜日<rt>もくようび</rt></ruby>は <ruby>出張<rt>しゅっちょう</rt></ruby>です。
 > <ruby>趣味<rt>しゅみ</rt></ruby>は <ruby>音楽<rt>おんがく</rt></ruby>です。いぬが います。<ruby>名前<rt>なまえ</rt></ruby>は コーヒーです。よろしく おねがいします。
 

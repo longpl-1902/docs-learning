@@ -251,7 +251,7 @@ Họp lần hai với みどり<ruby>商事<rt>しょうじ</rt></ruby> vào th�
 
 > **佐藤**
 >
-> 田中さん、リンさん、木曜日の <ruby>会議<rt>かいぎ</rt></ruby>の <ruby>準備<rt>じゅんび</rt></ruby>を お<ruby>願<rt>ねが</rt></ruby>いします。<ruby>10時<rt>じゅうじ</rt></ruby>からです。<ruby>人数<rt>にんずう</rt></ruby>は <ruby>六人<rt>ろくにん</rt></ruby>です。<ruby>資料<rt>しりょう</rt></ruby>は 前の <ruby>日<rt>ひ</rt></ruby>までに <ruby>印刷<rt>いんさつ</rt></ruby>しておいてください。
+> 田中さん、リンさん、木曜日の <ruby>会議<rt>かいぎ</rt></ruby>の <ruby>準備<rt>じゅんび</rt></ruby>を お<ruby>願<rt>ねが</rt></ruby>いします。<ruby>10時<rt>じゅうじ</rt></ruby>からです。<ruby>人数<rt>にんずう</rt></ruby>は <ruby>六人<rt>ろくにん</rt></ruby>です。<ruby>資料<rt>しりょう</rt></ruby>は 前の <ruby>日<rt>ひ</rt></ruby>までに <ruby>印刷<rt>いんさつ</rt></ruby>しておいてください。\
 > 前の <ruby>会議<rt>かいぎ</rt></ruby>の とき、スクリーンが <ruby>消<rt>き</rt></ruby>えてしまいましたから、朝、試しておいてください。
 
 > **田中**

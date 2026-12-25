@@ -257,17 +257,17 @@ Thứ Hai, trước giờ họp, ba người gửi kế hoạch tuần vào nhó
 
 > **今週の <ruby>予定<rt>よてい</rt></ruby>: <ruby>田中<rt>たなか</rt></ruby>**
 >
-> 火曜日に みどり<ruby>商事<rt>しょうじ</rt></ruby>を <ruby>訪問<rt>ほうもん</rt></ruby>する <ruby>予定<rt>よてい</rt></ruby>です。<ruby>鈴木<rt>すずき</rt></ruby>さんは 新しい <ruby>画面<rt>がめん</rt></ruby>を 見たいと 言っていました。
+> 火曜日に みどり<ruby>商事<rt>しょうじ</rt></ruby>を <ruby>訪問<rt>ほうもん</rt></ruby>する <ruby>予定<rt>よてい</rt></ruby>です。<ruby>鈴木<rt>すずき</rt></ruby>さんは 新しい <ruby>画面<rt>がめん</rt></ruby>を 見たいと 言っていました。\
 > 水曜日までに <ruby>資料<rt>しりょう</rt></ruby>を 作ります。今週は <ruby>残業<rt>ざんぎょう</rt></ruby>しないように します（sẽ cố）。
 
 > **今週の <ruby>予定<rt>よてい</rt></ruby>: マイ**
 >
-> 今週は <ruby>研修<rt>けんしゅう</rt></ruby>を <ruby>受<rt>う</rt></ruby>ける <ruby>予定<rt>よてい</rt></ruby>でしたが、中止に なりました。
+> 今週は <ruby>研修<rt>けんしゅう</rt></ruby>を <ruby>受<rt>う</rt></ruby>ける <ruby>予定<rt>よてい</rt></ruby>でしたが、中止に なりました。\
 > 代わりに（thay vào đó）、説明書を 直すことに しました。みんなが 読めるように、図を <ruby>増<rt>ふ</rt></ruby>やすつもりです。
 
 > **今週の <ruby>予定<rt>よてい</rt></ruby>: <ruby>中村<rt>なかむら</rt></ruby>**
 >
-> テストは 水曜日に <ruby>開始<rt>かいし</rt></ruby>することに なりました。
+> テストは 水曜日に <ruby>開始<rt>かいし</rt></ruby>することに なりました。\
 > 夜の テストも あるので、木曜日は 午後から <ruby>来<rt>き</rt></ruby>ます。<ruby>問題<rt>もんだい</rt></ruby>が ない ことを <ruby>確<rt>たし</rt></ruby>かめるために、<ruby>二<rt>に</rt></ruby><ruby>回<rt>かい</rt></ruby> テストする <ruby>予定<rt>よてい</rt></ruby>です。
 
 **Hỏi:**
