@@ -1,7 +1,7 @@
 # Tuần 116. Tuần gom: đọc thông báo và quy định dài
 
 <!-- nav -->
-[Mục lục khóa](../README.md) · [Chặng 23](README.md) · [← Tuần 115](../chang-23/tuan-115.md)
+[Mục lục khóa](../README.md) · [Chặng 23](README.md) · [← Tuần 115](../chang-23/tuan-115.md) · [Tuần 117 →](../chang-24/tuan-117.md)
 
 **Cuối tuần bạn làm được:** Đọc văn bản 600 chữ của công ty và tìm đúng 5 thông tin trong 10 phút.
 
@@ -642,4 +642,4 @@ Tổng: 19 + 11 + 8 + 11 + 11 + 11 = **71**. Qua. Việc luyện tiếp: kiểm 
 ---
 
 <!-- nav -->
-[Mục lục khóa](../README.md) · [Chặng 23](README.md) · [← Tuần 115](../chang-23/tuan-115.md)
+[Mục lục khóa](../README.md) · [Chặng 23](README.md) · [← Tuần 115](../chang-23/tuan-115.md) · [Tuần 117 →](../chang-24/tuan-117.md)
