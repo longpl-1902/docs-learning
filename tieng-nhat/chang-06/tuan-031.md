@@ -1,7 +1,7 @@
 # Tuần 31. Tuần gom: chọn nhà hàng cho khách Nhật
 
 <!-- nav -->
-[Mục lục khóa](../README.md) · [Chặng 6](README.md) · [← Tuần 30](../chang-06/tuan-030.md)
+[Mục lục khóa](../README.md) · [Chặng 6](README.md) · [← Tuần 30](../chang-06/tuan-030.md) · [Tuần 32 →](../chang-07/tuan-032.md)
 
 **Cuối tuần bạn làm được:** Nói 1 phút: đề xuất 1 trong 3 quán với 3 lý do; viết tin nhắn 5 câu.
 
@@ -553,4 +553,4 @@ Nghe bản ghi mốc tuần 26 rồi nghe bản hôm nay. Ghi một điều đã
 ---
 
 <!-- nav -->
-[Mục lục khóa](../README.md) · [Chặng 6](README.md) · [← Tuần 30](../chang-06/tuan-030.md)
+[Mục lục khóa](../README.md) · [Chặng 6](README.md) · [← Tuần 30](../chang-06/tuan-030.md) · [Tuần 32 →](../chang-07/tuan-032.md)
