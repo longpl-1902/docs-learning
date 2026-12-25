@@ -3,6 +3,7 @@
 Chạy:  python _cong-cu/kiem_tra.py [thư mục hoặc file ...]   (mặc định: cả repo)
 Trong repo git: kiểm file đã track và file mới chưa bị ignore, nên chạy được trước khi git add.
 In "file:dòng: lỗi", thoát mã 1 nếu có lỗi.
+Trong bai-lam/ chỉ tìm khóa bí mật, email và đường dẫn máy, không kiểm định dạng.
 """
 from __future__ import annotations
 
@@ -19,7 +20,7 @@ from pathlib import Path
 from urllib.parse import unquote
 
 REPO = Path(__file__).resolve().parents[1]
-SKIP = {".git", ".venv", "runs", "__pycache__", ".pytest_cache", "bai-lam"}
+SKIP = {".git", ".venv", "runs", "__pycache__", ".pytest_cache"}
 
 FENCE = re.compile(r"^\s*(?:>\s*)*(`{3,}|~{3,})(.*)$")
 CODE_SPAN = re.compile(r"(?<!`)(`+)(?!`)(.+?)(?<!`)\1(?!`)")
@@ -211,12 +212,21 @@ def scan_lines(text, suffix):
 
 def check_file(path, root):
     """Sinh ra các cặp (dòng, lỗi) của một file."""
+    repo = published(path.parent)
+    learner = "bai-lam" in path.relative_to(repo[0] if repo else root.parent).parts[:-1]
+    raw = path.read_bytes()
+    utf16 = raw.startswith((b"\xff\xfe", b"\xfe\xff"))
+    binary = b"\0" in raw and not utf16  # UTF-16 có byte 0 nhưng vẫn là văn bản
+    if learner:  # bài làm: chỉ tìm thứ bị lộ, đọc được tới đâu quét tới đó
+        if not binary:
+            text = raw.decode("utf-16" if utf16 else "utf-8-sig", errors="replace").replace("\r\n", "\n")
+            yield from scan_lines(text, path.suffix.lower())
+        return
     name = path.relative_to(root).as_posix()
     if not name.isascii() or " " in name:
         yield 1, "tên file hoặc thư mục phải là ASCII, không dấu cách"
-    raw = path.read_bytes()
-    if b"\0" in raw and not raw.startswith((b"\xff\xfe", b"\xfe\xff")):
-        return  # file nhị phân; UTF-16 thì vẫn báo ở bước giải mã
+    if binary:
+        return  # UTF-16 không bị coi là nhị phân, sẽ bị báo ở bước giải mã
     if raw.startswith(b"\xef\xbb\xbf"):
         yield 1, "có BOM"
     if b"\r\n" in raw:

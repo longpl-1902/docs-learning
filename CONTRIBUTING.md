@@ -18,6 +18,8 @@
 
 Đặt trong `<khoa>/bai-lam/chNN/`, commit riêng với phần giáo trình. Chỉ tạo thư mục khi cần.
 
+Repo công khai, nên chạy `python _cong-cu/kiem_tra.py` trước khi commit bài làm, và để API key trong biến môi trường, không viết trong code. Với bài làm, công cụ chỉ tìm khóa bí mật, email và đường dẫn máy, không kiểm định dạng hay link.
+
 ## Git
 
 - Nhánh `main` luôn đọc được.

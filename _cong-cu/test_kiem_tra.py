@@ -97,6 +97,24 @@ class GitFiles(unittest.TestCase):
             errors = [message for _, message in kiem_tra.check_file(page, repo)]
             self.assertEqual(errors, ["link trỏ tới file bị gitignore hoặc ngoài repo: ../"])
 
+    def test_learner_work_is_only_scanned_for_leaks(self):
+        with tempfile.TemporaryDirectory() as folder:
+            repo = Path(folder).resolve()
+            subprocess.run(["git", "init", "-q", str(repo)], check=True)
+            work = repo / "khoa" / "bai-lam" / "ch01"
+            work.mkdir(parents=True)
+            key = "sk-" + "ant-api03-" + "a1B2" * 10
+            (work / "ghi chú.md").write_bytes(("[hỏng](khong-co.md) {" + "{x}}\r\n" + key + "\r\n").encode())
+            (work / "ps.txt").write_bytes((key + "\n").encode("utf-16"))  # PowerShell 5 ghi UTF-16
+
+            found = [
+                (path.name, line, message)
+                for path, root in kiem_tra.files_under(repo)
+                for line, message in kiem_tra.check_file(path, root)
+            ]
+            leak = "có chuỗi giống khóa bí mật"
+            self.assertEqual(found, [("ghi chú.md", 2, leak), ("ps.txt", 1, leak)])
+
 
 if __name__ == "__main__":
     unittest.main()
