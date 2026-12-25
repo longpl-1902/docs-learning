@@ -210,7 +210,7 @@ Báo cáo có hạn nên Linh đáp まだです rồi nói luôn giờ. Chỉ n
 
 | Từ | Giọng | Nghĩa |
 |---|---|---|
-| <ruby>出<rt>だ</rt></ruby>します |  | nộp; lấy ra; gửi (thư) |
+| <ruby>出<rt>だ</rt></ruby>します | [3] | nộp; lấy ra; gửi (thư) |
 | <ruby>片付<rt>かたづ</rt></ruby>けます | [5] | dọn, cất gọn |
 | <ruby>返事<rt>へんじ</rt></ruby> | [3] | câu trả lời, hồi âm |
 | すぐ | [1] | ngay, ngay lập tức |

@@ -614,7 +614,7 @@ Anh Tanaka đi về phía Linh mà vẫn nói <ruby>今<rt>いま</rt></ruby> **
 
 | Từ | Giọng | Nghĩa |
 |---|---|---|
-| <ruby>話<rt>はな</rt></ruby>します |  | nói chuyện (với ai と) |
+| <ruby>話<rt>はな</rt></ruby>します | [4] | nói chuyện (với ai と) |
 | <ruby>戻<rt>もど</rt></ruby>ります | [4] | quay lại (chỗ cũ) |
 | <ruby>打<rt>う</rt></ruby>ち<ruby>合<rt>あ</rt></ruby>わせ | [0] | buổi bàn việc |
 | <ruby>一緒<rt>いっしょ</rt></ruby>に |  | cùng nhau |

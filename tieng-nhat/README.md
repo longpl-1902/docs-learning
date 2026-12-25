@@ -15,6 +15,8 @@ Khóa tự học cho người Việt chưa biết chữ Nhật nào, cần nghe,
 | [Chặng 2](chang-02/README.md) | 7–11 | N5 | Tự giới thiệu ở công ty trong 1 phút |
 | [Chặng 3](chang-03/README.md) | 12–16 | N5 | Kể một ngày làm việc của mình |
 | [Chặng 4](chang-04/README.md) | 17–21 | N5 | Rủ đồng nghiệp đi ăn trưa |
+| [Chặng 5](chang-05/README.md) | 22–26 | N5 | Nghe và làm theo chỉ dẫn tại chỗ làm |
+| [Chặng 6](chang-06/README.md) | 27–31 | N5 | Chọn nhà hàng cho khách Nhật |
 <!-- /chang -->
 
 Khóa dài 48 chặng và đang được đưa lên lần lượt. Xem cả đường đi ở [lộ trình](lo-trinh.md); nguồn học thêm ở [tài nguyên học kèm](tai-nguyen.md).

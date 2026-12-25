@@ -620,7 +620,7 @@ Từ hỏi đứng **đúng chỗ của câu trả lời**, y như tiếng Việ
 
 - <ruby>何<rt>なん</rt></ruby>: cái gì, khi chưa biết đó là gì.
 - だれ: ai. Với khách, nói どなた cho lịch sự.
-- どれ: cái nào, khi có từ ba món trở lên để chọn.
+- どれ: cái nào, khi có từ ba món trở lên để chọn. Có tên món đi liền thì đổi thành **どの**, giống この, その, あの hôm qua: どの <ruby>傘<rt>かさ</rt></ruby>ですか = Cái ô **nào**?
 
 Câu có từ hỏi thì đáp thẳng, không mở bằng はい hay いいえ.
 
@@ -643,7 +643,7 @@ Câu có từ hỏi thì đáp thẳng, không mở bằng はい hay いいえ.
 
 1. <ruby>何<rt>なん</rt></ruby>, đọc là なん. Bạn chưa biết đó là thứ gì.
 2. だれ. Mũ của "ai". Nói どなた cũng đúng, lịch sự hơn.
-3. どれ. Đã biết là ô, chỉ cần chọn một trong năm cái.
+3. どれ. Đã biết là ô, chỉ cần chọn một trong năm cái. Nói gộp thì là リンさんの <ruby>傘<rt>かさ</rt></ruby>は どの <ruby>傘<rt>かさ</rt></ruby>ですか, nhưng dài và lặp, nên thường chỉ dùng どれ.
 4. それは だれの ハンカチですか。Khăn ở gần anh ấy, xa bạn, nên bạn nói それ còn anh ấy nói これ. Nói その ハンカチは だれのですか cũng đúng.
 5. これは どなたの <ruby>上着<rt>うわぎ</rt></ruby>ですか。Hoặc: この <ruby>上着<rt>うわぎ</rt></ruby>は どなたのですか。
 6. (b). Câu có từ hỏi thì đáp thẳng tên món. Món ở gần bạn nên bạn nói これ.

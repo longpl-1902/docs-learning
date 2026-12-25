@@ -1,7 +1,7 @@
 # Tuần 21. Tuần gom: rủ đồng nghiệp đi ăn trưa
 
 <!-- nav -->
-[Mục lục khóa](../README.md) · [Chặng 4](README.md) · [← Tuần 20](../chang-04/tuan-020.md)
+[Mục lục khóa](../README.md) · [Chặng 4](README.md) · [← Tuần 20](../chang-04/tuan-020.md) · [Tuần 22 →](../chang-05/tuan-022.md)
 
 **Cuối tuần bạn làm được:** Đóng vai 2 phút: rủ, chọn quán, gọi món, khen, nêu lý do từ chối một món.
 
@@ -569,4 +569,4 @@ Mở bản ghi mốc ở tuần 16, nghe liền với bản hôm nay. Viết ra 
 ---
 
 <!-- nav -->
-[Mục lục khóa](../README.md) · [Chặng 4](README.md) · [← Tuần 20](../chang-04/tuan-020.md)
+[Mục lục khóa](../README.md) · [Chặng 4](README.md) · [← Tuần 20](../chang-04/tuan-020.md) · [Tuần 22 →](../chang-05/tuan-022.md)
