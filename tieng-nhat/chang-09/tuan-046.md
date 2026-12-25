@@ -1,7 +1,7 @@
 # Tuần 46. Tuần gom: giới thiệu văn phòng cho khách, chuyển lời nhắn
 
 <!-- nav -->
-[Mục lục khóa](../README.md) · [Chặng 9](README.md) · [← Tuần 45](../chang-09/tuan-045.md)
+[Mục lục khóa](../README.md) · [Chặng 9](README.md) · [← Tuần 45](../chang-09/tuan-045.md) · [Tuần 47 →](../chang-10/tuan-047.md)
 
 **Cuối tuần bạn làm được:** Dẫn khách một vòng 2 phút; nhận và chuyển lại 1 lời nhắn điện thoại.
 
@@ -589,4 +589,4 @@ Mở bản ghi mốc của chặng trước (tuần 41), nghe liền với bản
 ---
 
 <!-- nav -->
-[Mục lục khóa](../README.md) · [Chặng 9](README.md) · [← Tuần 45](../chang-09/tuan-045.md)
+[Mục lục khóa](../README.md) · [Chặng 9](README.md) · [← Tuần 45](../chang-09/tuan-045.md) · [Tuần 47 →](../chang-10/tuan-047.md)
