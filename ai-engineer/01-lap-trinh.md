@@ -114,7 +114,7 @@ Chạy `python code/ch01/bench.py` để nhân hai ma trận 200×200. Trên má
 n=200  loop=320 ms  numpy=0.174 ms  nhanh gấp 1,841 lần
 ```
 
-Con số thay đổi theo máy, nhưng bậc độ lớn thì không. NumPy gọi thư viện BLAS viết bằng C/Fortran, dùng lệnh SIMD và nhiều luồng, dữ liệu nằm liền nhau trong bộ nhớ. Vòng lặp Python phải kiểm tra kiểu và tạo object ở mỗi phép tính.
+Đừng tin một con số đo một lần. Chạy lại trên chính máy đó vào lúc khác, ba lần liền cho 269, 352 và 594 lần. Kết luận chắc chắn chỉ là "nhanh hơn hàng trăm lần trở lên". Muốn so hai cách sát nhau thì phải đo nhiều lần và nhìn cả độ dao động. NumPy gọi thư viện BLAS viết bằng C/Fortran, dùng lệnh SIMD và nhiều luồng, dữ liệu nằm liền nhau trong bộ nhớ. Vòng lặp Python phải kiểm tra kiểu và tạo object ở mỗi phép tính.
 
 ### 2.6 Số thực không chính xác
 

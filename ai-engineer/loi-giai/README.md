@@ -2,8 +2,6 @@
 
 [← Mục lục khóa](../README.md)
 
-> **Đã có** chương 01–03, 06, 07 và 08. **Đang soạn** chương 04, 05, link tới các chương đó chưa mở được.
-
 ## Cách dùng
 
 1. **Tự làm ít nhất 30 phút** trước khi mở lời giải. Ghi lại bạn đã thử gì và kẹt ở đâu.
