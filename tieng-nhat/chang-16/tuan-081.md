@@ -1,7 +1,7 @@
 # Tuần 81. Tuần gom: báo tiến độ trong buổi gặp riêng với sếp
 
 <!-- nav -->
-[Mục lục khóa](../README.md) · [Chặng 16](README.md) · [← Tuần 80](../chang-16/tuan-080.md)
+[Mục lục khóa](../README.md) · [Chặng 16](README.md) · [← Tuần 80](../chang-16/tuan-080.md) · [Tuần 82 →](../chang-17/tuan-082.md)
 
 **Cuối tuần bạn làm được:** Báo tiến độ 2 phút và trả lời được 3 câu hỏi của sếp.
 
@@ -590,4 +590,4 @@ Làm đúng việc bạn vừa học, với chính mình. Nói ba câu bằng ti
 ---
 
 <!-- nav -->
-[Mục lục khóa](../README.md) · [Chặng 16](README.md) · [← Tuần 80](../chang-16/tuan-080.md)
+[Mục lục khóa](../README.md) · [Chặng 16](README.md) · [← Tuần 80](../chang-16/tuan-080.md) · [Tuần 82 →](../chang-17/tuan-082.md)
