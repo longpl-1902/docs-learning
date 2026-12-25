@@ -1,7 +1,7 @@
 # Tuần 126. Tuần gom: trao đổi nguyện vọng, phỏng vấn
 
 <!-- nav -->
-[Mục lục khóa](../README.md) · [Chặng 25](README.md) · [← Tuần 125](../chang-25/tuan-125.md)
+[Mục lục khóa](../README.md) · [Chặng 25](README.md) · [← Tuần 125](../chang-25/tuan-125.md) · [Tuần 127 →](../chang-26/tuan-127.md)
 
 **Cuối tuần bạn làm được:** Trả lời phỏng vấn 5 phút, có phần tự giới thiệu điểm mạnh.
 
@@ -463,4 +463,4 @@ Tổng: 19 + 11 + 8 + 8 + 11 + 11 = **68**. Qua, không dòng nào ở cột đ�
 ---
 
 <!-- nav -->
-[Mục lục khóa](../README.md) · [Chặng 25](README.md) · [← Tuần 125](../chang-25/tuan-125.md)
+[Mục lục khóa](../README.md) · [Chặng 25](README.md) · [← Tuần 125](../chang-25/tuan-125.md) · [Tuần 127 →](../chang-26/tuan-127.md)
