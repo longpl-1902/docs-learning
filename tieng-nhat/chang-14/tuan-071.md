@@ -333,7 +333,7 @@ Muốn nhờ AI xem giúp thì gõ lại, thêm: "Tôi học tiếng Nhật trì
 - <ruby>次回<rt>じかい</rt></ruby>は、前の <ruby>年<rt>とし</rt></ruby>の お<ruby>客様<rt>きゃくさま</rt></ruby>の <ruby>数<rt>かず</rt></ruby>を <ruby>調<rt>しら</rt></ruby>べてから、<ruby>何<rt>なん</rt></ruby>部 作るか <ruby>決<rt>き</rt></ruby>めるように します。
 - それから、前の <ruby>日<rt>ひ</rt></ruby>に もう 一度 数を <ruby>確認<rt>かくにん</rt></ruby>します。
 - <ruby>次<rt>つぎ</rt></ruby>の <ruby>展示会<rt>てんじかい</rt></ruby>の <ruby>資料<rt>しりょう</rt></ruby>の <ruby>準備<rt>じゅんび</rt></ruby>は、わたしに させて ください。
-- <ruby>三<rt>さん</rt></ruby>か<ruby>月<rt>げつ</rt></ruby> 前から 始めて、<ruby>一<rt>いち</rt></ruby>か月 前に 佐藤さんに 見ていただこうと 思っています。
+- <ruby>三<rt>さん</rt></ruby>か<ruby>月<rt>げつ</rt></ruby> 前から 始めて、<ruby>一<rt>いっ</rt></ruby>か月 前に 佐藤さんに 見ていただこうと 思っています。
 - 以上です。
 
 **Hỏi:** (1) Linh nói điều tốt trước hay điều chưa tốt trước? (2) Câu nào nói nguyên nhân? Linh nhận phần của ai? (3) Sau khi xin nhận việc, Linh nói thêm gì?
