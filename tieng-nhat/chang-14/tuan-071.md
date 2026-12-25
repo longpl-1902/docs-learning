@@ -1,7 +1,7 @@
 # Tuần 71. Tuần gom: họp nhìn lại sau một việc
 
 <!-- nav -->
-[Mục lục khóa](../README.md) · [Chặng 14](README.md) · [← Tuần 70](../chang-14/tuan-070.md)
+[Mục lục khóa](../README.md) · [Chặng 14](README.md) · [← Tuần 70](../chang-14/tuan-070.md) · [Tuần 72 →](../chang-15/tuan-072.md)
 
 **Cuối tuần bạn làm được:** Nói 2 phút: điều tốt, điều chưa tốt, xin nhận một việc.
 
@@ -528,4 +528,4 @@ Làm chính việc bạn vừa học, với bản thân mình: nói hai điều 
 ---
 
 <!-- nav -->
-[Mục lục khóa](../README.md) · [Chặng 14](README.md) · [← Tuần 70](../chang-14/tuan-070.md)
+[Mục lục khóa](../README.md) · [Chặng 14](README.md) · [← Tuần 70](../chang-14/tuan-070.md) · [Tuần 72 →](../chang-15/tuan-072.md)
