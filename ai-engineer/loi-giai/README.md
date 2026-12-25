@@ -2,7 +2,7 @@
 
 [← Mục lục khóa](../README.md)
 
-> **Đang soạn:** các file lời giải và code đi kèm. Link và lệnh bên dưới chưa dùng được.
+> **Đã có** chương 01–03. **Đang soạn** chương 04–08, link tới các chương đó chưa mở được.
 
 ## Cách dùng
 

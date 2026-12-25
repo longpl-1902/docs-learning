@@ -37,7 +37,7 @@ flowchart LR
 | [09 – Đồ án](09-do-an.md) | 5 tuần | Có một sản phẩm hoàn chỉnh để người khác dùng và chấm |
 | [10 – Chuẩn của đội ngũ giỏi](10-chuan-doi-ngu-gioi.md) | song song | Thiết kế hệ thống, viết tài liệu, đọc paper, phỏng vấn |
 
-> **Đang soạn:** chương 05–08 và lời giải. Link tới các phần này chưa mở được.
+> **Đang soạn:** chương 05–08 và lời giải chương 04–08. Link tới các phần này chưa mở được.
 
 **Thời gian:** 52 tuần học ở nhịp 10–12 giờ mỗi tuần, chưa tính nghỉ; nên dự trù thêm 4–6 tuần. Ở phần bài ★★★, mỗi chương chỉ bắt buộc một bài. Làm giao diện bằng TypeScript là tùy chọn, tối đa 1 tuần, nằm ngoài 52 tuần.
 
