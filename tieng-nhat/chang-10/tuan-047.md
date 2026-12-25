@@ -243,7 +243,7 @@ Vẽ ba vòng tròn lồng nhau. Trong cùng là わたし. Vòng giữa là ng�
 | **ra xa** tâm: 妹 ──▶ 佐藤さん | あげます | **妹は** 佐藤さんに お<ruby>菓子<rt>かし</rt></ruby>を あげました。 |
 | giữa hai người xa tâm như nhau | あげます | 佐藤さんは 部長の <ruby>娘<rt>むすめ</rt></ruby>さんに おもちゃを あげました。 |
 
-**Bạn thấy gì giống nhau?** Đồ về tới người nhà cũng là くれます, như thể mình được. Lúc này phải nói rõ 妹に, 母に, kẻo người nghe tưởng bạn nhận.
+**Bạn thấy gì giống nhau?** Đồ về tới người nhà cũng là くれます, như thể mình được. Lúc này phải nói rõ 妹に, <ruby>母<rt>はは</rt></ruby>に, kẻo người nghe tưởng bạn nhận.
 
 Trong nhà với nhau thì xem ai gần bạn hơn. <ruby>祖父<rt>そふ</rt></ruby>が <ruby>息子<rt>むすこ</rt></ruby>に 本を くれました: con bạn gần bạn hơn ông.
 
@@ -256,7 +256,7 @@ Dòng ba là chuyện con gái trưởng phòng, do Linh kể. Chính trưởng 
 1. Điền くれました hoặc あげました: <ruby>祖母<rt>そぼ</rt></ruby>が わたしに <ruby>人形<rt>にんぎょう</rt></ruby>を（　）。
 2. Điền くれました hoặc あげました: わたしは <ruby>祖父<rt>そふ</rt></ruby>に お<ruby>茶<rt>ちゃ</rt></ruby>を（　）。
 3. Chị Sato cho em gái bạn đồ chơi. Chọn câu đúng: (a) 佐藤さんが 妹に おもちゃを くれました。 (b) 佐藤さんが 妹に おもちゃを あげました。 (c) 妹が 佐藤さんに おもちゃを くれました。
-4. Điền が hoặc に: <ruby>親戚<rt>しんせき</rt></ruby>の 人（①） <ruby>娘<rt>むすめ</rt></ruby>（②） 服を くれました。
+4. Điền が hoặc に: <ruby>親戚<rt>しんせき</rt></ruby>の <ruby>人<rt>ひと</rt></ruby>（①） <ruby>娘<rt>むすめ</rt></ruby>（②） 服を くれました。
 5. Nói: "Bố mẹ tôi cho tôi chiếc đồng hồ này."
 6. Linh kể với bạn: "Chị Sato cho con trai trưởng phòng một quyển sách."
 7. Nói: "Ông cho con trai tôi một quyển sách." (ông của bạn)
@@ -314,7 +314,7 @@ Phát âm: そふ (ông) và そぼ (bà) chỉ khác âm cuối. Đọc từng 
 Thứ Sáu, phòng phát triển dọn lên tầng 4. Linh ôm một thùng tài liệu to hơn người. Dọn xong thì máy tính không chịu lên hình.
 
 - **リン:** この <ruby>箱<rt>はこ</rt></ruby>、<ruby>重<rt>おも</rt></ruby>いですね。
-- **田中さん:** <ruby>僕<rt>ぼく</rt></ruby>が 持ち上げますから、下を <ruby>支<rt>ささ</rt></ruby>えてください。
+- **田中さん:** <ruby>僕<rt>ぼく</rt></ruby>が 持ち<ruby>上<rt>あ</rt></ruby>げますから、<ruby>下<rt>した</rt></ruby>を <ruby>支<rt>ささ</rt></ruby>えてください。
 - **リン:** はい。…あれ？ パソコンの <ruby>画面<rt>がめん</rt></ruby>が <ruby>暗<rt>くら</rt></ruby>いです。
 - **田中さん:** ちょっと 見せてください。…あ、コンセントですね。はい、<ruby>直<rt>なお</rt></ruby>りましたよ。
 - **リン:** <ruby>助<rt>たす</rt></ruby>かりました。ありがとうございます。
@@ -365,7 +365,7 @@ Thứ Sáu, phòng phát triển dọn lên tầng 4. Linh ôm một thùng tài
 ### 4. Mẫu câu (8 phút)
 
 - 田中さんが パソコンを <ruby>直<rt>なお</rt></ruby>し**てくれました**。 = Anh Tanaka sửa máy tính giúp tôi.
-- 母が <ruby>犬<rt>いぬ</rt></ruby>の <ruby>世話<rt>せわ</rt></ruby>を し**てくれます**。 = Mẹ tôi trông chó giúp tôi.
+- <ruby>母<rt>はは</rt></ruby>が <ruby>犬<rt>いぬ</rt></ruby>の <ruby>世話<rt>せわ</rt></ruby>を し**てくれます**。 = Mẹ tôi trông chó giúp tôi.
 - <ruby>友達<rt>ともだち</rt></ruby>が <ruby>箱<rt>はこ</rt></ruby>を <ruby>運<rt>はこ</rt></ruby>ん**でくれました**。 = Bạn tôi khiêng thùng giúp tôi.
 
 **Bạn thấy gì giống nhau?** So với hôm qua: chỗ của món đồ giờ là gì?
@@ -441,14 +441,14 @@ Phát âm: なおる ba nhịp đều nhau, đừng nuốt お. たすかる ch�
 
 Thứ Hai. Mẹ Linh sang Nhật từ tháng trước, thứ Sáu vừa rồi đã về nước. Chị Sato hỏi thăm.
 
-- **佐藤さん:** お母さんは もう <ruby>帰<rt>かえ</rt></ruby>りましたか。
-- **リン:** はい、金曜日の <ruby>夜<rt>よる</rt></ruby>に <ruby>帰<rt>かえ</rt></ruby>りました。いろいろな 人が 手伝ってくれました。
+- **佐藤さん:** お<ruby>母<rt>かあ</rt></ruby>さんは もう <ruby>帰<rt>かえ</rt></ruby>りましたか。
+- **リン:** はい、金曜日の <ruby>夜<rt>よる</rt></ruby>に <ruby>帰<rt>かえ</rt></ruby>りました。いろいろな <ruby>人<rt>ひと</rt></ruby>が 手伝ってくれました。
 - **佐藤さん:** 田中さんもですか。
-- **リン:** はい。車で 母を お<ruby>寺<rt>てら</rt></ruby>に <ruby>連<rt>つ</rt></ruby>れて 行ってくれました。でも、道を <ruby>間違<rt>まちが</rt></ruby>えて、<ruby>海<rt>うみ</rt></ruby>に 着いたんです。
+- **リン:** はい。車で <ruby>母<rt>はは</rt></ruby>を お<ruby>寺<rt>てら</rt></ruby>に <ruby>連<rt>つ</rt></ruby>れて 行ってくれました。でも、道を <ruby>間違<rt>まちが</rt></ruby>えて、<ruby>海<rt>うみ</rt></ruby>に <ruby>着<rt>つ</rt></ruby>いたんです。
 - **佐藤さん:** え、<ruby>海<rt>うみ</rt></ruby>ですか。
 - **リン:** はい。母は「<ruby>海<rt>うみ</rt></ruby>も いいね」と 言っていました。
 - **佐藤さん:** よかった。病院にも 行ったと 聞きましたが…。
-- **リン:** はい、<ruby>熱<rt>ねつ</rt></ruby>が 出たんです。ナムさんが 母に <ruby>付<rt>つ</rt></ruby>いて 行って、<ruby>医者<rt>いしゃ</rt></ruby>の <ruby>話<rt>はなし</rt></ruby>を <ruby>訳<rt>やく</rt></ruby>してくれました。金曜日も わたしは <ruby>残業<rt>ざんぎょう</rt></ruby>でしたから、ナムさんが <ruby>空港<rt>くうこう</rt></ruby>で <ruby>見送<rt>みおく</rt></ruby>ってくれました。
+- **リン:** はい、<ruby>熱<rt>ねつ</rt></ruby>が <ruby>出<rt>で</rt></ruby>たんです。ナムさんが 母に <ruby>付<rt>つ</rt></ruby>いて 行って、<ruby>医者<rt>いしゃ</rt></ruby>の <ruby>話<rt>はなし</rt></ruby>を <ruby>訳<rt>やく</rt></ruby>してくれました。金曜日も わたしは <ruby>残業<rt>ざんぎょう</rt></ruby>でしたから、ナムさんが <ruby>空港<rt>くうこう</rt></ruby>で <ruby>見送<rt>みおく</rt></ruby>ってくれました。
 - **佐藤さん:** いい <ruby>先輩<rt>せんぱい</rt></ruby>ですね。
 
 **Hỏi:** (1) Anh Tanaka định đưa mẹ Linh đi đâu, và tới đâu? (2) Anh Nam đã làm hai việc gì?
@@ -497,7 +497,7 @@ Một lời kể về sự giúp đỡ có bốn mảnh. Đọc to từ trên xu
 
 | Mảnh | Câu của Linh |
 |---|---|
-| Lúc nào | 先月、母が 日本に 来た とき、 |
+| Lúc nào | 先月、母が 日本に <ruby>来<rt>き</rt></ruby>た とき、 |
 | Khó gì | <ruby>熱<rt>ねつ</rt></ruby>が 出て、病院に 行きました。 |
 | Ai làm gì | ナムさんが <ruby>医者<rt>いしゃ</rt></ruby>の <ruby>話<rt>はなし</rt></ruby>を <ruby>訳<rt>やく</rt></ruby>してくれました。 |
 | Thấy thế nào | <ruby>本当<rt>ほんとう</rt></ruby>に <ruby>助<rt>たす</rt></ruby>かりました。 |
@@ -518,7 +518,7 @@ Một lời kể về sự giúp đỡ có bốn mảnh. Đọc to từ trên xu
 4. メールを <ruby>英語<rt>えいご</rt></ruby>に <ruby>訳<rt>やく</rt></ruby>しました。(người làm: anh Nam)
 5. 母に <ruby>付<rt>つ</rt></ruby>いて、病院へ 行きました。(người làm: anh Nam)
 6. おいしい 店に <ruby>連<rt>つ</rt></ruby>れて 行きました。(người làm: một đàn anh, <ruby>先輩<rt>せんぱい</rt></ruby>)
-7. Điền <ruby>連<rt>つ</rt></ruby>れて hoặc <ruby>付<rt>つ</rt></ruby>いて: 父が <ruby>子供<rt>こども</rt></ruby>を <ruby>公園<rt>こうえん</rt></ruby>に（①） 行きました。 妹は 母に（②） 行きました。
+7. Điền <ruby>連<rt>つ</rt></ruby>れて hoặc <ruby>付<rt>つ</rt></ruby>いて: <ruby>父<rt>ちち</rt></ruby>が <ruby>子供<rt>こども</rt></ruby>を <ruby>公園<rt>こうえん</rt></ruby>に（①） 行きました。 妹は 母に（②） 行きました。
 
 <details>
 <summary>Đáp án</summary>
@@ -575,12 +575,12 @@ Phát âm: そうだんに のる: そう dài hai nhịp. みおくる: み・�
 
 Thứ Ba, cuối giờ họp sáng. Linh đứng lên, tay cầm túi bánh mẹ mang từ Việt Nam sang.
 
-- **リン:** <ruby>皆<rt>みな</rt></ruby>さん、母が 日本に いた とき、いろいろ ありがとうございました。おかげさまで、母は <ruby>喜<rt>よろこ</rt></ruby>んで <ruby>帰<rt>かえ</rt></ruby>りました。
+- **リン:** <ruby>皆<rt>みな</rt></ruby>さん、<ruby>母<rt>はは</rt></ruby>が 日本に いた とき、いろいろ ありがとうございました。おかげさまで、母は <ruby>喜<rt>よろこ</rt></ruby>んで <ruby>帰<rt>かえ</rt></ruby>りました。
 - **佐藤さん:** それは よかったです。
 - **リン:** 母も <ruby>皆<rt>みな</rt></ruby>さんに あいさつしたいと 言っていましたが、時間が ありませんでした。これは 母からの お<ruby>礼<rt>れい</rt></ruby>です。
 - **田中さん:** わあ、うれしいです。いただきます。…あれ、この 味は…。
 - **リン:** ドリアン（sầu riêng）の お<ruby>菓子<rt>かし</rt></ruby>です。
-- **田中さん:** お母さんに、<ruby>感謝<rt>かんしゃ</rt></ruby>していると 伝えてください。…すみません、水を…。
+- **田中さん:** お<ruby>母<rt>かあ</rt></ruby>さんに、<ruby>感謝<rt>かんしゃ</rt></ruby>していると 伝えてください。…すみません、水を…。
 - **山本部長:** ははは。<ruby>困<rt>こま</rt></ruby>った ときは、<ruby>助<rt>たす</rt></ruby>け合いましょう。リンさん、田中さんに 水を お<ruby>願<rt>ねが</rt></ruby>いします。
 
 **Hỏi:** (1) Túi bánh là lời cảm ơn của ai? (2) Vì sao anh Tanaka xin nước?
@@ -638,7 +638,7 @@ Bước 3 là **kể** cho cả phòng nghe. **Nói thẳng với** anh Tanaka t
 - <ruby>資料<rt>しりょう</rt></ruby>を 作ってくれて、ありがとうございました。 = Cảm ơn anh đã làm tài liệu giúp tôi.
 - 手伝ってくれて、<ruby>助<rt>たす</rt></ruby>かりました。 = Anh giúp cho, đỡ quá.
 
-Cách nối này giống 遅れて、すみません ở tuần 37: việc trước, lời cảm ơn hay xin lỗi sau. Cảm ơn cấp trên còn có câu lịch sự hơn, bạn học ở tuần 48.
+Cách nối này giống <ruby>遅<rt>おく</rt></ruby>れて、すみません ở tuần 37: việc trước, lời cảm ơn hay xin lỗi sau. Cảm ơn cấp trên còn có câu lịch sự hơn, bạn học ở tuần 48.
 
 **Thử:** che cột phải, nói lại bốn bước bằng chuyện của bạn. Rồi cảm ơn thẳng người đó một câu.
 
@@ -700,7 +700,7 @@ Làm ra giấy hết rồi mới mở.
 9. Cảm ơn thẳng anh Tanaka vì đã dịch mail giúp bạn.
 10. "Nhờ mọi người mà tôi khỏe."
 11. Đọc to: <ruby>祖父<rt>そふ</rt></ruby> ・ <ruby>祖母<rt>そぼ</rt></ruby> ・ <ruby>両親<rt>りょうしん</rt></ruby> ・ <ruby>人形<rt>にんぎょう</rt></ruby>
-12. Đọc và trả lời: 引っ<ruby>越<rt>こ</rt></ruby>し（chuyển nhà）の <ruby>日<rt>ひ</rt></ruby>、<ruby>兄<rt>あに</rt></ruby>が 車で <ruby>荷物<rt>にもつ</rt></ruby>を <ruby>運<rt>はこ</rt></ruby>んでくれました。母は お<ruby>弁当<rt>べんとう</rt></ruby>を 作ってくれました。わたしは <ruby>兄<rt>あに</rt></ruby>に ビールを あげました。 Ai chở đồ? Ai được bia?
+12. Đọc và trả lời: 引っ<ruby>越<rt>こ</rt></ruby>し（chuyển nhà）の <ruby>日<rt>ひ</rt></ruby>、<ruby>兄<rt>あに</rt></ruby>が 車で <ruby>荷物<rt>にもつ</rt></ruby>を <ruby>運<rt>はこ</rt></ruby>んでくれました。<ruby>母<rt>はは</rt></ruby>は お<ruby>弁当<rt>べんとう</rt></ruby>を 作ってくれました。わたしは <ruby>兄<rt>あに</rt></ruby>に ビールを あげました。 Ai chở đồ? Ai được bia?
 
 <details>
 <summary>Đáp án và chỗ xem lại</summary>

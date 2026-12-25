@@ -24,7 +24,7 @@
 
 1. "Tôi đang định chuyển nhà." (引っ<ruby>越<rt>こ</rt></ruby>す)
 2. "Tôi cố đi bộ mỗi ngày."
-3. "Để khỏi đến muộn, tôi ra khỏi nhà sớm." (出る)
+3. "Để khỏi đến muộn, tôi ra khỏi nhà sớm." (<ruby>出<rt>で</rt></ruby>る)
 4. "Nhà tôi xa công ty." (<ruby>家<rt>いえ</rt></ruby>)
 
 <details>
@@ -82,7 +82,7 @@ Thứ Hai, giờ nghỉ. Trên bàn Linh có tờ tin cho thuê nhà và một q
 | 家 | gia | いえ・カ | nhà | <ruby>家賃<rt>やちん</rt></ruby>、<ruby>家具<rt>かぐ</rt></ruby>、<ruby>家族<rt>かぞく</rt></ruby> |
 | 定 | định | さだ(める)・テイ | định, cố định | <ruby>決定<rt>けってい</rt></ruby>する、<ruby>設定<rt>せってい</rt></ruby>する、<ruby>予定<rt>よてい</rt></ruby> |
 
-**Nhớ từ:** tả chỗ bạn ở: <ruby>家賃<rt>やちん</rt></ruby> đắt hay rẻ, có <ruby>家具<rt>かぐ</rt></ruby> gì, <ruby>通<rt>かよ</rt></ruby>う mất bao lâu. <ruby>決定<rt>けってい</rt></ruby>する là chữ trang trọng của 決める.
+**Nhớ từ:** tả chỗ bạn ở: <ruby>家賃<rt>やちん</rt></ruby> đắt hay rẻ, có <ruby>家具<rt>かぐ</rt></ruby> gì, <ruby>通<rt>かよ</rt></ruby>う mất bao lâu. <ruby>決定<rt>けってい</rt></ruby>する là chữ trang trọng của <ruby>決<rt>き</rt></ruby>める.
 
 **Chữ <ruby>家<rt>いえ</rt></ruby> và <ruby>定<rt>てい</rt></ruby>:** <ruby>家<rt>いえ</rt></ruby> là mái nhà, bên dưới xưa vẽ con lợn: có mái, có lợn là có nhà. <ruby>定<rt>てい</rt></ruby> cũng có mái ở trên: đặt yên một chỗ.
 
@@ -102,7 +102,7 @@ Tiếng Việt: "tôi **quyết định**…".
 
 つもりです nói ý định trong lòng. ことに しました nói cái mốc đã chốt.
 
-**Dễ nhầm:** trước こと không dùng ます: nói 行くことに しました.
+**Dễ nhầm:** trước こと không dùng ます: nói <ruby>行<rt>い</rt></ruby>くことに しました.
 
 ### 5. Luyện (8 phút)
 
@@ -227,7 +227,7 @@ Hỏi lại người đang kể: どうしてですか。 いつからですか�
 
 1. "Tôi đã phân vân."
 2. "Tôi đã quyết định bắt đầu ăn kiêng." (始める)
-3. "Tôi đã quyết định mua bảo hiểm." (<ruby>保険<rt>ほけん</rt></ruby>に 入る)
+3. "Tôi đã quyết định mua bảo hiểm." (<ruby>保険<rt>ほけん</rt></ruby>に <ruby>入<rt>はい</rt></ruby>る)
 4. Hỏi: "Anh quyết định từ bao giờ?"
 5. "Vì sống một mình, tôi đã quyết định ngày nào cũng nấu ăn." (<ruby>料理<rt>りょうり</rt></ruby>を する)
 6. Điền に hoặc を: ボランティア（　）始めることに しました。
@@ -291,7 +291,7 @@ Thứ Tư, họp sáng. Trưởng phòng Yamamoto cầm một tờ giấy. Takah
 - **リン:** わたしですか。…はい、<ruby>承知<rt>しょうち</rt></ruby>しました。
 - **山本部長:** それから、来週の 金曜日に <ruby>実施<rt>じっし</rt></ruby>する <ruby>予定<rt>よてい</rt></ruby>だった <ruby>研修<rt>けんしゅう</rt></ruby>は、<ruby>中止<rt>ちゅうし</rt></ruby>に なりました。
 - **田中さん:** みどり<ruby>商事<rt>しょうじ</rt></ruby>の <ruby>会議<rt>かいぎ</rt></ruby>は？
-- **山本部長:** あります。わたしが 会社の <ruby>代表<rt>だいひょう</rt></ruby>で 行きます。リンさんも 来てください。
+- **山本部長:** あります。わたしが 会社の <ruby>代表<rt>だいひょう</rt></ruby>で <ruby>行<rt>い</rt></ruby>きます。リンさんも <ruby>来<rt>き</rt></ruby>てください。
 
 **Hỏi:** (1) Takahashi sẽ đi đâu? (2) Việc gì bị hủy?
 
@@ -393,7 +393,7 @@ Phát âm: じんじいどう: いどう có どう kéo dài. ししゃ: し đ
 
 ### ★ 1. Nhớ lại (6 phút)
 
-1. "Tôi sẽ chuyển tới chi nhánh (công ty quyết)." (<ruby>支社<rt>ししゃ</rt></ruby>, 行く)
+1. "Tôi sẽ chuyển tới chi nhánh (công ty quyết)." (<ruby>支社<rt>ししゃ</rt></ruby>, <ruby>行<rt>い</rt></ruby>く)
 2. "Buổi đào tạo đã bị hủy."
 3. Đọc to và nói nghĩa: <ruby>部署<rt>ぶしょ</rt></ruby>, <ruby>代表<rt>だいひょう</rt></ruby>.
 4. "Anh xem giúp tôi được không ạ?"
@@ -419,7 +419,7 @@ Thứ Năm. Chị Sato nhờ Linh báo cả nhóm: buổi họp thứ Tư hằng
 - **リン:** すみません。テストの 時間を <ruby>変更<rt>へんこう</rt></ruby>していただけませんか。
 - **田中さん:** わかりました。中村さんに 聞いてみます。
 - **リン:** ありがとうございます。<ruby>皆<rt>みな</rt></ruby>さん、<ruby>予定<rt>よてい</rt></ruby>の <ruby>確認<rt>かくにん</rt></ruby>を お<ruby>願<rt>ねが</rt></ruby>いします。
-- **佐藤さん:** それから、リンさんは 来月、高橋さんの <ruby>席<rt>せき</rt></ruby>に <ruby>移<rt>うつ</rt></ruby>ってください。<ruby>荷物<rt>にもつ</rt></ruby>は 少しずつ <ruby>移<rt>うつ</rt></ruby>してくださいね。
+- **佐藤さん:** それから、リンさんは 来月、高橋さんの <ruby>席<rt>せき</rt></ruby>に <ruby>移<rt>うつ</rt></ruby>ってください。<ruby>荷物<rt>にもつ</rt></ruby>は <ruby>少<rt>すこ</rt></ruby>しずつ <ruby>移<rt>うつ</rt></ruby>してくださいね。
 
 **Hỏi:** (1) Họp đổi từ mấy giờ sang mấy giờ, vì sao? (2) Chị Sato dặn Linh làm gì?
 
@@ -536,10 +536,10 @@ Phát âm: らいねんど: らい và ねん mỗi chữ hai nhịp. せいど:
 
 Thứ Sáu. Takahashi bàn giao việc cho Linh: trông hệ thống của khách. Hai người cùng đợt nên nói thân mật; ことが あるよ là ことが あります nói thân mật.
 
-- **高橋さん:** <ruby>夜中<rt>よなか</rt></ruby>に 電話が 来ることが あるよ。
+- **高橋さん:** <ruby>夜中<rt>よなか</rt></ruby>に 電話が <ruby>来<rt>く</rt></ruby>ることが あるよ。
 - **リン:** えっ、よく 来る？
 - **高橋さん:** ううん、たまに。<ruby>停電<rt>ていでん</rt></ruby>した とき、システムが 止まることが あるから。
-- **リン:** そのときは、朝 行く？
+- **リン:** そのときは、朝 <ruby>行<rt>い</rt></ruby>く？
 - **高橋さん:** うん。でも、ラッシュの 電車は <ruby>満員<rt>まんいん</rt></ruby>だから、早い 電車が いいよ。それから…、お<ruby>客様<rt>きゃくさま</rt></ruby>の 部長と <ruby>課長<rt>かちょう</rt></ruby>が、けんかすることも ある。
 - **リン:** それも わたしの <ruby>担当<rt>たんとう</rt></ruby>？
 - **高橋さん:** ううん、それは 聞くだけ。
@@ -584,7 +584,7 @@ Thứ Sáu. Takahashi bàn giao việc cho Linh: trông hệ thống của khác
 
 - 朝ご<ruby>飯<rt>はん</rt></ruby>を 食べない**ことが あります**。 = Thỉnh thoảng tôi không ăn sáng.
 - 仕事で <ruby>夜中<rt>よなか</rt></ruby>に <ruby>起<rt>お</rt></ruby>きる**ことが あります**。 = Vì công việc, đôi khi tôi dậy nửa đêm.
-- 電車が 遅れる**ことが あります**。 = Tàu đôi khi trễ.
+- 電車が <ruby>遅<rt>おく</rt></ruby>れる**ことが あります**。 = Tàu đôi khi trễ.
 
 **Bạn thấy gì giống nhau?** Việc này xảy ra một lần trong đời hay lâu lâu lại có?
 

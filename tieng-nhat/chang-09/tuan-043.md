@@ -48,7 +48,7 @@ Trưa thứ Hai, ở phòng nghỉ. Chị Sato muốn cả nhóm đi chơi để
 - **佐藤さん:** 田中さんは <ruby>歌<rt>うた</rt></ruby>うのが 好きですね。
 - **リン:** すみません、わたしは <ruby>歌<rt>うた</rt></ruby>うのが <ruby>苦手<rt>にがて</rt></ruby>です。テニスは どうですか。
 - **田中さん:** テニスですか。わたしは <ruby>走<rt>はし</rt></ruby>るのが <ruby>速<rt>はや</rt></ruby>いですから、<ruby>大丈夫<rt>だいじょうぶ</rt></ruby>ですよ。
-- **佐藤さん:** そうですか。今朝、エレベーターまで <ruby>走<rt>はし</rt></ruby>っていましたが、遅かったですよ。
+- **佐藤さん:** そうですか。今朝、エレベーターまで <ruby>走<rt>はし</rt></ruby>っていましたが、<ruby>遅<rt>おそ</rt></ruby>かったですよ。
 - **田中さん:** ……カラオケに しましょう。
 - **佐藤さん:** じゃあ、テニスの あとで、カラオケに 行きましょう。
 
@@ -358,7 +358,7 @@ Thứ Tư, ăn trưa với khách. Chị Suzuki hỏi chuyện Linh.
 
 ### 4. Mẫu câu (8 phút)
 
-Tuần trước phần tả đứng trước một danh từ: 人, <ruby>絵<rt>え</rt></ruby>, 店. Giờ thay danh từ đó bằng の.
+Tuần trước phần tả đứng trước một danh từ: <ruby>人<rt>ひと</rt></ruby>, <ruby>絵<rt>え</rt></ruby>, 店. Giờ thay danh từ đó bằng の.
 
 | Câu thường | Đưa cái muốn nói xuống cuối |
 |---|---|
@@ -517,7 +517,7 @@ Người ta nhớ nhầm. Đừng nói cộc "<ruby>違<rt>ちが</rt></ruby>い
 3. Chọn câu sửa lịch sự: (a) あの、すみません。好きなのは テニスです。 (b) <ruby>違<rt>ちが</rt></ruby>います。テニスです。
 4. "Hồi cấp ba, tôi thích môn địa lý."
 5. "Cái tôi muốn mua là từ điển."
-6. "Người đến muộn nhất là anh Tanaka." (dùng 一<ruby>番<rt>ばん</rt></ruby>)
+6. "Người đến muộn nhất là anh Tanaka." (dùng <ruby>一<rt>いち</rt></ruby><ruby>番<rt>ばん</rt></ruby>)
 7. Đáp bằng のは: 仕事で 何が <ruby>重要<rt>じゅうよう</rt></ruby>ですか。
 
 <details>
@@ -572,12 +572,12 @@ Phát âm: すうがく và こうこう: âm đầu kéo dài hai nhịp.
 
 Thứ Sáu. Sáng ra, phòng họp mở toang.
 
-- **佐藤さん:** <ruby>昨日<rt>きのう</rt></ruby>、<ruby>会議室<rt>かいぎしつ</rt></ruby>の <ruby>鍵<rt>かぎ</rt></ruby>を かけるのを <ruby>忘<rt>わす</rt></ruby>れた 人が います。
+- **佐藤さん:** <ruby>昨日<rt>きのう</rt></ruby>、<ruby>会議室<rt>かいぎしつ</rt></ruby>の <ruby>鍵<rt>かぎ</rt></ruby>を かけるのを <ruby>忘<rt>わす</rt></ruby>れた <ruby>人<rt>ひと</rt></ruby>が います。
 - **リン:** すみません、わたしかもしれません。うっかりしていました。
 - **田中さん:** テーブルに <ruby>名刺入<rt>めいしい</rt></ruby>れが ありましたよ。リンさんのですか。
 - **リン:** いいえ、わたしのじゃありません。
 - **佐藤さん:** ……あ、それ、わたしのです。
-- **田中さん:** じゃあ、<ruby>最後<rt>さいご</rt></ruby>に <ruby>部屋<rt>へや</rt></ruby>を 出たのは…。
+- **田中さん:** じゃあ、<ruby>最後<rt>さいご</rt></ruby>に <ruby>部屋<rt>へや</rt></ruby>を <ruby>出<rt>で</rt></ruby>たのは…。
 - **佐藤さん:** わたしですね。<ruby>全然<rt>ぜんぜん</rt></ruby> 気が つきませんでした。リンさん、ごめんね。
 - **リン:** いいえ。いい 思い出に なります。
 
@@ -614,7 +614,7 @@ Thứ Sáu. Sáng ra, phòng họp mở toang.
 |---|---|---|---|---|
 | 知 | tri | し(る)・チ | biết | <ruby>知<rt>し</rt></ruby>らせる、<ruby>知<rt>し</rt></ruby>ります、<ruby>承知<rt>しょうち</rt></ruby>しました |
 
-**Nhớ từ:** kể một mạch: うっかり → <ruby>鍵<rt>かぎ</rt></ruby>を かけるのを <ruby>忘<rt>わす</rt></ruby>れた → 気が ついた → <ruby>上司<rt>じょうし</rt></ruby>に <ruby>知<rt>し</rt></ruby>らせた. <ruby>名刺入<rt>めいしい</rt></ruby>れ là <ruby>名刺<rt>めいし</rt></ruby> + 入れ (đồ đựng). 思い出 là kỷ niệm, khác 思い出す (nhớ ra).
+**Nhớ từ:** kể một mạch: うっかり → <ruby>鍵<rt>かぎ</rt></ruby>を かけるのを <ruby>忘<rt>わす</rt></ruby>れた → 気が ついた → <ruby>上司<rt>じょうし</rt></ruby>に <ruby>知<rt>し</rt></ruby>らせた. <ruby>名刺入<rt>めいしい</rt></ruby>れ là <ruby>名刺<rt>めいし</rt></ruby> + <ruby>入<rt>い</rt></ruby>れ (đồ đựng). 思い出 là kỷ niệm, khác 思い<ruby>出<rt>だ</rt></ruby>す (nhớ ra).
 
 **Chữ <ruby>知<rt>し</rt></ruby>:** âm Hán Việt "tri", như "tri thức": biết.
 
@@ -635,7 +635,7 @@ Danh từ và な-tính từ thì thêm な trước のを. Việc **chưa kị
 ### 5. Luyện (8 phút)
 
 1. "Tôi quên mua sữa." (sữa: ミルク)
-2. "Tôi quên đem hộp danh thiếp tới." (đem tới: 持って来る)
+2. "Tôi quên đem hộp danh thiếp tới." (đem tới: 持って<ruby>来<rt>く</rt></ruby>る)
 3. Chọn câu đúng: (a) <ruby>送<rt>おく</rt></ruby>ったのを <ruby>忘<rt>わす</rt></ruby>れたので、今 <ruby>送<rt>おく</rt></ruby>ります。 (b) <ruby>送<rt>おく</rt></ruby>るのを <ruby>忘<rt>わす</rt></ruby>れたので、今 <ruby>送<rt>おく</rt></ruby>ります。
 4. "Bạn có biết mai là ngày nghỉ không?"
 5. Đáp "không biết" cho câu 4.

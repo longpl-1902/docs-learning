@@ -28,14 +28,14 @@ Viết đáp án ra giấy, làm hết rồi mới mở.
 
 1. "Tôi đọc được mail tiếng Nhật."
 2. "Ngày mai tôi không đến được."
-3. "Tôi đã nghe điện thoại được." (電話に 出る, ý: trước thì chưa)
+3. "Tôi đã nghe điện thoại được." (電話に <ruby>出<rt>で</rt></ruby>る, ý: trước thì chưa)
 4. "Tôi đang định để dành tiền."
 5. "Theo lịch, hệ thống hoàn thành cuối tháng."
 6. "Tôi không có ý định đổi việc."
-7. Điền ために hoặc ように: <ruby>会議<rt>かいぎ</rt></ruby>に 遅れない（　）、早く <ruby>家<rt>いえ</rt></ruby>を 出ます。
+7. Điền ために hoặc ように: <ruby>会議<rt>かいぎ</rt></ruby>に <ruby>遅<rt>おく</rt></ruby>れない（　）、早く <ruby>家<rt>いえ</rt></ruby>を 出ます。
 8. Điền ために hoặc ように: 説明書を 作る（　）、<ruby>画面<rt>がめん</rt></ruby>の <ruby>写真<rt>しゃしん</rt></ruby>を <ruby>撮<rt>と</rt></ruby>ります。
 9. "Tôi cố ghi vào sổ."
-10. "Tôi đã quyết định đi làm sớm." (早く 来る)
+10. "Tôi đã quyết định đi làm sớm." (早く <ruby>来<rt>く</rt></ruby>る)
 11. "(Đã có quyết định) giờ họp sẽ đổi."
 12. "Đôi khi tôi tăng ca."
 
@@ -111,7 +111,7 @@ Còn vướng: xem lại tuần 53, ngày 2, 4 và 5.
 
 **Trạm C. Mục đích:** ために, ように, ように しています
 
-Khung: **安全の ために**、テストを <ruby>増<rt>ふ</rt></ruby>やします。 **<ruby>間違<rt>まちが</rt></ruby>えないように**、二<ruby>回<rt>かい</rt></ruby> <ruby>確<rt>たし</rt></ruby>かめます。
+Khung: **安全の ために**、テストを <ruby>増<rt>ふ</rt></ruby>やします。 **<ruby>間違<rt>まちが</rt></ruby>えないように**、<ruby>二<rt>に</rt></ruby><ruby>回<rt>かい</rt></ruby> <ruby>確<rt>たし</rt></ruby>かめます。
 
 1. "Để giảm chi phí, tôi giảm giấy tờ."
 2. "Để mọi người hiểu được, tôi cho biểu đồ vào."
@@ -136,7 +136,7 @@ Còn vướng: xem lại tuần 54, ngày 3, 4 và 5.
 
 Khung: 毎朝 <ruby>確認<rt>かくにん</rt></ruby>する**ことに しました**。 <ruby>担当<rt>たんとう</rt></ruby>する**ことに なりました**。
 
-Ba câu dễ lẫn: 行くつもりです (định trong lòng) ・ 行くことに しました (đã cân nhắc và chốt) ・ 行く <ruby>予定<rt>よてい</rt></ruby>です (đã vào lịch).
+Ba câu dễ lẫn: <ruby>行<rt>い</rt></ruby>くつもりです (định trong lòng) ・ 行くことに しました (đã cân nhắc và chốt) ・ 行く <ruby>予定<rt>よてい</rt></ruby>です (đã vào lịch).
 
 1. "Tôi được giao (đã quyết) phụ trách việc của Takahashi."
 2. "Tôi tự quyết: thứ Sáu nào cũng báo cáo."
@@ -268,7 +268,7 @@ Thứ Hai, trước giờ họp, ba người gửi kế hoạch tuần vào nhó
 > **今週の <ruby>予定<rt>よてい</rt></ruby>: <ruby>中村<rt>なかむら</rt></ruby>**
 >
 > テストは 水曜日に <ruby>開始<rt>かいし</rt></ruby>することに なりました。
-> 夜の テストも あるので、木曜日は 午後から 来ます。<ruby>問題<rt>もんだい</rt></ruby>が ない ことを <ruby>確<rt>たし</rt></ruby>かめるために、二<ruby>回<rt>かい</rt></ruby> テストする <ruby>予定<rt>よてい</rt></ruby>です。
+> 夜の テストも あるので、木曜日は 午後から <ruby>来<rt>き</rt></ruby>ます。<ruby>問題<rt>もんだい</rt></ruby>が ない ことを <ruby>確<rt>たし</rt></ruby>かめるために、<ruby>二<rt>に</rt></ruby><ruby>回<rt>かい</rt></ruby> テストする <ruby>予定<rt>よてい</rt></ruby>です。
 
 **Hỏi:**
 
@@ -339,11 +339,11 @@ Bài Linh chuẩn bị cho họp sáng thứ Hai. Đọc to, nghỉ một nhịp
 - まず（trước hết）、水曜日に テストを <ruby>開始<rt>かいし</rt></ruby>する <ruby>予定<rt>よてい</rt></ruby>です。
 - 金曜日までに 終わる <ruby>予定<rt>よてい</rt></ruby>です。
 - 木曜日は、みどり商事に オンラインで 発表する <ruby>予定<rt>よてい</rt></ruby>です。
-- お<ruby>客様<rt>きゃくさま</rt></ruby>が すぐ 分かるように、図を <ruby>増<rt>ふ</rt></ruby>やすつもりです。
+- お<ruby>客様<rt>きゃくさま</rt></ruby>が すぐ <ruby>分<rt>わ</rt></ruby>かるように、図を <ruby>増<rt>ふ</rt></ruby>やすつもりです。
 - 発表の 前に、もう 一度 音声を <ruby>確<rt>たし</rt></ruby>かめようと 思っています。
 - <ruby>次<rt>つぎ</rt></ruby>に（tiếp theo）、今月の <ruby>目標<rt>もくひょう</rt></ruby>です。
 - お<ruby>客様<rt>きゃくさま</rt></ruby>の <ruby>質問<rt>しつもん</rt></ruby>に、一人で <ruby>答<rt>こた</rt></ruby>えられるように なることです。
-- 前は 電話にも 出られませんでしたが、今は 出られるように なりました。
+- 前は 電話にも <ruby>出<rt>で</rt></ruby>られませんでしたが、今は 出られるように なりました。
 - でも、長い <ruby>質問<rt>しつもん</rt></ruby>には まだ なかなか <ruby>答<rt>こた</rt></ruby>えられません。
 - 毎朝 <ruby>10分<rt>じゅっぷん</rt></ruby>、<ruby>質問<rt>しつもん</rt></ruby>に <ruby>答<rt>こた</rt></ruby>える <ruby>練習<rt>れんしゅう</rt></ruby>を するように しています。
 - 最後に（cuối cùng）、お<ruby>願<rt>ねが</rt></ruby>いです。田中さん、<ruby>今日<rt>きょう</rt></ruby>の 午後、一度 発表を 聞いていただけませんか。

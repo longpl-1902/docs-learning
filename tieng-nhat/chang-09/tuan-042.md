@@ -43,13 +43,13 @@
 
 Sáng thứ Hai. Chị Suzuki bận, nên một đồng nghiệp của chị là anh Ogawa (<ruby>小川<rt>おがわ</rt></ruby>さん) tới một mình. Linh chưa gặp anh bao giờ. Linh ra quầy lễ tân, gọi máy nội bộ lên hỏi chị Sato.
 
-- **リン:** <ruby>佐藤<rt>さとう</rt></ruby>さん、<ruby>受付<rt>うけつけ</rt></ruby>に 男の 人が <ruby>三人<rt>さんにん</rt></ruby> います。小川さんは どなたですか。
+- **リン:** <ruby>佐藤<rt>さとう</rt></ruby>さん、<ruby>受付<rt>うけつけ</rt></ruby>に 男の <ruby>人<rt>ひと</rt></ruby>が <ruby>三人<rt>さんにん</rt></ruby> います。小川さんは どなたですか。
 - **佐藤さん:** <ruby>眼鏡<rt>めがね</rt></ruby>を かけている 人ですよ。
 - **リン:** <ruby>眼鏡<rt>めがね</rt></ruby>を かけている 人は 二人 います。
 - **佐藤さん:** じゃあ、ひげの <ruby>男性<rt>だんせい</rt></ruby>です。
 - **リン:** ひげの <ruby>男性<rt>だんせい</rt></ruby>も 二人 います。
 - **佐藤さん:** そうですか。じゃあ、スマホで 小川さんに 電話しますね。
-- **リン:** ……あっ、分かりました。今、電話している 人ですね！すぐ 行きます。
+- **リン:** ……あっ、<ruby>分<rt>わ</rt></ruby>かりました。今、電話している 人ですね！すぐ 行きます。
 
 **Hỏi:** (1) Vì sao câu "người đang đeo kính" chưa đủ? (2) Chị Sato làm gì để Linh nhận ra anh Ogawa?
 
@@ -85,7 +85,7 @@ Trước mặt khách, người Nhật nói <ruby>方<rt>かた</rt></ruby> (v�
 |---|---|---|---|---|
 | 太 | thái | ふと(い)・タイ | to, béo | <ruby>太<rt>ふと</rt></ruby>る、<ruby>太<rt>ふと</rt></ruby>い |
 
-**Nhớ từ:** ghép thành cặp: <ruby>男性<rt>だんせい</rt></ruby> – <ruby>女性<rt>じょせい</rt></ruby>, <ruby>太<rt>ふと</rt></ruby>る – やせる. Hai từ sau tả dáng người thì đi với ている: **<ruby>太<rt>ふと</rt></ruby>っている** (béo), **やせている** (gầy). <ruby>似<rt>に</rt></ruby>る cũng vậy: 母に <ruby>似<rt>に</rt></ruby>ています (tôi giống mẹ).
+**Nhớ từ:** ghép thành cặp: <ruby>男性<rt>だんせい</rt></ruby> – <ruby>女性<rt>じょせい</rt></ruby>, <ruby>太<rt>ふと</rt></ruby>る – やせる. Hai từ sau tả dáng người thì đi với ている: **<ruby>太<rt>ふと</rt></ruby>っている** (béo), **やせている** (gầy). <ruby>似<rt>に</rt></ruby>る cũng vậy: <ruby>母<rt>はは</rt></ruby>に <ruby>似<rt>に</rt></ruby>ています (tôi giống mẹ).
 
 **Cẩn thận:** ở công ty, đừng tả người khác là béo hay gầy. Chỉ dùng cho mình, cho con vật, hoặc chuyện trong nhà.
 
@@ -98,7 +98,7 @@ Bạn đã biết: phần tả đứng **trước** danh từ. **わたしの** 
 | Câu bạn đã biết | 🟨 phần tả | 🟦 người |
 |---|---|---|
 | あの 人は <ruby>眼鏡<rt>めがね</rt></ruby>を かけています。 | <ruby>眼鏡<rt>めがね</rt></ruby>を かけている | 人 |
-| あの <ruby>女性<rt>じょせい</rt></ruby>は 上着を 着ています。 | 上着を 着ている | <ruby>女性<rt>じょせい</rt></ruby> |
+| あの <ruby>女性<rt>じょせい</rt></ruby>は 上着を <ruby>着<rt>き</rt></ruby>ています。 | 上着を 着ている | <ruby>女性<rt>じょせい</rt></ruby> |
 | あの <ruby>男性<rt>だんせい</rt></ruby>は 電話しています。 | 電話している | <ruby>男性<rt>だんせい</rt></ruby> |
 
 **Bạn thấy gì giống nhau?** Trong cột 🟨, chữ ます đi đâu?
@@ -161,7 +161,7 @@ Phát âm: nói chuyện nhanh, người Nhật thường nuốt い: かけて�
 
 1. "Người đang đọc sách."
 2. "Người đang đeo kính là anh Tanaka."
-3. Thể た và thể ない của 来ます.
+3. Thể た và thể ない của <ruby>来<rt>き</rt></ruby>ます.
 4. "Có một chiếc ô." (ô: vật)
 
 <details>
@@ -180,11 +180,11 @@ Trưa thứ Ba. Linh nhặt được một chiếc nhẫn trong phòng họp.
 
 - **リン:** 佐藤さん、<ruby>会議室<rt>かいぎしつ</rt></ruby>に <ruby>指輪<rt>ゆびわ</rt></ruby>が ありました。
 - **佐藤さん:** きれいな <ruby>指輪<rt>ゆびわ</rt></ruby>ですね。<ruby>昨日<rt>きのう</rt></ruby> 来た <ruby>女性<rt>じょせい</rt></ruby>のかもしれません。
-- **リン:** 黒い <ruby>手袋<rt>てぶくろ</rt></ruby>を していた 人ですか。
+- **リン:** 黒い <ruby>手袋<rt>てぶくろ</rt></ruby>を していた <ruby>人<rt>ひと</rt></ruby>ですか。
 - **佐藤さん:** ええ（vâng）。電話してください。
 - **<ruby>田中<rt>たなか</rt></ruby>さん:** あの、すみません。その <ruby>指輪<rt>ゆびわ</rt></ruby>、わたしのです。
 - **佐藤さん:** え？田中さんは <ruby>指輪<rt>ゆびわ</rt></ruby>を しない 人でしょう。
-- **田中さん:** 来週、母に あげる <ruby>指輪<rt>ゆびわ</rt></ruby>なんです。
+- **田中さん:** 来週、<ruby>母<rt>はは</rt></ruby>に あげる <ruby>指輪<rt>ゆびわ</rt></ruby>なんです。
 - **佐藤さん:** そうですか。電話する前で、よかったです。
 
 **Hỏi:** (1) Lúc đầu chị Sato nghĩ nhẫn là của ai? (2) Thật ra anh Tanaka mua nó để làm gì?
@@ -223,7 +223,7 @@ Trưa thứ Ba. Linh nhặt được một chiếc nhẫn trong phòng họp.
 |---|---|---|---|---|
 | 服 | phục | フク | quần áo | <ruby>服<rt>ふく</rt></ruby> |
 
-**Nhớ từ:** nhẫn, găng tay, đồ trang sức đều đi với する: <ruby>指輪<rt>ゆびわ</rt></ruby>を している. スーツ và <ruby>服<rt>ふく</rt></ruby> đi với 着る. Còn <ruby>似合<rt>にあ</rt></ruby>う là câu khen: **よく<ruby>似合<rt>にあ</rt></ruby>いますね** (hợp quá nhỉ). Với <ruby>格好<rt>かっこう</rt></ruby> và <ruby>髪型<rt>かみがた</rt></ruby>, hỏi bằng どんな: どんな <ruby>髪型<rt>かみがた</rt></ruby>ですか.
+**Nhớ từ:** nhẫn, găng tay, đồ trang sức đều đi với する: <ruby>指輪<rt>ゆびわ</rt></ruby>を している. スーツ và <ruby>服<rt>ふく</rt></ruby> đi với <ruby>着<rt>き</rt></ruby>る. Còn <ruby>似合<rt>にあ</rt></ruby>う là câu khen: **よく<ruby>似合<rt>にあ</rt></ruby>いますね** (hợp quá nhỉ). Với <ruby>格好<rt>かっこう</rt></ruby> và <ruby>髪型<rt>かみがた</rt></ruby>, hỏi bằng どんな: どんな <ruby>髪型<rt>かみがた</rt></ruby>ですか.
 
 **Chữ <ruby>服<rt>ふく</rt></ruby>:** đọc ふく, giống trong âm Hán Việt "y phục".
 
@@ -237,7 +237,7 @@ Hôm qua phần tả là việc **đang** làm. Hôm nay đổi đuôi, vẫn l�
 | **không** (lúc này) | người đang không đeo nhẫn | <ruby>指輪<rt>ゆびわ</rt></ruby>を **していない** | 人 |
 | **không** (xưa nay) | người không bao giờ đeo nhẫn | <ruby>指輪<rt>ゆびわ</rt></ruby>を **しない** | 人 |
 | **đã** | người đã đến hôm qua | <ruby>昨日<rt>きのう</rt></ruby>  **来た** | 人 |
-| **sẽ** | người tuần sau sẽ đến | 来週  **来る** | 人 |
+| **sẽ** | người tuần sau sẽ đến | 来週  **<ruby>来<rt>く</rt></ruby>る** | 人 |
 
 **Bạn thấy gì giống nhau?** Đuôi nào cũng là thể thường, và 🟦 luôn đứng cuối.
 
@@ -286,7 +286,7 @@ Hôm qua phần tả là việc **đang** làm. Hôm nay đổi đuôi, vẫn l�
 1. 会社を 休んだ 人 là: (a) người đã nghỉ làm (b) công ty mà người đó đã nghỉ (c) người sắp nghỉ làm
 2. Chọn cụm đúng cho "người không hút thuốc": (a) たばこを <ruby>吸<rt>す</rt></ruby>わないの 人 (b) たばこを <ruby>吸<rt>す</rt></ruby>わない 人 (c) たばこを <ruby>吸<rt>す</rt></ruby>いません 人
 3. Đổi thành cụm "người…": あの 人は 先月 入社しました。
-4. Điền đúng đuôi: "người tối nay sẽ về muộn": <ruby>今晩<rt>こんばん</rt></ruby> 遅く（　）人（<ruby>帰<rt>かえ</rt></ruby>ります）
+4. Điền đúng đuôi: "người tối nay sẽ về muộn": <ruby>今晩<rt>こんばん</rt></ruby> <ruby>遅<rt>おそ</rt></ruby>く（　）人（<ruby>帰<rt>かえ</rt></ruby>ります）
 5. "Người đeo găng tay đen là ai?"
 6. "Người đang không đeo kính là chị Sato."
 7. Khen đồng nghiệp: "Bộ vest hợp với anh lắm."
@@ -348,10 +348,10 @@ Thứ Tư. Trên tường phòng phát triển mới treo một bức tranh vẽ
 - **田中さん:** だれだと 思いますか。
 - **リン:** 佐藤さんが かいた <ruby>絵<rt>え</rt></ruby>ですか。
 - **佐藤さん:** いいえ、わたしは <ruby>絵<rt>え</rt></ruby>が 下手です。
-- **<ruby>山本<rt>やまもと</rt></ruby>部長:** わたしが かきました。父が <ruby>建<rt>た</rt></ruby>てた <ruby>家<rt>いえ</rt></ruby>ですよ。
+- **<ruby>山本<rt>やまもと</rt></ruby>部長:** わたしが かきました。<ruby>父<rt>ちち</rt></ruby>が <ruby>建<rt>た</rt></ruby>てた <ruby>家<rt>いえ</rt></ruby>ですよ。
 - **リン:** 部長が かいたんですか。すごいですね。
 - **田中さん:** 部長、この <ruby>絵<rt>え</rt></ruby>は <ruby>売<rt>う</rt></ruby>れますね。
-- **山本部長:** いいえ。<ruby>妻<rt>つま</rt></ruby>（vợ tôi）が 一<ruby>番<rt>ばん</rt></ruby> <ruby>嫌<rt>きら</rt></ruby>いな <ruby>絵<rt>え</rt></ruby>ですから、会社に 持って来ました。
+- **山本部長:** いいえ。<ruby>妻<rt>つま</rt></ruby>（vợ tôi）が <ruby>一<rt>いち</rt></ruby><ruby>番<rt>ばん</rt></ruby> <ruby>嫌<rt>きら</rt></ruby>いな <ruby>絵<rt>え</rt></ruby>ですから、会社に 持って<ruby>来<rt>き</rt></ruby>ました。
 
 **Hỏi:** (1) Ngôi nhà trong tranh do ai xây? (2) Vì sao bức tranh lại ở công ty?
 
@@ -616,11 +616,11 @@ Phát âm: けんきゅう có hai chỗ giữ nhịp: け・ん・きゅ・う.
 
 Thứ Sáu. Lịch chiều nay ghi tên một vị khách họ `東`. Chữ này Linh đã học ở tuần 28, đọc là ひがし.
 
-- **リン:** 佐藤さん、午後、ひがし<ruby>課長<rt>かちょう</rt></ruby>が 来ますね。
+- **リン:** 佐藤さん、午後、ひがし<ruby>課長<rt>かちょう</rt></ruby>が <ruby>来<rt>き</rt></ruby>ますね。
 - **佐藤さん:** ああ、その <ruby>名字<rt>みょうじ</rt></ruby>は「あずま」と 読みますよ。
 - **リン:** えっ、「あずま」という <ruby>名字<rt>みょうじ</rt></ruby>が あるんですか。
-- **佐藤さん:** はい。お<ruby>客様<rt>きゃくさま</rt></ruby>の <ruby>名字<rt>みょうじ</rt></ruby>の 読み<ruby>方<rt>かた</rt></ruby>は、会う前に <ruby>調<rt>しら</rt></ruby>べたほうが いいですよ。
-- **リン:** 分かりました。あずま<ruby>課長<rt>かちょう</rt></ruby>と 食事する 店は <ruby>決<rt>き</rt></ruby>まりましたか。
+- **佐藤さん:** はい。お<ruby>客様<rt>きゃくさま</rt></ruby>の <ruby>名字<rt>みょうじ</rt></ruby>の 読み<ruby>方<rt>かた</rt></ruby>は、<ruby>会<rt>あ</rt></ruby>う前に <ruby>調<rt>しら</rt></ruby>べたほうが いいですよ。
+- **リン:** <ruby>分<rt>わ</rt></ruby>かりました。あずま<ruby>課長<rt>かちょう</rt></ruby>と 食事する 店は <ruby>決<rt>き</rt></ruby>まりましたか。
 - **佐藤さん:** *(chỉ lên bản đồ, chỗ ghi `東通り`)* この 通りの「はる」という 店に <ruby>決<rt>き</rt></ruby>めました。
 - **リン:** あずま<ruby>通<rt>どお</rt></ruby>りですね。
 - **佐藤さん:** いいえ、それは「ひがし<ruby>通<rt>どお</rt></ruby>り」です。
@@ -674,7 +674,7 @@ Thứ Sáu. Lịch chiều nay ghi tên một vị khách họ `東`. Chữ này
 
 Tiếng Việt: quán **tên là** Haru. Tiếng Nhật: Haru **という** quán. Vẫn là quy tắc cũ: cái chính đứng cuối.
 
-という dùng khi tên còn **lạ** với người nghe hoặc với bạn: "một quán tên là…". Cả hai đã quen thì bỏ: nói với chị Sato thì chỉ 田中さん, không nói 田中という 人.
+という dùng khi tên còn **lạ** với người nghe hoặc với bạn: "một quán tên là…". Cả hai đã quen thì bỏ: nói với chị Sato thì chỉ 田中さん, không nói 田中という <ruby>人<rt>ひと</rt></ruby>.
 
 **Dễ nhầm:** 店という「はる」 là sai, vì xếp theo thứ tự tiếng Việt.
 
@@ -726,13 +726,13 @@ Viết ra giấy, làm hết rồi mới mở.
 
 1. "Người đang đọc báo."
 2. "Người phụ nữ đang mặc vest."
-3. Sửa một chỗ sai: <ruby>眼鏡<rt>めがね</rt></ruby>を かけているの 人
-4. Sửa một chỗ sai: <ruby>昨日<rt>きのう</rt></ruby> 来ました 人
+3. Sửa một chỗ sai: <ruby>眼鏡<rt>めがね</rt></ruby>を かけているの <ruby>人<rt>ひと</rt></ruby>
+4. Sửa một chỗ sai: <ruby>昨日<rt>きのう</rt></ruby> <ruby>来<rt>き</rt></ruby>ました 人
 5. "Người không uống cà phê."
 6. "Bức ảnh tôi chụp."
-7. Sửa một chỗ sai: 母は 作った <ruby>料理<rt>りょうり</rt></ruby>
+7. Sửa một chỗ sai: <ruby>母<rt>はは</rt></ruby>は 作った <ruby>料理<rt>りょうり</rt></ruby>
 8. 佐藤さんが 読んでいる 本 và 本を 読んでいる 佐藤さん khác nhau thế nào?
-9. Ghép: これは <ruby>工場<rt>こうじょう</rt></ruby>です。父が <ruby>働<rt>はたら</rt></ruby>いています。
+9. Ghép: これは <ruby>工場<rt>こうじょう</rt></ruby>です。<ruby>父<rt>ちち</rt></ruby>が <ruby>働<rt>はたら</rt></ruby>いています。
 10. "Người đàn ông đeo găng tay là trưởng bộ phận."
 11. "Quán tên là Haru."
 12. Khen: "Kiểu tóc mới hợp với chị lắm."

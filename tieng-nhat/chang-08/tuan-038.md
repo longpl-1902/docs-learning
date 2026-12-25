@@ -41,7 +41,7 @@
 
 Sáng thứ Hai. <ruby>田中<rt>たなか</rt></ruby>さん vào phòng, chân đi khập khiễng.
 
-- **リン:** 田中さん、その 足、どうしたんですか。
+- **リン:** 田中さん、その <ruby>足<rt>あし</rt></ruby>、どうしたんですか。
 - **田中さん:** <ruby>週末<rt>しゅうまつ</rt></ruby>の サッカーで けがを したんです。
 - **リン:** <ruby>病院<rt>びょういん</rt></ruby>に 行きましたか。
 - **田中さん:** いいえ。すぐ <ruby>治<rt>なお</rt></ruby>りますよ。
@@ -223,10 +223,10 @@ Người bị cảm, người khuyên. Che cột phải, nói thử trước.
 | Nghe | Khuyên |
 |---|---|
 | <ruby>熱<rt>ねつ</rt></ruby>が あるんです。 | <ruby>体温<rt>たいおん</rt></ruby>を はかった（đo）ほうが いいですよ。 |
-| <ruby>体<rt>からだ</rt></ruby>が <ruby>冷<rt>ひ</rt></ruby>えたんです。 | お<ruby>風呂<rt>ふろ</rt></ruby>に 入ったほうが いいですよ。 |
-| 足が <ruby>痛<rt>いた</rt></ruby>いんです。 | <ruby>冷<rt>ひ</rt></ruby>やしたほうが いいですよ。 |
+| <ruby>体<rt>からだ</rt></ruby>が <ruby>冷<rt>ひ</rt></ruby>えたんです。 | お<ruby>風呂<rt>ふろ</rt></ruby>に <ruby>入<rt>はい</rt></ruby>ったほうが いいですよ。 |
+| <ruby>足<rt>あし</rt></ruby>が <ruby>痛<rt>いた</rt></ruby>いんです。 | <ruby>冷<rt>ひ</rt></ruby>やしたほうが いいですよ。 |
 | のどが <ruby>痛<rt>いた</rt></ruby>いんです。 | <ruby>冷<rt>つめ</rt></ruby>たい 飲み<ruby>物<rt>もの</rt></ruby>を 飲まないほうが いいですよ。 |
-| <ruby>眠<rt>ねむ</rt></ruby>いんです。 | 少し <ruby>眠<rt>ねむ</rt></ruby>ったほうが いいですよ。 |
+| <ruby>眠<rt>ねむ</rt></ruby>いんです。 | <ruby>少<rt>すこ</rt></ruby>し <ruby>眠<rt>ねむ</rt></ruby>ったほうが いいですよ。 |
 
 Người ốm ra về, bạn chúc お<ruby>大事<rt>だいじ</rt></ruby>に (おだいじに).
 
@@ -281,7 +281,7 @@ Phát âm: ちゅうしゃ là ba nhịp ちゅ・う・しゃ. Đừng đọc t
 1. Khuyên: "Đừng để lạnh người thì hơn."
 2. Nói bằng tiếng Nhật: "ngủ thiếp đi", "đắng".
 3. Câu chúc người ốm khi họ về.
-4. Thể từ điển và thể た của 出ます.
+4. Thể từ điển và thể た của <ruby>出<rt>で</rt></ruby>ます.
 
 <details>
 <summary>Đáp án</summary>
@@ -301,7 +301,7 @@ Thứ Tư, 10 giờ. 田中さん vẫn chưa tới. 佐藤さん vừa nghe đi
 - **リン:** えっ！<ruby>大丈夫<rt>だいじょうぶ</rt></ruby>ですか。
 - **佐藤さん:** <ruby>頭<rt>あたま</rt></ruby>を <ruby>打<rt>う</rt></ruby>った（đập）ので、<ruby>入院<rt>にゅういん</rt></ruby>しました。<ruby>指<rt>ゆび</rt></ruby>からも <ruby>血<rt>ち</rt></ruby>が 出ています。でも、あさって <ruby>退院<rt>たいいん</rt></ruby>します。
 - **リン:** どうして <ruby>転<rt>ころ</rt></ruby>んだんですか。
-- **佐藤さん:** 急に <ruby>子供<rt>こども</rt></ruby>が 道に 出たので、止まったんです。足も まだ <ruby>治<rt>なお</rt></ruby>っていませんから…。
+- **佐藤さん:** <ruby>急<rt>きゅう</rt></ruby>に <ruby>子供<rt>こども</rt></ruby>が 道に 出たので、止まったんです。<ruby>足<rt>あし</rt></ruby>も まだ <ruby>治<rt>なお</rt></ruby>っていませんから…。
 - **リン:** お<ruby>見舞<rt>みま</rt></ruby>いに 行くとき、何を <ruby>持<rt>も</rt></ruby>って 行きますか。
 - **佐藤さん:** 小さい お<ruby>菓子<rt>かし</rt></ruby>が いいですね。<ruby>明日<rt>あした</rt></ruby>、<ruby>一緒<rt>いっしょ</rt></ruby>に 行きましょう。
 
@@ -347,7 +347,7 @@ Thứ Tư, 10 giờ. 田中さん vẫn chưa tới. 佐藤さん vừa nghe đi
 
 - 会社を 出る**とき**、「お先に <ruby>失礼<rt>しつれい</rt></ruby>します」と 言います。 = Khi (sắp) rời công ty, nói "tôi xin về trước".
 - お<ruby>見舞<rt>みま</rt></ruby>いに 行く**とき**、お<ruby>菓子<rt>かし</rt></ruby>を 買います。 = Khi đi thăm (trên đường đi), mua bánh.
-- 会社に 着いた**とき**、「おはようございます」と 言います。 = Đến công ty rồi thì nói "chào buổi sáng".
+- 会社に <ruby>着<rt>つ</rt></ruby>いた**とき**、「おはようございます」と 言います。 = Đến công ty rồi thì nói "chào buổi sáng".
 - <ruby>転<rt>ころ</rt></ruby>んだ（ngã）**とき**、<ruby>指<rt>ゆび</rt></ruby>を <ruby>切<rt>き</rt></ruby>りました。 = Lúc ngã, tôi bị đứt ngón tay.
 
 **Bạn thấy gì giống nhau?** Động từ trước とき ở dạng nào, và việc đó xong chưa?
@@ -432,7 +432,7 @@ Thứ Năm. 佐藤さん và Linh vào phòng bệnh thăm 田中さん. Anh ng�
 - **佐藤さん:** <ruby>検査<rt>けんさ</rt></ruby>は どうでしたか。
 - **田中さん:** <ruby>頭<rt>あたま</rt></ruby>は <ruby>大丈夫<rt>だいじょうぶ</rt></ruby>でした。<ruby>腕<rt>うで</rt></ruby>の <ruby>骨<rt>ほね</rt></ruby>も <ruby>折<rt>お</rt></ruby>れていませんでした。でも、<ruby>指<rt>ゆび</rt></ruby>の <ruby>骨<rt>ほね</rt></ruby>が <ruby>折<rt>お</rt></ruby>れていました。
 - **佐藤さん:** <ruby>背中<rt>せなか</rt></ruby>は どうですか。
-- **田中さん:** <ruby>転<rt>ころ</rt></ruby>んだ（ngã）とき、<ruby>打<rt>う</rt></ruby>った（đập）ので、まだ 少し <ruby>痛<rt>いた</rt></ruby>いです。
+- **田中さん:** <ruby>転<rt>ころ</rt></ruby>んだ（ngã）とき、<ruby>打<rt>う</rt></ruby>った（đập）ので、まだ <ruby>少<rt>すこ</rt></ruby>し <ruby>痛<rt>いた</rt></ruby>いです。
 - **リン:** これ、お<ruby>見舞<rt>みま</rt></ruby>いです。仕事を するとき、<ruby>指<rt>ゆび</rt></ruby>を 使わないほうが いいですね。
 - **田中さん:** じゃあ、キーボードは リンさんに おねがいします。
 
@@ -496,7 +496,7 @@ Chọn (a) hoặc (b).
 
 1. Mua quà ở sân bay Nhật trước khi về nước: (a) <ruby>帰<rt>かえ</rt></ruby>るとき (b) <ruby>帰<rt>かえ</rt></ruby>ったとき
 2. Về đến nhà rồi mới rửa tay: (a) <ruby>家<rt>いえ</rt></ruby>に <ruby>帰<rt>かえ</rt></ruby>るとき、手を <ruby>洗<rt>あら</rt></ruby>います。 (b) <ruby>家<rt>いえ</rt></ruby>に <ruby>帰<rt>かえ</rt></ruby>ったとき、手を <ruby>洗<rt>あら</rt></ruby>います。
-3. Trước lúc vào phòng bệnh, nói <ruby>失礼<rt>しつれい</rt></ruby>します: (a) <ruby>部屋<rt>へや</rt></ruby>に 入ったとき (b) <ruby>部屋<rt>へや</rt></ruby>に 入るとき
+3. Trước lúc vào phòng bệnh, nói <ruby>失礼<rt>しつれい</rt></ruby>します: (a) <ruby>部屋<rt>へや</rt></ruby>に <ruby>入<rt>はい</rt></ruby>ったとき (b) <ruby>部屋<rt>へや</rt></ruby>に 入るとき
 4. Nói: "Xương cánh tay bị gãy rồi."
 5. Nói: "Lưng tôi đau."
 6. Nói: "Tôi đi bệnh viện để làm xét nghiệm." (ghép <ruby>検査<rt>けんさ</rt></ruby>を <ruby>受<rt>う</rt></ruby>ける với に 行きます)
@@ -558,7 +558,7 @@ Thứ Sáu. Linh đau răng, muốn nghỉ nửa ngày vào chiều thứ Hai tu
 - **山本部長:** はい、どうぞ。
 - **リン:** <ruby>実<rt>じつ</rt></ruby>は、<ruby>歯<rt>は</rt></ruby>が <ruby>痛<rt>いた</rt></ruby>いんです。<ruby>歯医者<rt>はいしゃ</rt></ruby>に 行きたいので、月曜日の 午後、<ruby>半日<rt>はんにち</rt></ruby> 休みを <ruby>取<rt>と</rt></ruby>っても いいですか。
 - **山本部長:** 月曜日ですか。<ruby>3時<rt>さんじ</rt></ruby>に <ruby>打<rt>う</rt></ruby>ち<ruby>合<rt>あ</rt></ruby>わせが ありますよ。
-- **リン:** はい。<ruby>代<rt>か</rt></ruby>わりは 佐藤さんに おねがいしました。<ruby>資料<rt>しりょう</rt></ruby>は まだ <ruby>終<rt>お</rt></ruby>わっていませんが、月曜日の 午前に 出します。
+- **リン:** はい。<ruby>代<rt>か</rt></ruby>わりは 佐藤さんに おねがいしました。<ruby>資料<rt>しりょう</rt></ruby>は まだ <ruby>終<rt>お</rt></ruby>わっていませんが、月曜日の 午前に <ruby>出<rt>だ</rt></ruby>します。
 - **山本部長:** わかりました。何時からですか。
 - **リン:** <ruby>1時<rt>いちじ</rt></ruby>から <ruby>6時<rt>ろくじ</rt></ruby>までです。もしかしたら、来月も 行くかもしれません。ご<ruby>迷惑<rt>めいわく</rt></ruby>を かけて、すみません。
 - **山本部長:** いいですよ。お<ruby>大事<rt>だいじ</rt></ruby>に。
@@ -673,14 +673,14 @@ Phát âm: はんにち có ん đủ một nhịp: は・ん・に・ち.
 4. "Xin nghỉ phép có lương."
 5. "Chườm lạnh chân."
 6. Câu chúc người ốm.
-7. Điền る hoặc た: 会社を （出る・出た）とき、「お先に <ruby>失礼<rt>しつれい</rt></ruby>します」と 言います。
+7. Điền る hoặc た: 会社を （<ruby>出<rt>で</rt></ruby>る・出た）とき、「お先に <ruby>失礼<rt>しつれい</rt></ruby>します」と 言います。
 8. Điền る hoặc た: きのう、<ruby>病院<rt>びょういん</rt></ruby>に （行く・行った）とき、<ruby>検査<rt>けんさ</rt></ruby>を <ruby>受<rt>う</rt></ruby>けました。
 9. Điền が hoặc を: <ruby>子供<rt>こども</rt></ruby>が コップ（　）<ruby>倒<rt>たお</rt></ruby>しました。
 10. "Xương bị gãy rồi."
 11. "Có lẽ tôi bị cảm."
 12. "Tài liệu vẫn chưa xong."
 13. Nói bằng tiếng Nhật: "nửa ngày" ・ "xuất viện" ・ "nha sĩ"
-14. Đọc to, chữ của tuần trước: 急行 ・ 出発 ・ 着く ・ 乗る
+14. Đọc to, chữ của tuần trước: 急行 ・ 出発 ・ <ruby>着<rt>つ</rt></ruby>く ・ 乗る
 
 <details>
 <summary>Đáp án</summary>

@@ -43,7 +43,7 @@ Thứ Hai. Anh Tanaka từ みどり商事 về, đặt lên bàn một hộp b�
 
 - **<ruby>田中<rt>たなか</rt></ruby>さん:** <ruby>鈴木<rt>すずき</rt></ruby>さんに <ruby>新製品<rt>しんせいひん</rt></ruby>の お<ruby>菓子<rt>かし</rt></ruby>を もらいました。<ruby>味見<rt>あじみ</rt></ruby>してみませんか。
 - **リン:** はい、食べてみます。…おいしい！ でも、<ruby>箱<rt>はこ</rt></ruby>の <ruby>写真<rt>しゃしん</rt></ruby>と <ruby>全然<rt>ぜんぜん</rt></ruby> <ruby>違<rt>ちが</rt></ruby>いますね。
-- **<ruby>佐藤<rt>さとう</rt></ruby>さん:** いい <ruby>意見<rt>いけん</rt></ruby>ですね。金曜日の <ruby>会議<rt>かいぎ</rt></ruby>で、この <ruby>商品<rt>しょうひん</rt></ruby>の サイトの アイデアを 出します。リンさんも <ruby>考<rt>かんが</rt></ruby>えてみてください。
+- **<ruby>佐藤<rt>さとう</rt></ruby>さん:** いい <ruby>意見<rt>いけん</rt></ruby>ですね。金曜日の <ruby>会議<rt>かいぎ</rt></ruby>で、この <ruby>商品<rt>しょうひん</rt></ruby>の サイトの アイデアを <ruby>出<rt>だ</rt></ruby>します。リンさんも <ruby>考<rt>かんが</rt></ruby>えてみてください。
 - **リン:** はい。前の サイトと <ruby>比<rt>くら</rt></ruby>べてみます。<ruby>写真<rt>しゃしん</rt></ruby>も、<ruby>工夫<rt>くふう</rt></ruby>して、<ruby>撮<rt>と</rt></ruby>ってみます。
 - **田中さん:** じゃあ、<ruby>写真<rt>しゃしん</rt></ruby>は この お<ruby>菓子<rt>かし</rt></ruby>で…あ。
 - **リン:** どうしたんですか。
@@ -105,7 +105,7 @@ Mời người khác thử: <ruby>味見<rt>あじみ</rt></ruby>してみませ
 
 ### 5. Luyện (8 phút)
 
-1. Ghép với てみます: この 服を 着ます。
+1. Ghép với てみます: この 服を <ruby>着<rt>き</rt></ruby>ます。
 2. Ghép với てみます: 新しい レストランに 行きます。
 3. Nói: "Tôi đã làm thử."
 4. Mời: "Anh dùng thử cái này đi."
@@ -169,7 +169,7 @@ Chiều thứ Tư. Họp là 10 giờ sáng thứ Sáu. Chị Sato kéo ghế l�
 - **佐藤さん:** あさっての <ruby>会議<rt>かいぎ</rt></ruby>の 前に、何を しておきましょうか。
 - **リン:** <ruby>資料<rt>しりょう</rt></ruby>は わたしが <ruby>印刷<rt>いんさつ</rt></ruby>しておきます。
 - **田中さん:** お<ruby>茶<rt>ちゃ</rt></ruby>と コップは <ruby>僕<rt>ぼく</rt></ruby>が <ruby>用意<rt>ようい</rt></ruby>しておきます。
-- **佐藤さん:** 鈴木さんは 時間を 必ず <ruby>守<rt>まも</rt></ruby>る 人です。<ruby>9時半<rt>くじはん</rt></ruby>までに 全部 そろえておきましょう。
+- **佐藤さん:** 鈴木さんは 時間を 必ず <ruby>守<rt>まも</rt></ruby>る <ruby>人<rt>ひと</rt></ruby>です。<ruby>9時半<rt>くじはん</rt></ruby>までに 全部 そろえておきましょう。
 - **リン:** じゃあ、いすは 前の <ruby>日<rt>ひ</rt></ruby>に <ruby>並<rt>なら</rt></ruby>べておきます。
 - **田中さん:** 前の <ruby>日<rt>ひ</rt></ruby>は だめです。木曜日は <ruby>夜<rt>よる</rt></ruby>まで <ruby>営業部<rt>えいぎょうぶ</rt></ruby>が あの <ruby>部屋<rt>へや</rt></ruby>を 使います。
 - **リン:** えっ。じゃあ、金曜日の 朝ですね。
@@ -563,10 +563,10 @@ Giữa buổi họp. Linh rót thêm trà cho chị Suzuki, khuỷu tay chạm l
 - **リン:** あっ、すみません！ お<ruby>茶<rt>ちゃ</rt></ruby>を こぼして、<ruby>資料<rt>しりょう</rt></ruby>を <ruby>汚<rt>よご</rt></ruby>してしまいました。
 - **鈴木さん:** <ruby>大丈夫<rt>だいじょうぶ</rt></ruby>ですよ。服は <ruby>汚<rt>よご</rt></ruby>れていません。
 - **佐藤さん:** <ruby>本当<rt>ほんとう</rt></ruby>に すみません。リンさん、新しい <ruby>資料<rt>しりょう</rt></ruby>を お<ruby>願<rt>ねが</rt></ruby>いします。
-- **リン:** はい、すぐ 持って来ます。
+- **リン:** はい、すぐ 持って<ruby>来<rt>き</rt></ruby>ます。
 - **田中さん:** あれ？ スクリーンも <ruby>消<rt>き</rt></ruby>えましたよ。
 - **鈴木さん:** ふふ、<ruby>今日<rt>きょう</rt></ruby>は いろいろ ありますね。
-- **佐藤さん:** すみません。お<ruby>茶<rt>ちゃ</rt></ruby>も <ruby>無<rt>な</rt></ruby>くなりましたから、少し 休みましょう。
+- **佐藤さん:** すみません。お<ruby>茶<rt>ちゃ</rt></ruby>も <ruby>無<rt>な</rt></ruby>くなりましたから、<ruby>少<rt>すこ</rt></ruby>し 休みましょう。
 - **リン:** じゃあ、お<ruby>茶<rt>ちゃ</rt></ruby>も 持って来ます。
 - **田中さん:** あ、お<ruby>茶<rt>ちゃ</rt></ruby>は <ruby>僕<rt>ぼく</rt></ruby>が 持って来ます。
 

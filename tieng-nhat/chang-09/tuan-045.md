@@ -45,7 +45,7 @@ Sáng thứ Hai. Máy nội bộ trên bàn anh Tanaka reo, mà anh không có �
 
 - **リン:** はい、<ruby>開発部<rt>かいはつぶ</rt></ruby>の リンです。
 - **<ruby>森<rt>もり</rt></ruby>部長:** 森です。<ruby>田中<rt>たなか</rt></ruby>さんは いますか。
-- **リン:** 田中さんは 今、<ruby>席<rt>せき</rt></ruby>を 外しています。
+- **リン:** 田中さんは 今、<ruby>席<rt>せき</rt></ruby>を <ruby>外<rt>はず</rt></ruby>しています。
 - **森部長:** そうですか。じゃあ、また 電話します。
 
 Mười phút sau, anh Tanaka về.
@@ -88,14 +88,14 @@ Mười phút sau, anh Tanaka về.
 |---|---|---|---|---|
 | 線 | tuyến | セン | đường dây, tuyến | <ruby>内線<rt>ないせん</rt></ruby>、<ruby>新幹線<rt>しんかんせん</rt></ruby> |
 
-**Nhớ từ:** kể một cuộc gọi: <ruby>内線<rt>ないせん</rt></ruby>が あります → 電話に 出る → その 人が いないので、あとで <ruby>伝<rt>つた</rt></ruby>える. <ruby>呼<rt>よ</rt></ruby>び出す là gọi người ta ra. <ruby>留守<rt>るす</rt></ruby> là đi vắng **khỏi nhà**; đồng nghiệp rời bàn thì không nói <ruby>留守<rt>るす</rt></ruby>, nói <ruby>席<rt>せき</rt></ruby>を 外しています. <ruby>伝<rt>つた</rt></ruby>える (mình chuyển lời) và <ruby>伝<rt>つた</rt></ruby>わる (lời tới được) là một cặp.
+**Nhớ từ:** kể một cuộc gọi: <ruby>内線<rt>ないせん</rt></ruby>が あります → 電話に <ruby>出<rt>で</rt></ruby>る → その <ruby>人<rt>ひと</rt></ruby>が いないので、あとで <ruby>伝<rt>つた</rt></ruby>える. <ruby>呼<rt>よ</rt></ruby>び<ruby>出<rt>だ</rt></ruby>す là gọi người ta ra. <ruby>留守<rt>るす</rt></ruby> là đi vắng **khỏi nhà**; đồng nghiệp rời bàn thì không nói <ruby>留守<rt>るす</rt></ruby>, nói <ruby>席<rt>せき</rt></ruby>を 外しています. <ruby>伝<rt>つた</rt></ruby>える (mình chuyển lời) và <ruby>伝<rt>つた</rt></ruby>わる (lời tới được) là một cặp.
 
 **Chữ <ruby>線<rt>せん</rt></ruby>:** bên trái là sợi chỉ `糸`. Đường dây: <ruby>内線<rt>ないせん</rt></ruby> (đường dây trong).
 
 ### 4. Mẫu câu (8 phút)
 
 - また 電話する**と 言っていました**。 = Anh ấy bảo sẽ gọi lại.
-- 少し 遅れる**と 言っていました**。 = Anh ấy bảo sẽ đến muộn một chút.
+- <ruby>少<rt>すこ</rt></ruby>し <ruby>遅<rt>おく</rt></ruby>れる**と 言っていました**。 = Anh ấy bảo sẽ đến muộn một chút.
 - <ruby>会議<rt>かいぎ</rt></ruby>は <ruby>3時<rt>さんじ</rt></ruby>からだ**と 言っていました**。 = Chị ấy bảo họp từ 3 giờ.
 
 **Bạn thấy gì giống nhau?** Trước と là thể nào? Câu danh từ có thêm gì?
@@ -177,8 +177,8 @@ Phát âm: いっていました: っ là một nhịp im: い・っ・て.
 Thứ Ba. Một người ở nhà máy gọi lên, giọng rất nhỏ.
 
 - **リン:** はい、<ruby>開発部<rt>かいはつぶ</rt></ruby>です。
-- **<ruby>工場<rt>こうじょう</rt></ruby>の 人:** 佐藤さんに メモを おねがいします。<ruby>明日<rt>あした</rt></ruby>の <ruby>会議<rt>かいぎ</rt></ruby>は <ruby>工場<rt>こうじょう</rt></ruby>で、いちじからです。
-- **リン:** すみません、お電話が 少し <ruby>遠<rt>とお</rt></ruby>いんですが…。<ruby>7時<rt>しちじ</rt></ruby>からですか。
+- **<ruby>工場<rt>こうじょう</rt></ruby>の <ruby>人<rt>ひと</rt></ruby>:** 佐藤さんに メモを おねがいします。<ruby>明日<rt>あした</rt></ruby>の <ruby>会議<rt>かいぎ</rt></ruby>は <ruby>工場<rt>こうじょう</rt></ruby>で、いちじからです。
+- **リン:** すみません、お電話が <ruby>少<rt>すこ</rt></ruby>し <ruby>遠<rt>とお</rt></ruby>いんですが…。<ruby>7時<rt>しちじ</rt></ruby>からですか。
 - **<ruby>工場<rt>こうじょう</rt></ruby>の 人:** いいえ、午後の <ruby>1時<rt>いちじ</rt></ruby>です。
 - **リン:** 午後 <ruby>1時<rt>いちじ</rt></ruby>ですね。<ruby>繰<rt>く</rt></ruby>り<ruby>返<rt>かえ</rt></ruby>します。<ruby>会議<rt>かいぎ</rt></ruby>は <ruby>明日<rt>あした</rt></ruby>の 午後 <ruby>1時<rt>いちじ</rt></ruby>から、<ruby>場所<rt>ばしょ</rt></ruby>は <ruby>工場<rt>こうじょう</rt></ruby>ですね。
 - **<ruby>工場<rt>こうじょう</rt></ruby>の 人:** はい、そうです。
@@ -321,7 +321,7 @@ Chiều thứ Tư. Chị Suzuki, **khách**, gọi tới tìm trưởng phòng Y
 
 - **リン:** はい、さくらシステムです。
 - **鈴木さん:** みどり<ruby>商事<rt>しょうじ</rt></ruby>の 鈴木です。いつも お<ruby>世話<rt>せわ</rt></ruby>に なっております（câu chào khách quen）。<ruby>山本<rt>やまもと</rt></ruby>部長を おねがいします。
-- **リン:** こちらこそ、お<ruby>世話<rt>せわ</rt></ruby>に なっております。すみません、山本は 今、<ruby>席<rt>せき</rt></ruby>を 外しています。
+- **リン:** こちらこそ、お<ruby>世話<rt>せわ</rt></ruby>に なっております。すみません、山本は 今、<ruby>席<rt>せき</rt></ruby>を <ruby>外<rt>はず</rt></ruby>しています。
 - **鈴木さん:** では、<ruby>明日<rt>あした</rt></ruby>の <ruby>打<rt>う</rt></ruby>ち合わせを <ruby>3時<rt>さんじ</rt></ruby>に <ruby>変更<rt>へんこう</rt></ruby>したいと <ruby>伝<rt>つた</rt></ruby>えてください。すみませんが、<ruby>今日<rt>きょう</rt></ruby>の <ruby>5時<rt>ごじ</rt></ruby>までに お<ruby>返事<rt>へんじ</rt></ruby>を おねがいします。
 - **リン:** <ruby>3時<rt>さんじ</rt></ruby>に <ruby>変更<rt>へんこう</rt></ruby>、お<ruby>返事<rt>へんじ</rt></ruby>は <ruby>5時<rt>ごじ</rt></ruby>までですね。山本に <ruby>伝<rt>つた</rt></ruby>えます。<ruby>折<rt>お</rt></ruby>り<ruby>返<rt>かえ</rt></ruby>し 電話します。
 
@@ -373,7 +373,7 @@ Một lúc sau trưởng phòng mới về. Bây giờ Linh nói **trong công t
 
 ### 4. Mẫu câu (8 phút)
 
-- 少し 遅れる**と <ruby>伝<rt>つた</rt></ruby>えてください**。 = Nhắn giúp là tôi đến muộn một chút.
+- <ruby>少<rt>すこ</rt></ruby>し <ruby>遅<rt>おく</rt></ruby>れる**と <ruby>伝<rt>つた</rt></ruby>えてください**。 = Nhắn giúp là tôi đến muộn một chút.
 - <ruby>会議<rt>かいぎ</rt></ruby>は <ruby>延期<rt>えんき</rt></ruby>だ**と <ruby>伝<rt>つた</rt></ruby>えてください**。 = Nhắn giúp là họp hoãn.
 - <ruby>折<rt>お</rt></ruby>り<ruby>返<rt>かえ</rt></ruby>し 電話する**と <ruby>伝<rt>つた</rt></ruby>えてください**。 = Nhắn giúp là tôi sẽ gọi trả.
 
@@ -461,8 +461,8 @@ Trưa thứ Năm. Linh ăn với <ruby>高橋<rt>たかはし</rt></ruby>, ngư�
 - **高橋:** うわさだけど。今朝、「<ruby>引<rt>ひ</rt></ruby>っ<ruby>越<rt>こ</rt></ruby>す」って 聞いたから。
 - **田中さん:** <ruby>引<rt>ひ</rt></ruby>っ<ruby>越<rt>こ</rt></ruby>すよ。でも、<ruby>転勤<rt>てんきん</rt></ruby>じゃない。
 - **高橋:** あ、田中さん！すみません。
-- **田中さん:** <ruby>両親<rt>りょうしん</rt></ruby>が 来るんだ。<ruby>一緒<rt>いっしょ</rt></ruby>に <ruby>住<rt>す</rt></ruby>むから、<ruby>広<rt>ひろ</rt></ruby>い <ruby>家<rt>いえ</rt></ruby>が <ruby>要<rt>い</rt></ruby>るんだよ。
-- **リン:** じゃあ、あの <ruby>指輪<rt>ゆびわ</rt></ruby>を もらう お母さんも 来るんですね。
+- **田中さん:** <ruby>両親<rt>りょうしん</rt></ruby>が <ruby>来<rt>く</rt></ruby>るんだ。<ruby>一緒<rt>いっしょ</rt></ruby>に <ruby>住<rt>す</rt></ruby>むから、<ruby>広<rt>ひろ</rt></ruby>い <ruby>家<rt>いえ</rt></ruby>が <ruby>要<rt>い</rt></ruby>るんだよ。
+- **リン:** じゃあ、あの <ruby>指輪<rt>ゆびわ</rt></ruby>を もらう お<ruby>母<rt>かあ</rt></ruby>さんも 来るんですね。
 - **田中さん:** そう。<ruby>指輪<rt>ゆびわ</rt></ruby>は もう あげたよ。うわさは <ruby>早<rt>はや</rt></ruby>いね。
 
 **Hỏi:** (1) Tin đồn là gì? (2) Sự thật là gì?
@@ -502,7 +502,7 @@ Trưa thứ Năm. Linh ăn với <ruby>高橋<rt>たかはし</rt></ruby>, ngư�
 
 **Nhớ từ:** nghĩ tới một <ruby>有名人<rt>ゆうめいじん</rt></ruby> và nói: <ruby>独身<rt>どくしん</rt></ruby> (độc thân) hay có <ruby>恋人<rt>こいびと</rt></ruby>? Đã <ruby>離婚<rt>りこん</rt></ruby>した chưa? Đừng đem ba từ này ra bàn về đồng nghiệp: đó là chuyện riêng.
 
-**Chữ <ruby>引<rt>ひ</rt></ruby>:** hình cái cung `弓` kéo dây: kéo. Trong <ruby>引<rt>ひ</rt></ruby>っ<ruby>越<rt>こ</rt></ruby>す (chuyển nhà), <ruby>引<rt>ひ</rt></ruby>き出し (ngăn kéo).
+**Chữ <ruby>引<rt>ひ</rt></ruby>:** hình cái cung `弓` kéo dây: kéo. Trong <ruby>引<rt>ひ</rt></ruby>っ<ruby>越<rt>こ</rt></ruby>す (chuyển nhà), <ruby>引<rt>ひ</rt></ruby>き<ruby>出<rt>だ</rt></ruby>し (ngăn kéo).
 
 ### 4. Mẫu câu (8 phút)
 
@@ -591,7 +591,7 @@ Thứ Sáu. Trưởng phòng Yamamoto cầm mảnh giấy Linh để trên bàn,
 - **リン:** 鈴木さんです。
 - **山本部長:** <ruby>用件<rt>ようけん</rt></ruby>は <ruby>何<rt>なん</rt></ruby>ですか。
 - **リン:** 来週の <ruby>打<rt>う</rt></ruby>ち合わせの <ruby>日時<rt>にちじ</rt></ruby>を <ruby>変更<rt>へんこう</rt></ruby>したいと 言っていました。<ruby>念<rt>ねん</rt></ruby>のため、<ruby>電話番号<rt>でんわばんごう</rt></ruby>も 聞きました。
-- **山本部長:** いいですね。じゃあ、<ruby>氏名<rt>しめい</rt></ruby>も <ruby>用件<rt>ようけん</rt></ruby>も 全部、この <ruby>紙<rt>かみ</rt></ruby>に 書いてください。わたしは 人の <ruby>話<rt>はなし</rt></ruby>を すぐ <ruby>忘<rt>わす</rt></ruby>れますから。
+- **山本部長:** いいですね。じゃあ、<ruby>氏名<rt>しめい</rt></ruby>も <ruby>用件<rt>ようけん</rt></ruby>も 全部、この <ruby>紙<rt>かみ</rt></ruby>に 書いてください。わたしは <ruby>人<rt>ひと</rt></ruby>の <ruby>話<rt>はなし</rt></ruby>を すぐ <ruby>忘<rt>わす</rt></ruby>れますから。
 
 **Hỏi:** (1) Mảnh giấy đầu tiên thiếu gì? (2) Vì sao trưởng phòng muốn viết hết ra?
 
@@ -650,7 +650,7 @@ Giấy nhắn đủ **năm mục**. Đọc to mẫu:
 
 Dòng cuối, trong ngoặc, là tên **bạn**, người ghi giấy. Ngày thì ghi ngày thật, đừng ghi "hôm nay": người đọc có thể hôm sau mới xem.
 
-**Ghi nhanh.** Khách nói: 「みどり商事の <ruby>森田<rt>もりた</rt></ruby>です。<ruby>明日<rt>あした</rt></ruby>の <ruby>会議<rt>かいぎ</rt></ruby>に 遅れます。」 Người cần gặp là 田中. Bây giờ là 10 giờ sáng ngày 11 tháng 6. Số: 000-9999-0000. Viết năm mục.
+**Ghi nhanh.** Khách nói: 「みどり商事の <ruby>森田<rt>もりた</rt></ruby>です。<ruby>明日<rt>あした</rt></ruby>の <ruby>会議<rt>かいぎ</rt></ruby>に <ruby>遅<rt>おく</rt></ruby>れます。」 Người cần gặp là 田中. Bây giờ là 10 giờ sáng ngày 11 tháng 6. Số: 000-9999-0000. Viết năm mục.
 
 <details>
 <summary>Đáp án</summary>

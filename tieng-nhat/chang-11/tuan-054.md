@@ -41,7 +41,7 @@
 
 Thứ Hai đầu quý. Trưởng phòng Yamamoto đứng trước bảng, ai cũng phải nói mục tiêu của mình.
 
-- **<ruby>山本<rt>やまもと</rt></ruby>部長:** 今年の <ruby>目標<rt>もくひょう</rt></ruby>は <ruby>利益<rt>りえき</rt></ruby>です。<ruby>利益<rt>りえき</rt></ruby>を 上げるために、新しい システムを <ruby>売<rt>う</rt></ruby>ります。
+- **<ruby>山本<rt>やまもと</rt></ruby>部長:** 今年の <ruby>目標<rt>もくひょう</rt></ruby>は <ruby>利益<rt>りえき</rt></ruby>です。<ruby>利益<rt>りえき</rt></ruby>を <ruby>上<rt>あ</rt></ruby>げるために、新しい システムを <ruby>売<rt>う</rt></ruby>ります。
 - **<ruby>田中<rt>たなか</rt></ruby>さん:** <ruby>去年<rt>きょねん</rt></ruby>の <ruby>成績<rt>せいせき</rt></ruby>は よくなかったんですか。
 - **山本部長:** いいえ、よかったですよ。<ruby>皆<rt>みな</rt></ruby>さんが <ruby>努力<rt>どりょく</rt></ruby>しましたから。でも、仕事の <ruby>目的<rt>もくてき</rt></ruby>は お金だけじゃありません。
 - **<ruby>佐藤<rt>さとう</rt></ruby>さん:** お<ruby>客様<rt>きゃくさま</rt></ruby>の <ruby>役<rt>やく</rt></ruby>に 立つことですね。
@@ -109,7 +109,7 @@ Tiếng Việt cũng "**để** mua xe" hay "**vì** sức khỏe", nhưng tiế
 2. "Tôi chạy bộ vì sức khỏe." (dùng 体)
 3. "Tôi dậy sớm để tập thể thao." (運動する)
 4. "Để mua nhà, tôi để dành tiền." (<ruby>家<rt>いえ</rt></ruby>)
-5. Chọn câu đúng: (a) 日本へ 行くのために、<ruby>勉強<rt>べんきょう</rt></ruby>します。 (b) 日本へ 行くために、<ruby>勉強<rt>べんきょう</rt></ruby>します。 (c) 日本へ 行きますために、<ruby>勉強<rt>べんきょう</rt></ruby>します。
+5. Chọn câu đúng: (a) 日本へ <ruby>行<rt>い</rt></ruby>くのために、<ruby>勉強<rt>べんきょう</rt></ruby>します。 (b) 日本へ 行くために、<ruby>勉強<rt>べんきょう</rt></ruby>します。 (c) 日本へ 行きますために、<ruby>勉強<rt>べんきょう</rt></ruby>します。
 6. "Tôi làm việc vì gia đình." (<ruby>家族<rt>かぞく</rt></ruby>)
 7. Đọc và nói nghĩa: <ruby>利益<rt>りえき</rt></ruby>を 上げるために、<ruby>努力<rt>どりょく</rt></ruby>します。
 
@@ -163,8 +163,8 @@ Phát âm: もくひょう: ひょう kéo dài. どりょく: りょく là m�
 
 Thứ Ba. Anh Tanaka rủ Linh đọc phần kế hoạch anh vừa viết trước khi gửi sếp.
 
-- **田中さん:** これ、どうですか。一つ目（thứ nhất）。<ruby>安全<rt>あんぜん</rt></ruby>な システムを 作るために、テストを <ruby>増<rt>ふ</rt></ruby>やします。
-- **リン:** いいと 思います。二つ目は？
+- **田中さん:** これ、どうですか。<ruby>一<rt>ひと</rt></ruby>つ目（thứ nhất）。<ruby>安全<rt>あんぜん</rt></ruby>な システムを 作るために、テストを <ruby>増<rt>ふ</rt></ruby>やします。
+- **リン:** いいと 思います。<ruby>二<rt>ふた</rt></ruby>つ目は？
 - **田中さん:** コストを <ruby>減<rt>へ</rt></ruby>らすために、作業の <ruby>方法<rt>ほうほう</rt></ruby>を <ruby>改善<rt>かいぜん</rt></ruby>します。
 - **リン:** <ruby>研修<rt>けんしゅう</rt></ruby>は？
 - **田中さん:** <ruby>国際<rt>こくさい</rt></ruby><ruby>会議<rt>かいぎ</rt></ruby>の ために、英語の <ruby>研修<rt>けんしゅう</rt></ruby>を <ruby>受<rt>う</rt></ruby>けます。
@@ -293,7 +293,7 @@ Thứ Tư. Hôm qua Linh đến muộn buổi họp sáng. Giờ nghỉ, chị S
 - **佐藤さん:** 電池ですか。
 - **リン:** いいえ…。<ruby>本当<rt>ほんとう</rt></ruby>は <ruby>鳴<rt>な</rt></ruby>りました。でも、止めて、また <ruby>寝<rt>ね</rt></ruby>ました。
 - **佐藤さん:** じゃあ、時計は <ruby>悪<rt>わる</rt></ruby>くないですね。
-- **リン:** はい…。今は、<ruby>寝坊<rt>ねぼう</rt></ruby>しないように、時計を 二つ 使っています。朝、マイさんが 電話も <ruby>鳴<rt>な</rt></ruby>らしてくれます。
+- **リン:** はい…。今は、<ruby>寝坊<rt>ねぼう</rt></ruby>しないように、時計を <ruby>二<rt>ふた</rt></ruby>つ 使っています。朝、マイさんが 電話も <ruby>鳴<rt>な</rt></ruby>らしてくれます。
 - **佐藤さん:** <ruby>予定<rt>よてい</rt></ruby>を <ruby>忘<rt>わす</rt></ruby>れないように、<ruby>手帳<rt>てちょう</rt></ruby>に 書くのも いいですよ。
 - **リン:** はい、しっかり 書きます。
 
@@ -338,11 +338,11 @@ Thứ Tư. Hôm qua Linh đến muộn buổi họp sáng. Giờ nghỉ, chị S
 
 - <ruby>早起<rt>はやお</rt></ruby>きできる**ように**、<ruby>早<rt>はや</rt></ruby>く <ruby>寝<rt>ね</rt></ruby>ます。 = Tôi ngủ sớm để dậy sớm được.
 - <ruby>忘<rt>わす</rt></ruby>れない**ように**、<ruby>手帳<rt>てちょう</rt></ruby>に 書きます。 = Tôi ghi vào sổ để khỏi quên.
-- 後ろの 人にも 見える**ように**、大きく 書きます。 = Tôi viết to để người phía sau cũng thấy.
+- <ruby>後<rt>うし</rt></ruby>ろの <ruby>人<rt>ひと</rt></ruby>にも 見える**ように**、大きく 書きます。 = Tôi viết to để người phía sau cũng thấy.
 
 **Bạn thấy gì giống nhau?** Phần trước ように là việc mình làm, hay tình trạng mình mong?
 
-**Thể khả năng, 見える, 分かる, hoặc thể ない + ように:** nói tình trạng mình mong có hay mong tránh, không phải một việc mình làm.
+**Thể khả năng, 見える, <ruby>分<rt>わ</rt></ruby>かる, hoặc thể ない + ように:** nói tình trạng mình mong có hay mong tránh, không phải một việc mình làm.
 
 Tiếng Việt: "để **được**…", "để **khỏi**…".
 
@@ -352,7 +352,7 @@ Người ở hai vế có thể khác nhau: tôi viết to, người sau thấy.
 
 ### 5. Luyện (8 phút)
 
-1. "Để khỏi đến muộn, tôi ra khỏi nhà sớm." (出る)
+1. "Để khỏi đến muộn, tôi ra khỏi nhà sớm." (<ruby>出<rt>で</rt></ruby>る)
 2. "Tôi luyện hằng ngày để nói được tiếng Nhật."
 3. "Để khỏi bị ốm, tôi ngủ nhiều." (病気に なる、よく <ruby>寝<rt>ね</rt></ruby>る)
 4. "Ghi âm để nghe lại được." (また, <ruby>録音<rt>ろくおん</rt></ruby>する（ghi âm）)
@@ -412,14 +412,14 @@ Phát âm: ように: よう kéo hai nhịp. てちょう: ちょう cũng vậ
 
 Thứ Năm. Chị Sato xem tờ tài liệu Linh sẽ chiếu khi nói mục tiêu của mình.
 
-- **佐藤さん:** 字が 多いですね。みんなが 分かるように、<ruby>図<rt>ず</rt></ruby>を 入れませんか。
+- **佐藤さん:** 字が 多いですね。みんなが <ruby>分<rt>わ</rt></ruby>かるように、<ruby>図<rt>ず</rt></ruby>を <ruby>入<rt>い</rt></ruby>れませんか。
 - **リン:** <ruby>図<rt>ず</rt></ruby>ですか。<ruby>表<rt>ひょう</rt></ruby>は どうですか。
 - **佐藤さん:** <ruby>去年<rt>きょねん</rt></ruby>と 今年を <ruby>比<rt>くら</rt></ruby>べるときは、グラフの ほうが いいですよ。
 - **リン:** <ruby>例<rt>たと</rt></ruby>えば、この グラフですか。
 - **佐藤さん:** ええ。…この <ruby>線<rt>せん</rt></ruby>は <ruby>何<rt>なん</rt></ruby>ですか。
 - **リン:** <ruby>目標<rt>もくひょう</rt></ruby>の <ruby>線<rt>せん</rt></ruby>です。
-- **佐藤さん:** じゃあ、見る 人が すぐ 分かるように、「<ruby>目標<rt>もくひょう</rt></ruby>」と 書いてください。
-- **リン:** はい。後ろの 人も 読めるように、大きく 書きます。
+- **佐藤さん:** じゃあ、見る <ruby>人<rt>ひと</rt></ruby>が すぐ 分かるように、「<ruby>目標<rt>もくひょう</rt></ruby>」と 書いてください。
+- **リン:** はい。<ruby>後<rt>うし</rt></ruby>ろの 人も 読めるように、大きく 書きます。
 
 **Hỏi:** (1) Để so năm ngoái với năm nay, chị Sato khuyên dùng gì? (2) Vì sao phải ghi chữ "mục tiêu" cạnh đường kẻ?
 
@@ -467,7 +467,7 @@ Một câu hỏi để chọn: **phần mục đích là việc mình làm, hay 
 |---|---|
 | <ruby>図<rt>ず</rt></ruby>を 作るために | <ruby>図<rt>ず</rt></ruby>が 作れるように |
 | 車を 買うために | 車が 買えるように |
-| <ruby>会議<rt>かいぎ</rt></ruby>に 出るために | <ruby>会議<rt>かいぎ</rt></ruby>に 遅れないように |
+| <ruby>会議<rt>かいぎ</rt></ruby>に <ruby>出<rt>で</rt></ruby>るために | <ruby>会議<rt>かいぎ</rt></ruby>に <ruby>遅<rt>おく</rt></ruby>れないように |
 | <ruby>健康<rt>けんこう</rt></ruby>の ために | 病気に ならないように |
 
 Nhìn chữ đứng ngay trước: thể khả năng, 分かる, 見える, thể ない thì ように. Danh từ thì の ために.
@@ -541,7 +541,7 @@ Trưa thứ Sáu. Anh Tanaka mở hộp cơm toàn rau, làm cả bàn ngạc nh
 - **リン:** 田中さんの 昼ご<ruby>飯<rt>はん</rt></ruby>は たいてい ラーメンですが、<ruby>今日<rt>きょう</rt></ruby>は <ruby>違<rt>ちが</rt></ruby>いますね。
 - **田中さん:** <ruby>体重<rt>たいじゅう</rt></ruby>が <ruby>増<rt>ふ</rt></ruby>えたので、なるべく 野菜を 食べるように しています。
 - **リン:** 毎日ですか。
-- **田中さん:** ええ。<ruby>栄養<rt>えいよう</rt></ruby>も <ruby>考<rt>かんが</rt></ruby>えていますよ。<ruby>通勤<rt>つうきん</rt></ruby>の とき、一つ 前の 駅で <ruby>降<rt>お</rt></ruby>りて、<ruby>歩<rt>ある</rt></ruby>いています。
+- **田中さん:** ええ。<ruby>栄養<rt>えいよう</rt></ruby>も <ruby>考<rt>かんが</rt></ruby>えていますよ。<ruby>通勤<rt>つうきん</rt></ruby>の とき、<ruby>一<rt>ひと</rt></ruby>つ 前の 駅で <ruby>降<rt>お</rt></ruby>りて、<ruby>歩<rt>ある</rt></ruby>いています。
 - **リン:** すごいですね。いい <ruby>習慣<rt>しゅうかん</rt></ruby>ですね。
 - **田中さん:** <ruby>体重<rt>たいじゅう</rt></ruby>も アプリ（ứng dụng）で <ruby>記録<rt>きろく</rt></ruby>しています。
 - **リン:** いつからですか。
@@ -613,7 +613,7 @@ Tiếng Việt: "tôi **cố**…".
 2. "Tôi cố không tăng ca."
 3. "Tôi cố ghi từ mới vào sổ."
 4. "Tôi cố đến sớm trước giờ họp 5 phút."
-5. Chọn câu "Tôi đã đi bộ được": (a) <ruby>歩<rt>ある</rt></ruby>けるように なりました。 (b) <ruby>歩<rt>ある</rt></ruby>くように しています。 (c) <ruby>歩<rt>ある</rt></ruby>けるように、病院へ 行きます。
+5. Chọn câu "Tôi đã đi bộ được": (a) <ruby>歩<rt>ある</rt></ruby>けるように なりました。 (b) <ruby>歩<rt>ある</rt></ruby>くように しています。 (c) <ruby>歩<rt>ある</rt></ruby>けるように、病院へ <ruby>行<rt>い</rt></ruby>きます。
 6. Chọn câu "Tôi cố đi ngủ muộn nhất là 11 giờ": (a) <ruby>11時<rt>じゅういちじ</rt></ruby>までに <ruby>寝<rt>ね</rt></ruby>るように なりました。 (b) <ruby>11時<rt>じゅういちじ</rt></ruby>までに <ruby>寝<rt>ね</rt></ruby>るように しています。 (c) <ruby>11時<rt>じゅういちじ</rt></ruby>まで <ruby>寝<rt>ね</rt></ruby>ています。
 7. Hỏi: "Anh có đang làm gì cho sức khỏe không?" (<ruby>健康<rt>けんこう</rt></ruby>, ために)
 
@@ -655,7 +655,7 @@ Phát âm: しゅうかん: しゅう kéo dài. つうきん: つう cũng vậ
 3. "Để khỏi quên, tôi ghi vào sổ."
 4. "Để đọc được báo, tôi học chữ Hán."
 5. "Tôi cố ăn rau."
-6. Điền ために hoặc ように: <ruby>会議<rt>かいぎ</rt></ruby>に 出る（　）、<ruby>大阪<rt>おおさか</rt></ruby>へ 行きます。
+6. Điền ために hoặc ように: <ruby>会議<rt>かいぎ</rt></ruby>に <ruby>出<rt>で</rt></ruby>る（　）、<ruby>大阪<rt>おおさか</rt></ruby>へ <ruby>行<rt>い</rt></ruby>きます。
 7. Điền ために hoặc ように: よく 聞こえる（　）、前に <ruby>座<rt>すわ</rt></ruby>ります。
 8. Chọn câu đúng: (a) <ruby>成功<rt>せいこう</rt></ruby>するのために <ruby>努力<rt>どりょく</rt></ruby>します。 (b) <ruby>成功<rt>せいこう</rt></ruby>ために <ruby>努力<rt>どりょく</rt></ruby>します。 (c) <ruby>成功<rt>せいこう</rt></ruby>の ために <ruby>努力<rt>どりょく</rt></ruby>します。
 9. "Đồng hồ báo thức không kêu."

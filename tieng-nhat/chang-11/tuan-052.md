@@ -43,13 +43,13 @@ Tuần này đi chậm: hôm nay làm quen nghĩa và một nhóm động từ, 
 
 Thứ Hai. Trưởng phòng Yamamoto muốn biết ai làm việc trực tiếp với khách được. Chị Sato cầm tờ giấy ghi về từng người, tới bàn Linh.
 
-- **<ruby>佐藤<rt>さとう</rt></ruby>さん:** リンさん、部長に 出す <ruby>紙<rt>かみ</rt></ruby>を 書いています。日本語の メールは 読めますね。
+- **<ruby>佐藤<rt>さとう</rt></ruby>さん:** リンさん、部長に <ruby>出<rt>だ</rt></ruby>す <ruby>紙<rt>かみ</rt></ruby>を 書いています。日本語の メールは 読めますね。
 - **リン:** はい、読めます。<ruby>毎晩<rt>まいばん</rt></ruby>、<ruby>漢字<rt>かんじ</rt></ruby>を <ruby>暗記<rt>あんき</rt></ruby>しました。でも、長い 電話は まだ <ruby>自信<rt>じしん</rt></ruby>が ありません。
 - **佐藤さん:** N4の <ruby>試験<rt>しけん</rt></ruby>に <ruby>合格<rt>ごうかく</rt></ruby>しましたから、<ruby>大丈夫<rt>だいじょうぶ</rt></ruby>ですよ。運転の <ruby>免許<rt>めんきょ</rt></ruby>は ありますか。
 - **リン:** 車の <ruby>免許<rt>めんきょ</rt></ruby>は ありません。でも、バイクには 乗れます。
 - **佐藤さん:** はい。最後は <ruby>特技<rt>とくぎ</rt></ruby>です。
 - **リン:** <ruby>特技<rt>とくぎ</rt></ruby>…。<ruby>料理<rt>りょうり</rt></ruby>は 好きですが、仕事の <ruby>能力<rt>のうりょく</rt></ruby>じゃありませんね。
-- **佐藤さん:** いいえ、書きますよ。「<ruby>料理<rt>りょうり</rt></ruby>。飲み会で <ruby>役<rt>やく</rt></ruby>に 立つ」。
+- **佐藤さん:** いいえ、書きますよ。「<ruby>料理<rt>りょうり</rt></ruby>。飲み<ruby>会<rt>かい</rt></ruby>で <ruby>役<rt>やく</rt></ruby>に 立つ」。
 
 **Hỏi:** (1) Việc gì Linh còn chưa tự tin? (2) Chị Sato ghi gì vào mục sở trường?
 
@@ -90,7 +90,7 @@ Thứ Hai. Trưởng phòng Yamamoto muốn biết ai làm việc trực tiếp 
 ### 4. Mẫu câu (8 phút)
 
 - 日本語の メールが 読めます。 = Tôi đọc được mail tiếng Nhật.
-- 日本語が 少し 話せます。 = Tôi nói được một chút tiếng Nhật.
+- 日本語が <ruby>少<rt>すこ</rt></ruby>し 話せます。 = Tôi nói được một chút tiếng Nhật.
 - ひらがなは 書けます。 = Hiragana thì tôi viết được.
 
 **Bạn thấy gì giống nhau?** So 読む với 読める, 話す với 話せる.
@@ -107,7 +107,7 @@ Nhóm 2 thì gắn られる: 食べる → 食べられる.
 
 1. Đổi sang thể khả năng: 書く.
 2. Đổi sang thể khả năng: <ruby>泳<rt>およ</rt></ruby>ぐ.
-3. Đổi sang thể khả năng: 会う.
+3. Đổi sang thể khả năng: <ruby>会<rt>あ</rt></ruby>う.
 4. "Tôi đọc được chữ Hán này."
 5. "Anh nói được tiếng Anh không?"
 6. "Tôi không uống được rượu."
@@ -218,13 +218,13 @@ Thứ Ba, phòng họp nhỏ. Trưởng phòng Yamamoto đọc xong tờ giấy 
 |---|---|---|
 | 1 | âm cuối sang hàng え + る | 話す → 話せる |
 | 2 | bỏ る + られる | <ruby>答<rt>こた</rt></ruby>える → <ruby>答<rt>こた</rt></ruby>えられる |
-| 3 | học thuộc | する → できる, 来る → <ruby>来<rt>こ</rt></ruby>られる |
+| 3 | học thuộc | する → できる, <ruby>来<rt>く</rt></ruby>る → <ruby>来<rt>こ</rt></ruby>られる |
 
 Nhìn chữ để biết nhóm không phải lúc nào cũng được: <ruby>帰<rt>かえ</rt></ruby>る là nhóm 1 nên thành <ruby>帰<rt>かえ</rt></ruby>れる.
 
 Thể khả năng chia tiếp như nhóm 2: <ruby>来<rt>こ</rt></ruby>られます, <ruby>来<rt>こ</rt></ruby>られない, <ruby>来<rt>こ</rt></ruby>られました.
 
-分かる và できる tự nó đã mang nghĩa "được", không đổi nữa.
+<ruby>分<rt>わ</rt></ruby>かる và できる tự nó đã mang nghĩa "được", không đổi nữa.
 
 Bạn bè hay nói 食べれる, bỏ ら. Nghe thì hiểu, còn ở công ty cứ nói 食べられる.
 
@@ -421,7 +421,7 @@ Thứ Năm, 10 giờ. Họp trực tuyến với chị Suzuki bên みどり商�
 
 - **リン:** <ruby>鈴木<rt>すずき</rt></ruby>さん、おはようございます。聞こえますか。
 - **鈴木さん:** おはようございます。すみません、<ruby>音声<rt>おんせい</rt></ruby>が よく 聞こえません。
-- **リン:** 失礼しました。もう 一度 イヤホンを <ruby>接続<rt>せつぞく</rt></ruby>しますので、少し 待っていただけませんか。……これで（thế này thì） 聞こえますか。
+- **リン:** 失礼しました。もう 一度 イヤホンを <ruby>接続<rt>せつぞく</rt></ruby>しますので、<ruby>少<rt>すこ</rt></ruby>し 待っていただけませんか。……これで（thế này thì） 聞こえますか。
 - **鈴木さん:** はい、よく 聞こえます。
 - **リン:** ありがとうございます。では、<ruby>画面<rt>がめん</rt></ruby>を <ruby>共有<rt>きょうゆう</rt></ruby>します。見えますか。
 - **鈴木さん:** はい、見えま…。……リンさん？ 聞こえますか。
@@ -524,7 +524,7 @@ Phát âm: つうしん: つう kéo hai nhịp. きょうゆう: cả hai đề
 1. "Tôi xin chia sẻ màn hình."
 2. "Không nghe được tiếng."
 3. 運ぶ → thể khả năng.
-4. 来る → thể khả năng.
+4. <ruby>来<rt>く</rt></ruby>る → thể khả năng.
 
 <details>
 <summary>Đáp án</summary>
@@ -541,8 +541,8 @@ Phát âm: つうしん: つう kéo hai nhịp. きょうゆう: cả hai đề
 Chiều thứ Sáu. Họp với khách xong, chị Sato kéo ghế ngồi cạnh Linh.
 
 - **佐藤さん:** リンさん、<ruby>上達<rt>じょうたつ</rt></ruby>しましたね。<ruby>今日<rt>きょう</rt></ruby>は 一人で 説明できました。
-- **リン:** ありがとうございます。少しずつ <ruby>慣<rt>な</rt></ruby>れました。
-- **佐藤さん:** 入社した <ruby>頃<rt>ころ</rt></ruby>は、電話に 出られませんでしたね。
+- **リン:** ありがとうございます。<ruby>少<rt>すこ</rt></ruby>しずつ <ruby>慣<rt>な</rt></ruby>れました。
+- **佐藤さん:** 入社した <ruby>頃<rt>ころ</rt></ruby>は、電話に <ruby>出<rt>で</rt></ruby>られませんでしたね。
 - **リン:** はい。でも、今は 出られるように なりました。
 - **佐藤さん:** <ruby>敬語<rt>けいご</rt></ruby>は どうですか。
 - **リン:** <ruby>敬語<rt>けいご</rt></ruby>は なかなか <ruby>自由<rt>じゆう</rt></ruby>に 使えません。
@@ -588,7 +588,7 @@ Chiều thứ Sáu. Họp với khách xong, chị Sato kéo ghế ngồi cạnh
 
 - <ruby>漢字<rt>かんじ</rt></ruby>が 読める**ように なりました**。 = Tôi đã đọc được chữ Hán.
 - 電話に 出られる**ように なりました**。 = Tôi đã nghe điện thoại được.
-- ニュースが 分かる**ように なりました**。 = Tôi đã hiểu được tin tức.
+- ニュースが <ruby>分<rt>わ</rt></ruby>かる**ように なりました**。 = Tôi đã hiểu được tin tức.
 
 **Bạn thấy gì giống nhau?** Trước ように là dạng gì? Trước đây có làm được không?
 
@@ -604,7 +604,7 @@ Tiếng Việt: "giờ thì… được rồi".
 2. "Tôi đã viết được mail."
 3. "Tôi đã hiểu được chuyện nói trong họp." (<ruby>会議<rt>かいぎ</rt></ruby>の <ruby>話<rt>はなし</rt></ruby>, 分かる)
 4. "Dạo này tôi đọc báo." (thói quen mới)
-5. Chọn từ: 一年 <ruby>勉強<rt>べんきょう</rt></ruby>して、（やっと／なかなか）<ruby>合格<rt>ごうかく</rt></ruby>できました。
+5. Chọn từ: <ruby>一<rt>いち</rt></ruby>年 <ruby>勉強<rt>べんきょう</rt></ruby>して、（やっと／なかなか）<ruby>合格<rt>ごうかく</rt></ruby>できました。
 6. Chọn từ: 毎日 <ruby>練習<rt>れんしゅう</rt></ruby>していますが、（やっと／なかなか）<ruby>上達<rt>じょうたつ</rt></ruby>しません。
 7. Chọn câu đúng: (a) <ruby>泳<rt>およ</rt></ruby>げるく なりました。 (b) <ruby>泳<rt>およ</rt></ruby>げるように なりました。 (c) <ruby>泳<rt>およ</rt></ruby>ぎように なりました。
 
@@ -652,7 +652,7 @@ Phát âm: なりました: nói liền với ように, hạ giọng ở cuối
 9. "Tôi đã đọc được mail tiếng Nhật."
 10. "Mãi mà tôi không nhớ được." (chữ Hán)
 11. Đọc to: <ruby>合格<rt>ごうかく</rt></ruby> ・ <ruby>通信<rt>つうしん</rt></ruby> ・ <ruby>上達<rt>じょうたつ</rt></ruby>
-12. Đọc và trả lời: 前は 日本語の 電話が こわかった（sợ）です。今は 短い 電話に 出られるように なりました。でも、長い 説明は まだ できません。 Người viết làm được gì, chưa làm được gì?
+12. Đọc và trả lời: 前は 日本語の 電話が こわかった（sợ）です。今は 短い 電話に <ruby>出<rt>で</rt></ruby>られるように なりました。でも、長い 説明は まだ できません。 Người viết làm được gì, chưa làm được gì?
 
 <details>
 <summary>Đáp án và chỗ xem lại</summary>

@@ -43,7 +43,7 @@ Sáng thứ Hai. <ruby>山本<rt>やまもと</rt></ruby>部長 gọi Linh tới
 
 - **山本部長:** リンさん、日本語の <ruby>試験<rt>しけん</rt></ruby>を <ruby>受<rt>う</rt></ruby>けませんか。お金は 会社が <ruby>払<rt>はら</rt></ruby>います。
 - **リン:** はい、<ruby>受<rt>う</rt></ruby>けたいです。<ruby>締<rt>し</rt></ruby>め<ruby>切<rt>き</rt></ruby>りは いつですか。
-- **山本部長:** 金曜日です。金曜日までに <ruby>申込書<rt>もうしこみしょ</rt></ruby>を 出してください。
+- **山本部長:** 金曜日です。金曜日までに <ruby>申込書<rt>もうしこみしょ</rt></ruby>を <ruby>出<rt>だ</rt></ruby>してください。
 - **リン:** はい。金曜日まで 出します。
 - **<ruby>佐藤<rt>さとう</rt></ruby>さん:** いいえ、「まで」じゃありませんよ。「までに」です。
 - **<ruby>田中<rt>たなか</rt></ruby>さん:** <ruby>去年<rt>きょねん</rt></ruby>は <ruby>締<rt>し</rt></ruby>め<ruby>切<rt>き</rt></ruby>りが <ruby>一週間<rt>いっしゅうかん</rt></ruby> <ruby>延<rt>の</rt></ruby>びましたよ。
@@ -172,10 +172,10 @@ Phát âm: しめきり là bốn nhịp đều, き không kéo dài.
 Thứ Ba. Linh đến <ruby>人事部<rt>じんじぶ</rt></ruby> (じんじぶ, phòng nhân sự) xin giấy chứng nhận đang làm việc.
 
 - **リン:** すみません、<ruby>開発部<rt>かいはつぶ</rt></ruby>の リンです。会社の <ruby>証明書<rt>しょうめいしょ</rt></ruby>を おねがいします。
-- **<ruby>人事部<rt>じんじぶ</rt></ruby>の 人:** はい。この <ruby>用紙<rt>ようし</rt></ruby>に <ruby>記入<rt>きにゅう</rt></ruby>して、ここに はんこを おねがいします。
+- **<ruby>人事部<rt>じんじぶ</rt></ruby>の <ruby>人<rt>ひと</rt></ruby>:** はい。この <ruby>用紙<rt>ようし</rt></ruby>に <ruby>記入<rt>きにゅう</rt></ruby>して、ここに はんこを おねがいします。
 - **リン:** すみません、はんこは まだ ないんです。
 - **<ruby>人事部<rt>じんじぶ</rt></ruby>の 人:** サインで いいですよ。
-- **リン:** わかりました。タクシーの <ruby>領収書<rt>りょうしゅうしょ</rt></ruby>も ここに 出しますか。
+- **リン:** わかりました。タクシーの <ruby>領収書<rt>りょうしゅうしょ</rt></ruby>も ここに <ruby>出<rt>だ</rt></ruby>しますか。
 - **<ruby>人事部<rt>じんじぶ</rt></ruby>の 人:** いいえ、<ruby>領収書<rt>りょうしゅうしょ</rt></ruby>は <ruby>経理部<rt>けいりぶ</rt></ruby>です。
 - **リン:** そうですか。<ruby>証明書<rt>しょうめいしょ</rt></ruby>は いつ できますか。
 - **<ruby>人事部<rt>じんじぶ</rt></ruby>の 人:** 木曜日までに できます。
@@ -301,12 +301,12 @@ Phát âm: りょうしゅうしょ: りょう・しゅう đều kéo dài, し
 
 Thứ Tư. Linh muốn nộp giấy để lấy lại tiền đi lại. 田中さん đã đi làm lại, ngón tay vẫn quấn băng.
 
-- **リン:** 田中さん、<ruby>交通費<rt>こうつうひ</rt></ruby>は どうやって（thế nào） 出しますか。
+- **リン:** 田中さん、<ruby>交通費<rt>こうつうひ</rt></ruby>は どうやって（thế nào） <ruby>出<rt>だ</rt></ruby>しますか。
 - **田中さん:** まず、<ruby>用紙<rt>ようし</rt></ruby>に <ruby>記入<rt>きにゅう</rt></ruby>してください。<ruby>領収書<rt>りょうしゅうしょ</rt></ruby>の <ruby>番号<rt>ばんごう</rt></ruby>も <ruby>写<rt>うつ</rt></ruby>してください。
 - **リン:** はい。<ruby>次<rt>つぎ</rt></ruby>は <ruby>経理部<rt>けいりぶ</rt></ruby>ですね。
 - **田中さん:** いいえ。<ruby>番号<rt>ばんごう</rt></ruby>を <ruby>写<rt>うつ</rt></ruby>したあとで、佐藤さんの はんこを もらいます。<ruby>経理部<rt>けいりぶ</rt></ruby>は <ruby>最後<rt>さいご</rt></ruby>です。
 - **リン:** わかりました。<ruby>締<rt>し</rt></ruby>め<ruby>切<rt>き</rt></ruby>りは いつですか。
-- **田中さん:** お金を <ruby>払<rt>はら</rt></ruby>ってから <ruby>一<rt>いっ</rt></ruby>か月<ruby>以内<rt>いない</rt></ruby>です。
+- **田中さん:** お金を <ruby>払<rt>はら</rt></ruby>ってから <ruby>一<rt>いっ</rt></ruby>か<ruby>月<rt>げつ</rt></ruby><ruby>以内<rt>いない</rt></ruby>です。
 - **リン:** えっ、<ruby>一<rt>いっ</rt></ruby>か月ですか。先月の タクシーの <ruby>領収書<rt>りょうしゅうしょ</rt></ruby>も あります！
 - **田中さん:** じゃあ、<ruby>早<rt>はや</rt></ruby>く <ruby>済<rt>す</rt></ruby>ませたほうが いいですよ。
 
@@ -426,12 +426,12 @@ Phát âm: <ruby>以内<rt>いない</rt></ruby> (trong vòng) cao ở い đầ
 
 Trưa thứ Năm. Ba người vừa ăn vừa nói chuyện trong phòng nghỉ.
 
-- **田中さん:** 佐藤さんは 車で 来ますね。車の 中で 何を していますか。
+- **田中さん:** 佐藤さんは 車で <ruby>来<rt>き</rt></ruby>ますね。車の <ruby>中<rt>なか</rt></ruby>で 何を していますか。
 - **佐藤さん:** <ruby>運転<rt>うんてん</rt></ruby>しながら、ラジオの <ruby>番組<rt>ばんぐみ</rt></ruby>を 聞いています。二人が しゃべりながら、<ruby>笑<rt>わら</rt></ruby>ったり <ruby>泣<rt>な</rt></ruby>いたり します。
 - **田中さん:** <ruby>泣<rt>な</rt></ruby>くんですか。<ruby>面白<rt>おもしろ</rt></ruby>いですね。リンさんは？
 - **リン:** わたしは <ruby>歩<rt>ある</rt></ruby>きながら <ruby>漢字<rt>かんじ</rt></ruby>を <ruby>覚<rt>おぼ</rt></ruby>えています。けさも <ruby>歩<rt>ある</rt></ruby>きながら…あっ！
 - **佐藤さん:** どうしたんですか。
-- **リン:** 思い出しました。タクシーの <ruby>領収書<rt>りょうしゅうしょ</rt></ruby>は <ruby>明日<rt>あした</rt></ruby>が <ruby>締<rt>し</rt></ruby>め<ruby>切<rt>き</rt></ruby>りです！
+- **リン:** 思い<ruby>出<rt>だ</rt></ruby>しました。タクシーの <ruby>領収書<rt>りょうしゅうしょ</rt></ruby>は <ruby>明日<rt>あした</rt></ruby>が <ruby>締<rt>し</rt></ruby>め<ruby>切<rt>き</rt></ruby>りです！
 - **佐藤さん:** はんこは すぐ <ruby>押<rt>お</rt></ruby>しますから、<ruby>用紙<rt>ようし</rt></ruby>を <ruby>持<rt>も</rt></ruby>って 来てください。
 
 **Hỏi:** (1) Trên đường đi làm, Linh làm gì? (2) Linh nhớ ra điều gì?
@@ -592,7 +592,7 @@ Thứ Năm, 5 giờ chiều. Linh đang nhập tiền đi lại vào máy. <ruby
 
 **Nhớ từ:** cặp <ruby>続<rt>つづ</rt></ruby>く (tự kéo dài) và <ruby>続<rt>つづ</rt></ruby>ける (mình làm tiếp): **<ruby>会議<rt>かいぎ</rt></ruby>が <ruby>続<rt>つづ</rt></ruby>きます** / **仕事を <ruby>続<rt>つづ</rt></ruby>けます**. Cặp <ruby>戻<rt>もど</rt></ruby>る (tự quay về) và <ruby>戻<rt>もど</rt></ruby>す (đem trả chỗ cũ). Một buổi làm sổ: <ruby>数<rt>かぞ</rt></ruby>える → <ruby>入力<rt>にゅうりょく</rt></ruby>する → <ruby>計算<rt>けいさん</rt></ruby>する → sai thì やり<ruby>直<rt>なお</rt></ruby>す.
 
-**Chữ <ruby>計<rt>けい</rt></ruby>:** bên trái là <ruby>言<rt>げん</rt></ruby> (lời), bên phải là 十: đếm thành tiếng. <ruby>計算<rt>けいさん</rt></ruby>, <ruby>計画<rt>けいかく</rt></ruby>.
+**Chữ <ruby>計<rt>けい</rt></ruby>:** bên trái là <ruby>言<rt>げん</rt></ruby> (lời), bên phải là <ruby>十<rt>じゅう</rt></ruby>: đếm thành tiếng. <ruby>計算<rt>けいさん</rt></ruby>, <ruby>計画<rt>けいかく</rt></ruby>.
 
 ### 4. Mẫu câu (8 phút)
 

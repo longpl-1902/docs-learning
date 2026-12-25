@@ -49,7 +49,7 @@ Quên cách đọc thì tra bảng từ, bảng chữ Hán trong bài, hoặc ch
 
 Thứ Hai, 9 giờ 20. Linh chạy vào sảnh. Một người đàn ông lạ đang giữ cửa thang máy.
 
-- **男の人:** どうぞ。… <ruby>大丈夫<rt>だいじょうぶ</rt></ruby>ですか。
+- **男の<ruby>人<rt>ひと</rt></ruby>:** どうぞ。… <ruby>大丈夫<rt>だいじょうぶ</rt></ruby>ですか。
 - **リン:** はい。すみません、<ruby>急<rt>いそ</rt></ruby>いでいるんです。
 - **男の人:** どうしたんですか。
 - **リン:** <ruby>実<rt>じつ</rt></ruby>は、<ruby>寝坊<rt>ねぼう</rt></ruby>したんです。<ruby>急行<rt>きゅうこう</rt></ruby>に <ruby>乗<rt>の</rt></ruby>り<ruby>遅<rt>おく</rt></ruby>れました。<ruby>次<rt>つぎ</rt></ruby>の 電車は とても <ruby>混<rt>こ</rt></ruby>んでいました。
@@ -180,7 +180,7 @@ Thứ Ba, 8 giờ 40. Linh đứng ở bến xe buýt, nhìn thấy xe của mì
 - **リン:** 駅の 前の <ruby>交差点<rt>こうさてん</rt></ruby>で <ruby>事故<rt>じこ</rt></ruby>が あったんです。<ruby>信号<rt>しんごう</rt></ruby>も <ruby>急<rt>きゅう</rt></ruby>に おかしく なりました。
 - **佐藤さん:** 今、どんな <ruby>様子<rt>ようす</rt></ruby>ですか。
 - **リン:** 車が <ruby>全部<rt>ぜんぶ</rt></ruby> <ruby>止<rt>と</rt></ruby>まっています。…あ、今、<ruby>動<rt>うご</rt></ruby>きました（chuyển bánh）！
-- **佐藤さん:** よかったですね。気を つけて 来てください。
+- **佐藤さん:** よかったですね。気を つけて <ruby>来<rt>き</rt></ruby>てください。
 
 **Hỏi:** (1) Linh báo điều gì trước, lý do hay sự việc? (2) Câu nào của Linh có んです, và vì sao?
 
@@ -286,7 +286,7 @@ Phát âm: しんごう và こうさてん đều có âm dài. こう kéo đ�
 1. Gọi điện mà chưa ai hỏi gì, báo "xe buýt đang dừng". Có dùng んです không?
 2. Được hỏi どうしたんですか, đáp "vì có tai nạn".
 3. Nói bằng tiếng Nhật: "ngã tư", "đột nhiên".
-4. Thể て của <ruby>遅<rt>おく</rt></ruby>れます và 来ます.
+4. Thể て của <ruby>遅<rt>おく</rt></ruby>れます và <ruby>来<rt>き</rt></ruby>ます.
 
 <details>
 <summary>Đáp án</summary>
@@ -432,7 +432,7 @@ Thứ Năm, 7 giờ 50 sáng. Linh thấy người khó chịu, gọi về công
 - **山本部長:** はい、さくらシステム <ruby>開発部<rt>かいはつぶ</rt></ruby>の 山本です。
 - **リン:** おはようございます。リンです。すみません、きのうから <ruby>具合<rt>ぐあい</rt></ruby>が <ruby>悪<rt>わる</rt></ruby>いので、先に <ruby>病院<rt>びょういん</rt></ruby>に 行っても いいですか。
 - **山本部長:** <ruby>大丈夫<rt>だいじょうぶ</rt></ruby>ですか。
-- **リン:** せきが 出るんです。<ruby>気分<rt>きぶん</rt></ruby>も 少し <ruby>悪<rt>わる</rt></ruby>いです。
+- **リン:** せきが <ruby>出<rt>で</rt></ruby>るんです。<ruby>気分<rt>きぶん</rt></ruby>も <ruby>少<rt>すこ</rt></ruby>し <ruby>悪<rt>わる</rt></ruby>いです。
 - **山本部長:** わかりました。<ruby>病院<rt>びょういん</rt></ruby>に 行ってください。午前の <ruby>打<rt>う</rt></ruby>ち<ruby>合<rt>あ</rt></ruby>わせは どうしますか。
 - **リン:** 田中さんに おねがいします。<ruby>病院<rt>びょういん</rt></ruby>から 会社に <ruby>向<rt>む</rt></ruby>かいます。<ruby>特急<rt>とっきゅう</rt></ruby>に <ruby>乗<rt>の</rt></ruby>り<ruby>換<rt>か</rt></ruby>えるので、<ruby>11時<rt>じゅういちじ</rt></ruby>ごろ <ruby>着<rt>つ</rt></ruby>きます。
 - **山本部長:** わかりました。<ruby>無理<rt>むり</rt></ruby>を しないでください。
@@ -559,8 +559,8 @@ Thứ Sáu, 8 giờ 20. 9 giờ Linh có buổi họp với <ruby>鈴木<rt>す�
 - **リン:** おはようございます。<ruby>開発部<rt>かいはつぶ</rt></ruby>の リンです。すみません、<ruby>9時<rt>くじ</rt></ruby>の <ruby>打<rt>う</rt></ruby>ち<ruby>合<rt>あ</rt></ruby>わせに <ruby>遅<rt>おく</rt></ruby>れます。
 - **佐藤さん:** どうしたんですか。
 - **リン:** <ruby>工事<rt>こうじ</rt></ruby>で 道が <ruby>混<rt>こ</rt></ruby>んでいたので、<ruby>急行<rt>きゅうこう</rt></ruby>に <ruby>乗<rt>の</rt></ruby>り<ruby>遅<rt>おく</rt></ruby>れたんです。今、駅の ホームに います。
-- **佐藤さん:** 鈴木さんは <ruby>9時<rt>くじ</rt></ruby>に 来ますよ。何時ごろ <ruby>着<rt>つ</rt></ruby>きますか。
-- **リン:** <ruby>9時<rt>くじ</rt></ruby><ruby>15分<rt>じゅうごふん</rt></ruby>ごろ <ruby>到着<rt>とうちゃく</rt></ruby>します。すみませんが、先に <ruby>始<rt>はじ</rt></ruby>めてください。<ruby>資料<rt>しりょう</rt></ruby>は わたしの つくえの 上に あります。
+- **佐藤さん:** 鈴木さんは <ruby>9時<rt>くじ</rt></ruby>に <ruby>来<rt>き</rt></ruby>ますよ。何時ごろ <ruby>着<rt>つ</rt></ruby>きますか。
+- **リン:** <ruby>9時<rt>くじ</rt></ruby><ruby>15分<rt>じゅうごふん</rt></ruby>ごろ <ruby>到着<rt>とうちゃく</rt></ruby>します。すみませんが、先に <ruby>始<rt>はじ</rt></ruby>めてください。<ruby>資料<rt>しりょう</rt></ruby>は わたしの つくえの <ruby>上<rt>うえ</rt></ruby>に あります。
 - **佐藤さん:** わかりました。気を つけて 来てください。
 - **リン:** できるだけ <ruby>急<rt>いそ</rt></ruby>ぎます。ご<ruby>迷惑<rt>めいわく</rt></ruby>を かけて、すみません。
 

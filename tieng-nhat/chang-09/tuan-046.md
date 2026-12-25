@@ -65,7 +65,7 @@ Mỗi trạm mười phút: đọc to khung câu, làm năm câu, mở đáp án
 
 **Trạm A. Tả người, tả vật:** phần tả đứng trước
 
-Khung: 🟨 コーヒーを 飲んでいる 🟦 人
+Khung: 🟨 コーヒーを 飲んでいる 🟦 <ruby>人<rt>ひと</rt></ruby>
 
 1. "người đã đến hôm qua"
 2. "người không uống rượu"
@@ -111,7 +111,7 @@ Còn vướng: xem lại tuần 43, ngày 1, 3 và 5.
 
 **Trạm C. Hỏi cách làm:** 〜方, か, かどうか
 
-Khung: これが 何か 分かりません。
+Khung: これが 何か <ruby>分<rt>わ</rt></ruby>かりません。
 
 1. "Cách đọc chữ này."
 2. "Cách cài đặt."
@@ -162,7 +162,7 @@ Còn vướng: xem lại tuần 45, ngày 1 và ngày 3.
 1. 何を するのが 好きですか。
 2. 大学で <ruby>勉強<rt>べんきょう</rt></ruby>したのは <ruby>何<rt>なん</rt></ruby>ですか。
 3. 最近、何を <ruby>忘<rt>わす</rt></ruby>れましたか。
-4. 会社で一<ruby>番<rt>ばん</rt></ruby> よく 使っている <ruby>道具<rt>どうぐ</rt></ruby>は <ruby>何<rt>なん</rt></ruby>ですか。
+4. 会社で<ruby>一<rt>いち</rt></ruby><ruby>番<rt>ばん</rt></ruby> よく 使っている <ruby>道具<rt>どうぐ</rt></ruby>は <ruby>何<rt>なん</rt></ruby>ですか。
 5. <ruby>上司<rt>じょうし</rt></ruby>は どんな 人ですか。
 
 <details>
@@ -261,7 +261,7 @@ Hôm nay là ngày 18 tháng 6, trước ngày khách tới. Bạn đóng vai Li
 
 > **リンさん**
 >
-> - <ruby>明日<rt>あした</rt></ruby>の <ruby>2時<rt>にじ</rt></ruby>に、みどり<ruby>商事<rt>しょうじ</rt></ruby>の <ruby>鈴木<rt>すずき</rt></ruby>さんと <ruby>森田<rt>もりた</rt></ruby>さんが 来ます。<ruby>森田<rt>もりた</rt></ruby>さんは 今年 入社した 人です。
+> - <ruby>明日<rt>あした</rt></ruby>の <ruby>2時<rt>にじ</rt></ruby>に、みどり<ruby>商事<rt>しょうじ</rt></ruby>の <ruby>鈴木<rt>すずき</rt></ruby>さんと <ruby>森田<rt>もりた</rt></ruby>さんが <ruby>来<rt>き</rt></ruby>ます。<ruby>森田<rt>もりた</rt></ruby>さんは 今年 入社した <ruby>人<rt>ひと</rt></ruby>です。
 > - <ruby>明日<rt>あした</rt></ruby>の 朝、<ruby>会議室<rt>かいぎしつ</rt></ruby>の プロジェクターが つくかどうか、<ruby>確<rt>たし</rt></ruby>かめてください。
 > - 鈴木さんは コーヒーを 飲まないと 言っていました。お<ruby>茶<rt>ちゃ</rt></ruby>を <ruby>準備<rt>じゅんび</rt></ruby>してください。
 > - <ruby>佐藤<rt>さとう</rt></ruby>
@@ -278,7 +278,7 @@ Hôm nay là ngày 18 tháng 6, trước ngày khách tới. Bạn đóng vai Li
 >
 > - みどり商事 鈴木<ruby>様<rt>さま</rt></ruby>から
 > - 日時: <ruby>6月<rt>ろくがつ</rt></ruby> <ruby>18日<rt>じゅうはちにち</rt></ruby>、午後 <ruby>4時<rt>よじ</rt></ruby>
-> - <ruby>用件<rt>ようけん</rt></ruby>: <ruby>19日<rt>じゅうくにち</rt></ruby>は <ruby>30分<rt>さんじゅっぷん</rt></ruby> 遅れる
+> - <ruby>用件<rt>ようけん</rt></ruby>: <ruby>19日<rt>じゅうくにち</rt></ruby>は <ruby>30分<rt>さんじゅっぷん</rt></ruby> <ruby>遅<rt>おく</rt></ruby>れる
 > - <ruby>折<rt>お</rt></ruby>り<ruby>返<rt>かえ</rt></ruby>し: <ruby>要<rt>い</rt></ruby>らない
 > - (リン)
 
@@ -346,9 +346,9 @@ Muốn nhờ AI xem giúp thì thêm lời nhắn: "Tôi mới học tiếng Nh�
 - わたしが 会社を <ruby>案内<rt>あんない</rt></ruby>します。
 - まず、ここは <ruby>会議室<rt>かいぎしつ</rt></ruby>です。
 - あの 大きい <ruby>画面<rt>がめん</rt></ruby>は、<ruby>打<rt>う</rt></ruby>ち合わせで 使っています。
-- わたしは よく、<ruby>電源<rt>でんげん</rt></ruby>を 入れるのを <ruby>忘<rt>わす</rt></ruby>れます。
+- わたしは よく、<ruby>電源<rt>でんげん</rt></ruby>を <ruby>入<rt>い</rt></ruby>れるのを <ruby>忘<rt>わす</rt></ruby>れます。
 - <ruby>次<rt>つぎ</rt></ruby>は <ruby>休憩室<rt>きゅうけいしつ</rt></ruby>です。
-- わたしが 一<ruby>番<rt>ばん</rt></ruby> 好きな <ruby>部屋<rt>へや</rt></ruby>です。
+- わたしが <ruby>一<rt>いち</rt></ruby><ruby>番<rt>ばん</rt></ruby> 好きな <ruby>部屋<rt>へや</rt></ruby>です。
 - <ruby>窓<rt>まど</rt></ruby>の 近くに あるのは、佐藤が <ruby>育<rt>そだ</rt></ruby>てている 野菜です。
 - 最後に、ここが <ruby>開発部<rt>かいはつぶ</rt></ruby>です。
 - これは わたしたちが 作った <ruby>製品<rt>せいひん</rt></ruby>です。

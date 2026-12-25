@@ -45,7 +45,7 @@ Thứ Hai. Anh Tanaka vừa làm xong màn hình mới cho hệ thống và nh�
 - **<ruby>田中<rt>たなか</rt></ruby>さん:** はい。リンさん、新しい <ruby>画面<rt>がめん</rt></ruby>、使ってみましたか。
 - **リン:** はい。ボタンが 大きくて、<ruby>押<rt>お</rt></ruby>しやすいです。でも…。
 - **田中さん:** でも？ 言ってください。
-- **リン:** 字が <ruby>細<rt>こま</rt></ruby>かくて、読みにくいです。それに、<ruby>説明<rt>せつめい</rt></ruby>の <ruby>文<rt>ぶん</rt></ruby>が 少し <ruby>複雑<rt>ふくざつ</rt></ruby>です。
+- **リン:** 字が <ruby>細<rt>こま</rt></ruby>かくて、読みにくいです。それに、<ruby>説明<rt>せつめい</rt></ruby>の <ruby>文<rt>ぶん</rt></ruby>が <ruby>少<rt>すこ</rt></ruby>し <ruby>複雑<rt>ふくざつ</rt></ruby>です。
 - **田中さん:** そうですか。直してみます。
 - **リン:** それから、<ruby>保存<rt>ほぞん</rt></ruby>の ボタンが 見つかりませんでした。
 - **田中さん:** …あ。すみません、まだ 作っていません。
@@ -172,7 +172,7 @@ Thứ Ba, phòng họp. Máy lạnh phả thẳng vào gáy. Trưởng phòng Ya
 - **リン:** すみません。<ruby>量<rt>りょう</rt></ruby>が 多すぎましたか。
 - **山本部長:** ええ。<ruby>30分<rt>さんじゅっぷん</rt></ruby>の <ruby>会議<rt>かいぎ</rt></ruby>ですから、読む 時間が ありません。
 - **リン:** わかりました。<ruby>薄<rt>うす</rt></ruby>くて、読みやすい <ruby>資料<rt>しりょう</rt></ruby>を 作ってみます。
-- **田中さん:** リンさん、この <ruby>厚<rt>あつ</rt></ruby>いのは もらっても いいですか。足が <ruby>冷<rt>ひ</rt></ruby>えるので。
+- **田中さん:** リンさん、この <ruby>厚<rt>あつ</rt></ruby>いのは もらっても いいですか。<ruby>足<rt>あし</rt></ruby>が <ruby>冷<rt>ひ</rt></ruby>えるので。
 
 **Hỏi:** (1) Trưởng phòng chê tài liệu chỗ nào? (2) Anh Tanaka xin tập tài liệu dày để làm gì?
 
@@ -209,7 +209,7 @@ Trưởng phòng nói すぎます với cấp dưới được. Cấp dưới n
 |---|---|---|---|---|
 | 冷 | lãnh | つめ(たい)・ひ(える)・レイ | lạnh | <ruby>冷房<rt>れいぼう</rt></ruby>、<ruby>冷<rt>ひ</rt></ruby>える、<ruby>冷<rt>ひ</rt></ruby>やす |
 
-**Nhớ từ:** hai cặp trái nhau: <ruby>冷房<rt>れいぼう</rt></ruby>・<ruby>暖房<rt>だんぼう</rt></ruby>, <ruby>薄<rt>うす</rt></ruby>い・<ruby>厚<rt>あつ</rt></ruby>い. <ruby>量<rt>りょう</rt></ruby> đi với 多い, 少ない. <ruby>厳<rt>きび</rt></ruby>しい dùng cho người khó tính, luật chặt, lịch gắt. <ruby>過<rt>す</rt></ruby>ぎる đứng riêng là "trôi qua". <ruby>厚<rt>あつ</rt></ruby>い đọc giống <ruby>暑<rt>あつ</rt></ruby>い (nóng) nhưng chữ khác.
+**Nhớ từ:** hai cặp trái nhau: <ruby>冷房<rt>れいぼう</rt></ruby>・<ruby>暖房<rt>だんぼう</rt></ruby>, <ruby>薄<rt>うす</rt></ruby>い・<ruby>厚<rt>あつ</rt></ruby>い. <ruby>量<rt>りょう</rt></ruby> đi với 多い, <ruby>少<rt>すく</rt></ruby>ない. <ruby>厳<rt>きび</rt></ruby>しい dùng cho người khó tính, luật chặt, lịch gắt. <ruby>過<rt>す</rt></ruby>ぎる đứng riêng là "trôi qua". <ruby>厚<rt>あつ</rt></ruby>い đọc giống <ruby>暑<rt>あつ</rt></ruby>い (nóng) nhưng chữ khác.
 
 **Chữ <ruby>冷<rt>つめ</rt></ruby>:** bên trái hai chấm là băng, bên phải là <ruby>令<rt>れい</rt></ruby> (lệnh). Băng thì lạnh. Gặp trong <ruby>冷房<rt>れいぼう</rt></ruby>, <ruby>冷<rt>ひ</rt></ruby>える, <ruby>冷<rt>ひ</rt></ruby>やす.
 
@@ -297,7 +297,7 @@ Thứ Tư. Linh sửa tài liệu theo lời trưởng phòng và đưa chị Sa
 
 - **佐藤さん:** ページは <ruby>減<rt>へ</rt></ruby>りましたね。<ruby>何<rt>なん</rt></ruby>ページに しましたか。
 - **リン:** <ruby>20<rt>にじゅっ</rt></ruby>ページから <ruby>8<rt>はち</rt></ruby>ページに しました。
-- **佐藤さん:** いいですね。でも、<ruby>文字<rt>もじ</rt></ruby>が 小さいです。もう少し 大きくしてください。
+- **佐藤さん:** いいですね。でも、<ruby>文字<rt>もじ</rt></ruby>が 小さいです。もう<ruby>少<rt>すこ</rt></ruby>し 大きくしてください。
 - **リン:** はい。でも、ページが また <ruby>増<rt>ふ</rt></ruby>えます…。
 - **佐藤さん:** <ruby>図<rt>ず</rt></ruby>（hình vẽ）を <ruby>減<rt>へ</rt></ruby>らしましょう。
 - **リン:** わかりました。<ruby>会議室<rt>かいぎしつ</rt></ruby>の <ruby>温度<rt>おんど</rt></ruby>も 高くしておきます。
@@ -350,7 +350,7 @@ Giơ tay lên khi nói <ruby>増<rt>ふ</rt></ruby>やす, hạ tay khi nói <ru
 ### 4. Mẫu câu (8 phút)
 
 - <ruby>文字<rt>もじ</rt></ruby>を 大き**くします**。 = Tôi làm chữ to lên.
-- <ruby>机<rt>つくえ</rt></ruby>の 上を きれい**にします**。 = Tôi dọn mặt bàn cho sạch.
+- <ruby>机<rt>つくえ</rt></ruby>の <ruby>上<rt>うえ</rt></ruby>を きれい**にします**。 = Tôi dọn mặt bàn cho sạch.
 - ページを 半分**にします**。 = Tôi làm số trang còn một nửa.
 
 **Bạn thấy gì giống nhau?** Ai làm cho nó thay đổi?
@@ -478,7 +478,7 @@ Thứ Năm. Linh tự đổi màu trang giới thiệu cho đẹp hơn rồi g�
 
 ### 4. Mẫu câu (8 phút)
 
-- 朝ご<ruby>飯<rt>はん</rt></ruby>を 食べ**ないで**、会社に 来ました。 = Tôi đến công ty mà không ăn sáng.
+- 朝ご<ruby>飯<rt>はん</rt></ruby>を 食べ**ないで**、会社に <ruby>来<rt>き</rt></ruby>ました。 = Tôi đến công ty mà không ăn sáng.
 - <ruby>黙<rt>だま</rt></ruby>ってい**ないで**、<ruby>相談<rt>そうだん</rt></ruby>してください。 = Đừng im, hãy trao đổi.
 - <ruby>辞書<rt>じしょ</rt></ruby>を 使わ**ないで**、読んでみます。 = Tôi thử đọc mà không dùng từ điển.
 
@@ -494,7 +494,7 @@ Tiếng Việt: "**không** ăn sáng **mà** đi làm", "đi làm **mà không*
 
 ### 5. Luyện (8 phút)
 
-1. "Tôi uống cà phê mà không cho đường." (cho: 入れます)
+1. "Tôi uống cà phê mà không cho đường." (cho: <ruby>入<rt>い</rt></ruby>れます)
 2. "Đừng nhịn, hãy nói."
 3. "Đừng bỏ cuộc, thử làm đi."
 4. "Tôi đi làm mà không mang ô."
@@ -555,13 +555,13 @@ Phát âm: がまん: が đọc rõ, ん đủ nhịp. ちょくせつ: く nh�
 
 Thứ Sáu. Linh đang họp trực tuyến với chị Suzuki thì sau lưng có người nói điện thoại oang oang: đó là anh Tanaka, đứng ngay sau ghế Linh.
 
-- **リン:** 田中さん、すみません。今、<ruby>会議中<rt>かいぎちゅう</rt></ruby>なので、声を 少し 小さくしていただけませんか。
+- **リン:** 田中さん、すみません。今、<ruby>会議中<rt>かいぎちゅう</rt></ruby>なので、声を <ruby>少<rt>すこ</rt></ruby>し 小さくしていただけませんか。
 - **田中さん:** あ、ごめん、ごめん。気が つきませんでした。
 - **リン:** いいえ。こちらこそ、すみません。
 - **田中さん:** この <ruby>箱<rt>はこ</rt></ruby>も <ruby>邪魔<rt>じゃま</rt></ruby>ですね。<ruby>片付<rt>かたづ</rt></ruby>けておきます。
 - **リン:** ありがとうございます。
 - **鈴木さん (trong màn hình):** あの、リンさん、マイクが ついていますよ。
-- **リン:** えっ。すみません、気が つきませんでした。すぐ 消します。
+- **リン:** えっ。すみません、気が つきませんでした。すぐ <ruby>消<rt>け</rt></ruby>します。
 
 **Hỏi:** (1) Linh đưa lý do gì trước khi nhờ? (2) Ngay sau đó, Linh bị nhắc chuyện gì?
 
@@ -635,7 +635,7 @@ Bị nhắc thì đáp: すみません、気が つきませんでした。す�
 4. Bạn bị nhắc để xe đạp chắn lối. Đáp.
 5. Đàn anh đang nói điện thoại to lúc bạn gọi khách. Chọn câu hợp: (a) うるさいですよ。 (b) <ruby>静<rt>しず</rt></ruby>かに しないでください。 (c) <ruby>電話中<rt>でんわちゅう</rt></ruby>なので、声を 少し 小さくしていただけませんか。
 6. "Tôi để ý cái mùi này." (mùi: におい, dùng 気に なります)
-7. Điền một từ: 通る 人の（　）に なりますから、ここに <ruby>置<rt>お</rt></ruby>かないでください。
+7. Điền một từ: 通る <ruby>人<rt>ひと</rt></ruby>の（　）に なりますから、ここに <ruby>置<rt>お</rt></ruby>かないでください。
 
 <details>
 <summary>Đáp án</summary>

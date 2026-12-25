@@ -100,7 +100,7 @@ Với bạn cùng đợt, hai anh nói trống không. Quay sang Linh, anh Tanak
 
 - Nhóm 1: âm cuối sang hàng お + う: 行く → 行こう, 飲む → 飲もう.
 - Nhóm 2: bỏ る + よう: 食べる → 食べよう.
-- Nhóm 3: する → しよう, 来る → <ruby>来<rt>こ</rt></ruby>よう.
+- Nhóm 3: する → しよう, <ruby>来<rt>く</rt></ruby>る → <ruby>来<rt>こ</rt></ruby>よう.
 
 Tiếng Việt: "đi thôi", "ăn nhé".
 
@@ -174,7 +174,7 @@ Thứ Ba, giờ nghỉ. Chị Sato mua nước ở máy bán hàng. Linh đứng
 - **佐藤さん:** <ruby>旅行<rt>りょこう</rt></ruby>ですか。
 - **リン:** いいえ。来年、N3の <ruby>試験<rt>しけん</rt></ruby>に <ruby>挑戦<rt>ちょうせん</rt></ruby>しようと 思っているんです。N4には もう <ruby>合格<rt>ごうかく</rt></ruby>しましたから。
 - **佐藤さん:** すごいですね。<ruby>将来<rt>しょうらい</rt></ruby>の <ruby>夢<rt>ゆめ</rt></ruby>は <ruby>何<rt>なん</rt></ruby>ですか。
-- **リン:** ベトナムと 日本の 間で、システムの 仕事を することです。
+- **リン:** ベトナムと 日本の <ruby>間<rt>あいだ</rt></ruby>で、システムの 仕事を することです。
 - **佐藤さん:** いい <ruby>夢<rt>ゆめ</rt></ruby>ですね。わたしも 学生の <ruby>時<rt>とき</rt></ruby>、<ruby>留学<rt>りゅうがく</rt></ruby>したかったんです。でも、お金が <ruby>貯<rt>た</rt></ruby>まりませんでした。
 - **リン:** …じゃあ、わたしは 明日も 水だけに します。
 
@@ -465,7 +465,7 @@ Tối thứ Năm. Linh và Mai ăn cơm, nói chuyện thân mật. Mai có vẻ
 |---|---|---|---|---|
 | 別 | biệt | わか(れる)・ベツ | khác, chia ra | <ruby>別<rt>べつ</rt></ruby>、<ruby>送別会<rt>そうべつかい</rt></ruby> |
 
-**Nhớ từ:** cặp <ruby>復習<rt>ふくしゅう</rt></ruby> (ôn lại) và <ruby>予習<rt>よしゅう</rt></ruby> (học trước). <ruby>決<rt>けっ</rt></ruby>して luôn chờ một câu phủ định phía sau; nghe nghiêm, hợp với lời hứa, bạn bè ít dùng khi tán chuyện. <ruby>別<rt>べつ</rt></ruby>の 人 là "người khác".
+**Nhớ từ:** cặp <ruby>復習<rt>ふくしゅう</rt></ruby> (ôn lại) và <ruby>予習<rt>よしゅう</rt></ruby> (học trước). <ruby>決<rt>けっ</rt></ruby>して luôn chờ một câu phủ định phía sau; nghe nghiêm, hợp với lời hứa, bạn bè ít dùng khi tán chuyện. <ruby>別<rt>べつ</rt></ruby>の <ruby>人<rt>ひと</rt></ruby> là "người khác".
 
 **Chữ <ruby>別<rt>べつ</rt></ruby>:** bên phải là con dao: cắt ra thành hai phần riêng. Âm Hán Việt "biệt" đuôi t nên âm Nhật kết thúc bằng つ: べつ.
 
@@ -663,7 +663,7 @@ Phát âm: よてい: てい đọc kéo, gần như てえ. かんせい: せ�
 ### 1. Kiểm tra tuần (15 phút)
 
 1. 飲む → thể ý chí.
-2. 来る → thể ý chí.
+2. <ruby>来<rt>く</rt></ruby>る → thể ý chí.
 3. Rủ bạn thân: "Nghỉ chút đi."
 4. "Tôi đang định đi du học."
 5. "Tôi không có ý định đổi việc."
@@ -673,7 +673,7 @@ Phát âm: よてい: てい đọc kéo, gần như てえ. かんせい: せ�
 9. Đổi sang thân mật: <ruby>一緒<rt>いっしょ</rt></ruby>に <ruby>帰<rt>かえ</rt></ruby>りましょう。
 10. "Ngày 9 đến thăm chi nhánh." (dùng <ruby>訪問<rt>ほうもん</rt></ruby>)
 11. Đọc to: <ruby>連休<rt>れんきゅう</rt></ruby> ・ <ruby>留学<rt>りゅうがく</rt></ruby> ・ <ruby>終了<rt>しゅうりょう</rt></ruby>
-12. Đọc và trả lời: 来月の <ruby>10日<rt>とおか</rt></ruby>に <ruby>大阪<rt>おおさか</rt></ruby>（thành phố lớn ở phía tây）へ 行く <ruby>予定<rt>よてい</rt></ruby>です。仕事の 後で、お<ruby>寺<rt>てら</rt></ruby>を 見ようと 思っていますが、まだ わかりません。 Việc nào đã lên lịch, việc nào mới đang tính?
+12. Đọc và trả lời: 来月の <ruby>10日<rt>とおか</rt></ruby>に <ruby>大阪<rt>おおさか</rt></ruby>（thành phố lớn ở phía tây）へ 行く <ruby>予定<rt>よてい</rt></ruby>です。仕事の <ruby>後<rt>あと</rt></ruby>で、お<ruby>寺<rt>てら</rt></ruby>を 見ようと 思っていますが、まだ わかりません。 Việc nào đã lên lịch, việc nào mới đang tính?
 
 <details>
 <summary>Đáp án và chỗ xem lại</summary>

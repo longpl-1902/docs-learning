@@ -132,7 +132,7 @@ Còn vướng: tuần 49, ngày 1, 2, 4 và 5.
 
 **Trạm D. Góp ý:** やすい, にくい, すぎます, くします, ないで
 
-- この <ruby>画面<rt>がめん</rt></ruby>は 見**にくい**です。字が 小さ**すぎます**。もう少し 大き**くして**いただけませんか。
+- この <ruby>画面<rt>がめん</rt></ruby>は 見**にくい**です。字が 小さ**すぎます**。もう<ruby>少<rt>すこ</rt></ruby>し 大き**くして**いただけませんか。
 
 1. "Cái ghế này dễ ngồi." (cái ghế: いす)
 2. "Tài liệu nhiều quá."
@@ -218,7 +218,7 @@ So với lần đầu, bạn bắt thêm được gì? Ghi ra một dòng.
 - これを コピーしておいてくれませんか。
 - <ruby>資料<rt>しりょう</rt></ruby>は <ruby>何部<rt>なんぶ</rt></ruby> <ruby>必要<rt>ひつよう</rt></ruby>ですか。
 - お<ruby>茶<rt>ちゃ</rt></ruby>は だれが 用意してくれますか。
-- コップが 足りないんですが、どう しましょうか。
+- コップが <ruby>足<rt>た</rt></ruby>りないんですが、どう しましょうか。
 - この <ruby>部屋<rt>へや</rt></ruby>、ちょっと <ruby>寒<rt>さむ</rt></ruby>いですね。
 - その <ruby>箱<rt>はこ</rt></ruby>、持ちましょうか。
 - <ruby>資料<rt>しりょう</rt></ruby>は もう <ruby>印刷<rt>いんさつ</rt></ruby>しましたか。
@@ -252,7 +252,7 @@ Họp lần hai với みどり<ruby>商事<rt>しょうじ</rt></ruby> vào th�
 > **佐藤**
 >
 > 田中さん、リンさん、木曜日の <ruby>会議<rt>かいぎ</rt></ruby>の <ruby>準備<rt>じゅんび</rt></ruby>を お<ruby>願<rt>ねが</rt></ruby>いします。<ruby>10時<rt>じゅうじ</rt></ruby>からです。<ruby>人数<rt>にんずう</rt></ruby>は <ruby>六人<rt>ろくにん</rt></ruby>です。<ruby>資料<rt>しりょう</rt></ruby>は 前の <ruby>日<rt>ひ</rt></ruby>までに <ruby>印刷<rt>いんさつ</rt></ruby>しておいてください。
-> 前の <ruby>会議<rt>かいぎ</rt></ruby>の とき、スクリーンが 消えてしまいましたから、朝、試しておいてください。
+> 前の <ruby>会議<rt>かいぎ</rt></ruby>の とき、スクリーンが <ruby>消<rt>き</rt></ruby>えてしまいましたから、朝、試しておいてください。
 
 > **田中**
 >
@@ -260,11 +260,11 @@ Họp lần hai với みどり<ruby>商事<rt>しょうじ</rt></ruby> vào th�
 
 > **リン**
 >
-> はい、お<ruby>茶<rt>ちゃ</rt></ruby>は わたしが 用意しておきます。<ruby>資料<rt>しりょう</rt></ruby>の <ruby>印刷<rt>いんさつ</rt></ruby>も します。佐藤さん、一つ <ruby>確認<rt>かくにん</rt></ruby>しても いいですか。<ruby>資料<rt>しりょう</rt></ruby>は <ruby>6部<rt>ろくぶ</rt></ruby>ですか。
+> はい、お<ruby>茶<rt>ちゃ</rt></ruby>は わたしが 用意しておきます。<ruby>資料<rt>しりょう</rt></ruby>の <ruby>印刷<rt>いんさつ</rt></ruby>も します。佐藤さん、<ruby>一<rt>ひと</rt></ruby>つ <ruby>確認<rt>かくにん</rt></ruby>しても いいですか。<ruby>資料<rt>しりょう</rt></ruby>は <ruby>6部<rt>ろくぶ</rt></ruby>ですか。
 
 > **佐藤**
 >
-> <ruby>予備<rt>よび</rt></ruby>（bản dự phòng）を <ruby>2部<rt>にぶ</rt></ruby> 入れて、<ruby>8部<rt>はちぶ</rt></ruby> お<ruby>願<rt>ねが</rt></ruby>いします。前の <ruby>会議<rt>かいぎ</rt></ruby>の とき、<ruby>1部<rt>いちぶ</rt></ruby> <ruby>汚<rt>よご</rt></ruby>れてしまいましたから。いつも <ruby>丁寧<rt>ていねい</rt></ruby>に <ruby>確認<rt>かくにん</rt></ruby>してくれて、<ruby>助<rt>たす</rt></ruby>かります。
+> <ruby>予備<rt>よび</rt></ruby>（bản dự phòng）を <ruby>2部<rt>にぶ</rt></ruby> <ruby>入<rt>い</rt></ruby>れて、<ruby>8部<rt>はちぶ</rt></ruby> お<ruby>願<rt>ねが</rt></ruby>いします。前の <ruby>会議<rt>かいぎ</rt></ruby>の とき、<ruby>1部<rt>いちぶ</rt></ruby> <ruby>汚<rt>よご</rt></ruby>れてしまいましたから。いつも <ruby>丁寧<rt>ていねい</rt></ruby>に <ruby>確認<rt>かくにん</rt></ruby>してくれて、<ruby>助<rt>たす</rt></ruby>かります。
 
 **Hỏi:**
 
@@ -437,7 +437,7 @@ Ghi âm, nghe lại, chọn **đúng một điểm** để sửa, ghi lại lầ
 Lấy ba câu bạn đáp chậm nhất ở ngày 2, thêm ba câu dưới. Rút ngẫu nhiên, đáp ngay.
 
 - それは いつまでに しますか。
-- 何人 来ますか。
+- 何人 <ruby>来<rt>き</rt></ruby>ますか。
 - 何か 手伝いましょうか。
 
 Không nghe kịp thì đừng im: すみません、もう 一度 お<ruby>願<rt>ねが</rt></ruby>いします.

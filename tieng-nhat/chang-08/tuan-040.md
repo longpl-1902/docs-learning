@@ -43,7 +43,7 @@ Tối thứ Sáu, 6 giờ. <ruby>田中<rt>たなか</rt></ruby>さん vừa t�
 
 - **田中さん:** リンさん、仕事は <ruby>終<rt>お</rt></ruby>わりましたか。駅前に 飲みに 行きませんか。
 - **リン:** すみません、きょうは ちょっと…。
-- **田中さん:** えー、少しだけ <ruby>付<rt>つ</rt></ruby>き<ruby>合<rt>あ</rt></ruby>ってくださいよ。新しい 店は 安いし、魚の <ruby>料理<rt>りょうり</rt></ruby>も おいしいし。
+- **田中さん:** えー、<ruby>少<rt>すこ</rt></ruby>しだけ <ruby>付<rt>つ</rt></ruby>き<ruby>合<rt>あ</rt></ruby>ってくださいよ。新しい 店は 安いし、魚の <ruby>料理<rt>りょうり</rt></ruby>も おいしいし。
 - **リン:** いいですね。でも、<ruby>先約<rt>せんやく</rt></ruby>が あるし、<ruby>歯<rt>は</rt></ruby>も <ruby>痛<rt>いた</rt></ruby>いし…。それに、<ruby>明日<rt>あした</rt></ruby>は 朝が <ruby>早<rt>はや</rt></ruby>いんです。
 - **田中さん:** そうですか。じゃあ、また <ruby>今度<rt>こんど</rt></ruby> 行きましょう。
 - **リン:** ありがとうございます。きょうは <ruby>遠慮<rt>えんりょ</rt></ruby>しますが、また <ruby>誘<rt>さそ</rt></ruby>ってください。
@@ -166,7 +166,7 @@ Phát âm: trong câu kể し…し, giọng hơi treo ở mỗi し, chỉ h�
 
 Trưa thứ Hai. <ruby>佐藤<rt>さとう</rt></ruby>さん vừa lĩnh lương và muốn khao hai người. Răng Linh vẫn chưa hết đau.
 
-- **佐藤さん:** <ruby>給料<rt>きゅうりょう</rt></ruby>が 出たので、きょうは わたしが <ruby>払<rt>はら</rt></ruby>います。カレーの 店と 魚の 店と、どちらが いいですか。
+- **佐藤さん:** <ruby>給料<rt>きゅうりょう</rt></ruby>が <ruby>出<rt>で</rt></ruby>たので、きょうは わたしが <ruby>払<rt>はら</rt></ruby>います。カレーの 店と 魚の 店と、どちらが いいですか。
 - **田中さん:** カレーが いいです。<ruby>近<rt>ちか</rt></ruby>いし、サービスも いいし。
 - **リン:** すみません、わたしは 魚の ほうが いいです。まだ <ruby>歯<rt>は</rt></ruby>が <ruby>痛<rt>いた</rt></ruby>いし、カレーは <ruby>辛<rt>から</rt></ruby>いし…。
 - **佐藤さん:** そうですね。魚は <ruby>柔<rt>やわ</rt></ruby>らかいし、あの 店は <ruby>雰囲気<rt>ふんいき</rt></ruby>も いいですよ。
@@ -292,11 +292,11 @@ Thứ Ba, gần cuối tháng. 12 giờ trưa. Linh mở ví rồi ngồi im.
 - **田中さん:** リンさん、昼ご<ruby>飯<rt>はん</rt></ruby>に 行きませんか。
 - **リン:** すみません。きょうは お金が 千円しか ないんです。
 - **田中さん:** 千円？<ruby>給料<rt>きゅうりょう</rt></ruby>は？
-- **リン:** <ruby>歯医者<rt>はいしゃ</rt></ruby>に <ruby>払<rt>はら</rt></ruby>ったし、母にも <ruby>送<rt>おく</rt></ruby>ったし…。たった 千円しか <ruby>残<rt>のこ</rt></ruby>っていません。
+- **リン:** <ruby>歯医者<rt>はいしゃ</rt></ruby>に <ruby>払<rt>はら</rt></ruby>ったし、<ruby>母<rt>はは</rt></ruby>にも <ruby>送<rt>おく</rt></ruby>ったし…。たった 千円しか <ruby>残<rt>のこ</rt></ruby>っていません。
 - **田中さん:** <ruby>貯金<rt>ちょきん</rt></ruby>していないんですか。
-- **リン:** 毎月 三万円<ruby>以上<rt>いじょう</rt></ruby> <ruby>貯金<rt>ちょきん</rt></ruby>していますが、それは 使いたくないんです。
+- **リン:** 毎月 <ruby>三<rt>さん</rt></ruby>万円<ruby>以上<rt>いじょう</rt></ruby> <ruby>貯金<rt>ちょきん</rt></ruby>していますが、それは 使いたくないんです。
 - **田中さん:** えらい（giỏi thật）ですね。じゃあ、500 円<ruby>以下<rt>いか</rt></ruby>の お<ruby>弁当<rt>べんとう</rt></ruby>を 買いに 行きましょう。
-- **リン:** いいですね。お金を 少し <ruby>残<rt>のこ</rt></ruby>したいので、ありがたい（may quá）です。
+- **リン:** いいですね。お金を <ruby>少<rt>すこ</rt></ruby>し <ruby>残<rt>のこ</rt></ruby>したいので、ありがたい（may quá）です。
 
 **Hỏi:** (1) Tiền của Linh đi đâu? (2) Hai người định ăn gì?
 
@@ -339,7 +339,7 @@ Thứ Ba, gần cuối tháng. 12 giờ trưa. Linh mở ví rồi ngồi im.
 
 - 千円**しか** あり**ません**。 = Chỉ có 1.000 yên.
 - 朝は コーヒー**しか** 飲み**ません**。 = Sáng chỉ uống mỗi cà phê.
-- <ruby>漢字<rt>かんじ</rt></ruby>は 少し**しか** 分かり**ません**。 = Chữ Hán chỉ hiểu chút ít.
+- <ruby>漢字<rt>かんじ</rt></ruby>は 少し**しか** <ruby>分<rt>わ</rt></ruby>かり**ません**。 = Chữ Hán chỉ hiểu chút ít.
 - 日曜日に**しか** 休み**ません**。 = Chỉ nghỉ mỗi Chủ nhật.
 
 **Bạn thấy gì giống nhau?** Đuôi câu là khẳng định hay phủ định? Nghĩa thì sao?
@@ -417,9 +417,9 @@ Thứ Tư. 田中さん đang tính tiền cho bữa liên hoan của phòng và
 
 - **田中さん:** <ruby>開発部<rt>かいはつぶ</rt></ruby>は <ruby>10人<rt>じゅうにん</rt></ruby>です。いつもは ほとんど <ruby>全員<rt>ぜんいん</rt></ruby> 行きますが、今週は <ruby>忙<rt>いそが</rt></ruby>しいので、<ruby>6人<rt>ろくにん</rt></ruby>だけです。
 - **リン:** 一人 いくらですか。
-- **田中さん:** <ruby>普通<rt>ふつう</rt></ruby>は 五千円です。部長は <ruby>倍<rt>ばい</rt></ruby> <ruby>払<rt>はら</rt></ruby>います。
-- **リン:** じゃあ、部長は 一万円ですね。部長<ruby>以外<rt>いがい</rt></ruby>の <ruby>5人<rt>ごにん</rt></ruby>は…。わかりました。<ruby>全部<rt>ぜんぶ</rt></ruby>で 三万五千円です！
-- **田中さん:** 飲み<ruby>物<rt>もの</rt></ruby>も 足しましたか。
+- **田中さん:** <ruby>普通<rt>ふつう</rt></ruby>は <ruby>五<rt>ご</rt></ruby>千円です。部長は <ruby>倍<rt>ばい</rt></ruby> <ruby>払<rt>はら</rt></ruby>います。
+- **リン:** じゃあ、部長は <ruby>一<rt>いち</rt></ruby>万円ですね。部長<ruby>以外<rt>いがい</rt></ruby>の <ruby>5人<rt>ごにん</rt></ruby>は…。わかりました。<ruby>全部<rt>ぜんぶ</rt></ruby>で <ruby>三<rt>さん</rt></ruby>万五千円です！
+- **田中さん:** 飲み<ruby>物<rt>もの</rt></ruby>も <ruby>足<rt>た</rt></ruby>しましたか。
 - **リン:** あ、<ruby>忘<rt>わす</rt></ruby>れました！
 - **田中さん:** <ruby>大丈夫<rt>だいじょうぶ</rt></ruby>です。それは 会社が <ruby>払<rt>はら</rt></ruby>いますから。
 
@@ -457,7 +457,7 @@ Người có chức cao trả nhiều hơn là chuyện thường gặp ở côn
 |---|---|---|---|---|
 | 全 | toàn | すべ(て)・ゼン | toàn bộ | <ruby>全然<rt>ぜんぜん</rt></ruby>、<ruby>全員<rt>ぜんいん</rt></ruby>、<ruby>全部<rt>ぜんぶ</rt></ruby> |
 
-**Nhớ từ:** làm phép tính: 3に 2を **足す** (cộng), 5から 2を **<ruby>引<rt>ひ</rt></ruby>く** (trừ), 4は 2の **<ruby>倍<rt>ばい</rt></ruby>** です. <ruby>以外<rt>いがい</rt></ruby> là "trừ ra": 日曜日<ruby>以外<rt>いがい</rt></ruby>. ほとんど là gần hết: ほとんどの 人 (hầu hết mọi người), ほとんど <ruby>全員<rt>ぜんいん</rt></ruby> (gần như tất cả). <ruby>普通<rt>ふつう</rt></ruby> là bình thường.
+**Nhớ từ:** làm phép tính: 3に 2を **足す** (cộng), 5から 2を **<ruby>引<rt>ひ</rt></ruby>く** (trừ), 4は 2の **<ruby>倍<rt>ばい</rt></ruby>** です. <ruby>以外<rt>いがい</rt></ruby> là "trừ ra": 日曜日<ruby>以外<rt>いがい</rt></ruby>. ほとんど là gần hết: ほとんどの <ruby>人<rt>ひと</rt></ruby> (hầu hết mọi người), ほとんど <ruby>全員<rt>ぜんいん</rt></ruby> (gần như tất cả). <ruby>普通<rt>ふつう</rt></ruby> là bình thường.
 
 **Chữ <ruby>全<rt>ぜん</rt></ruby>:** <ruby>全部<rt>ぜんぶ</rt></ruby>, <ruby>全員<rt>ぜんいん</rt></ruby>, <ruby>全然<rt>ぜんぜん</rt></ruby> đều mang ý "trọn, hết".
 
@@ -478,7 +478,7 @@ Người có chức cao trả nhiều hơn là chuyện thường gặp ở côn
 
 1. Vé còn đúng một chiếc, bạn tiếc vì ít quá: (a) <ruby>1枚<rt>いちまい</rt></ruby>だけ あります。 (b) <ruby>1枚<rt>いちまい</rt></ruby>しか ありません。
 2. Bạn chỉ uống trà, do mình chọn: (a) お<ruby>茶<rt>ちゃ</rt></ruby>だけ 飲みます。 (b) お<ruby>茶<rt>ちゃ</rt></ruby>だけ 飲みません。
-3. Đổi sang しか: <ruby>6人<rt>ろくにん</rt></ruby>だけ 来ました。
+3. Đổi sang しか: <ruby>6人<rt>ろくにん</rt></ruby>だけ <ruby>来<rt>き</rt></ruby>ました。
 4. "Trừ Chủ nhật ra, tôi làm việc."
 5. "Hầu hết mọi người đã về."
 6. "Lấy 10 trừ 3."
@@ -539,7 +539,7 @@ Thứ Năm. <ruby>山本<rt>やまもと</rt></ruby>部長 gọi Linh. ランさ
 - **山本部長:** リンさん、来週の 金曜日に ランさんの <ruby>送別会<rt>そうべつかい</rt></ruby>が あるんですが、どうですか。
 - **リン:** ありがとうございます。行きたいんですが…。
 - **山本部長:** <ruby>都合<rt>つごう</rt></ruby>が <ruby>悪<rt>わる</rt></ruby>いですか。
-- **リン:** はい。<ruby>実<rt>じつ</rt></ruby>は、その <ruby>日<rt>ひ</rt></ruby>に <ruby>大阪<rt>おおさか</rt></ruby>から <ruby>姉<rt>あね</rt></ruby>が 来るんです。
+- **リン:** はい。<ruby>実<rt>じつ</rt></ruby>は、その <ruby>日<rt>ひ</rt></ruby>に <ruby>大阪<rt>おおさか</rt></ruby>から <ruby>姉<rt>あね</rt></ruby>が <ruby>来<rt>く</rt></ruby>るんです。
 - **山本部長:** そうですか。じゃあ、ご<ruby>家族<rt>かぞく</rt></ruby>と <ruby>一緒<rt>いっしょ</rt></ruby>に いたほうが いいですね。
 - **リン:** せっかくですが、<ruby>今回<rt>こんかい</rt></ruby>（lần này）は すみません。ランさんには 手紙を 書きます。<ruby>気持<rt>きも</rt></ruby>ちだけですが…。
 - **山本部長:** いいですね。来月の <ruby>歓迎会<rt>かんげいかい</rt></ruby>は どうですか。

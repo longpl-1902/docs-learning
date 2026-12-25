@@ -32,7 +32,7 @@ Viết đáp án ra giấy, làm hết rồi mới mở.
 4. Khuyên đồng nghiệp: "Anh nên đi viện."
 5. Điền る hoặc た: <ruby>家<rt>いえ</rt></ruby>に （<ruby>帰<rt>かえ</rt></ruby>る・<ruby>帰<rt>かえ</rt></ruby>った）とき、手を <ruby>洗<rt>あら</rt></ruby>います。
 6. "Có thể tôi sẽ đến muộn một chút."
-7. Điền まで hoặc までに: 金曜日（　） 出してください。
+7. Điền まで hoặc までに: 金曜日（　） <ruby>出<rt>だ</rt></ruby>してください。
 8. "Sau cuộc họp, tôi gửi tài liệu."
 9. "Vừa đi bộ vừa nghe radio." (việc chính: đi)
 10. "Vừa gần lại rẻ."
@@ -65,7 +65,7 @@ Mỗi trạm mười phút: đọc khung câu, làm bốn câu, mở đáp án.
 
 **Trạm A. Lý do:** んです, て／で, ので
 
-Khung: <ruby>事故<rt>じこ</rt></ruby>が あった**んです**。 遅れ**て**、すみません。 雨な**ので**、タクシーで 行きます。
+Khung: <ruby>事故<rt>じこ</rt></ruby>が あった**んです**。 <ruby>遅<rt>おく</rt></ruby>れ**て**、すみません。 雨な**ので**、タクシーで 行きます。
 
 1. "Số là tôi bị cảm."
 2. "Xin lỗi đã làm phiền."
@@ -212,7 +212,7 @@ Khi bạn gọi báo trễ, người nghe sẽ hỏi lại.
 
 - どうしたんですか。
 - 今、どこに いますか。
-- 何時ごろ 着きますか。
+- 何時ごろ <ruby>着<rt>つ</rt></ruby>きますか。
 - <ruby>打<rt>う</rt></ruby>ち<ruby>合<rt>あ</rt></ruby>わせは どうしますか。
 - <ruby>資料<rt>しりょう</rt></ruby>は ありますか。
 - 体は <ruby>大丈夫<rt>だいじょうぶ</rt></ruby>ですか。
@@ -243,7 +243,7 @@ Nhóm chat của phòng, sáng thứ Hai. Ngón tay anh Tanaka chưa khỏi nên
 
 > **<ruby>田中<rt>たなか</rt></ruby>** 7:50
 >
-> おはようございます。<ruby>事故<rt>じこ</rt></ruby>で 電車が 止まっています。<ruby>9時半<rt>くじはん</rt></ruby>ごろ 着きます。<ruby>朝礼<rt>ちょうれい</rt></ruby>に 間に<ruby>合<rt>あ</rt></ruby>いません。すみません。
+> おはようございます。<ruby>事故<rt>じこ</rt></ruby>で 電車が 止まっています。<ruby>9時半<rt>くじはん</rt></ruby>ごろ <ruby>着<rt>つ</rt></ruby>きます。<ruby>朝礼<rt>ちょうれい</rt></ruby>に <ruby>間<rt>ま</rt></ruby>に<ruby>合<rt>あ</rt></ruby>いません。すみません。
 
 > **佐藤** 8:05
 >
@@ -251,7 +251,7 @@ Nhóm chat của phòng, sáng thứ Hai. Ngón tay anh Tanaka chưa khỏi nên
 
 > **田中** 8:07
 >
-> <ruby>10時<rt>じゅうじ</rt></ruby>までには 着きます。<ruby>資料<rt>しりょう</rt></ruby>は リンさんの つくえの 上に あります。
+> <ruby>10時<rt>じゅうじ</rt></ruby>までには 着きます。<ruby>資料<rt>しりょう</rt></ruby>は リンさんの つくえの <ruby>上<rt>うえ</rt></ruby>に あります。
 
 > **リン** 8:20
 >
@@ -292,7 +292,7 @@ Nghỉ đột xuất trong ngày thì nhiều công ty Nhật muốn bạn gọi
 
 Đọc to lại tin của 田中さん và của Linh. Gạch dưới **ba câu** bạn muốn mượn, thay bằng chuyện thật của bạn và nói to.
 
-Ví dụ: テストは まだ 半分しか <ruby>終<rt>お</rt></ruby>わっていません。 thành <ruby>報告書<rt>ほうこくしょ</rt></ruby>は まだ 少ししか 書いていません。
+Ví dụ: テストは まだ 半分しか <ruby>終<rt>お</rt></ruby>わっていません。 thành <ruby>報告書<rt>ほうこくしょ</rt></ruby>は まだ <ruby>少<rt>すこ</rt></ruby>ししか 書いていません。
 
 ### 3. Viết (12 phút)
 
@@ -335,9 +335,9 @@ Cuối cùng **chép lại bản đúng** một lần.
 - **リン:** おはようございます。<ruby>開発部<rt>かいはつぶ</rt></ruby>の リンです。すみません、電車が 止まっています。
 - **佐藤さん:** どうしたんですか。
 - **リン:** <ruby>事故<rt>じこ</rt></ruby>が あったんです。今、みどり駅の ホームに います。
-- **佐藤さん:** <ruby>打<rt>う</rt></ruby>ち<ruby>合<rt>あ</rt></ruby>わせは <ruby>9時<rt>くじ</rt></ruby>からですよ。何時ごろ 着きますか。
-- **リン:** バスに 乗り<ruby>換<rt>か</rt></ruby>えるので、<ruby>9時<rt>くじ</rt></ruby><ruby>20分<rt>にじゅっぷん</rt></ruby>ごろ 着きます。すみませんが、先に <ruby>始<rt>はじ</rt></ruby>めてください。<ruby>資料<rt>しりょう</rt></ruby>は わたしの つくえの 上に あります。
-- **佐藤さん:** わかりました。気を つけて 来てください。
+- **佐藤さん:** <ruby>打<rt>う</rt></ruby>ち<ruby>合<rt>あ</rt></ruby>わせは <ruby>9時<rt>くじ</rt></ruby>からですよ。何時ごろ <ruby>着<rt>つ</rt></ruby>きますか。
+- **リン:** バスに 乗り<ruby>換<rt>か</rt></ruby>えるので、<ruby>9時<rt>くじ</rt></ruby><ruby>20分<rt>にじゅっぷん</rt></ruby>ごろ 着きます。すみませんが、先に <ruby>始<rt>はじ</rt></ruby>めてください。<ruby>資料<rt>しりょう</rt></ruby>は わたしの つくえの <ruby>上<rt>うえ</rt></ruby>に あります。
+- **佐藤さん:** わかりました。気を つけて <ruby>来<rt>き</rt></ruby>てください。
 - **リン:** ありがとうございます。ご<ruby>迷惑<rt>めいわく</rt></ruby>を かけて、すみません。
 
 **Hỏi:** bài có năm ý bắt buộc: xưng tên, lý do, giờ tới, việc cần nhờ, xin lỗi. Chỉ ra từng ý ở lượt nào.

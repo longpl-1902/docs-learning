@@ -42,12 +42,12 @@
 Thứ Hai. Linh chuẩn bị phòng họp. Màn hình lớn trên tường cứ tối om.
 
 - **リン:** <ruby>田中<rt>たなか</rt></ruby>さん、この <ruby>画面<rt>がめん</rt></ruby>の 使い<ruby>方<rt>かた</rt></ruby>を <ruby>教<rt>おし</rt></ruby>えてください。
-- **田中さん:** 下の スイッチを <ruby>押<rt>お</rt></ruby>してください。
+- **田中さん:** <ruby>下<rt>した</rt></ruby>の スイッチを <ruby>押<rt>お</rt></ruby>してください。
 - **リン:** <ruby>押<rt>お</rt></ruby>しましたが、まだ <ruby>暗<rt>くら</rt></ruby>いです。
 - **田中さん:** じゃあ、<ruby>説明書<rt>せつめいしょ</rt></ruby>を 読みましょう。
-- **リン:** この <ruby>漢字<rt>かんじ</rt></ruby>の 読み<ruby>方<rt>かた</rt></ruby>が 分かりません。
+- **リン:** この <ruby>漢字<rt>かんじ</rt></ruby>の 読み<ruby>方<rt>かた</rt></ruby>が <ruby>分<rt>わ</rt></ruby>かりません。
 - **田中さん:** 「そうさ」です。<ruby>操作<rt>そうさ</rt></ruby>の<ruby>仕方<rt>しかた</rt></ruby>は…ええと、<ruby>難<rt>むずか</rt></ruby>しいですね。
-- **<ruby>佐藤<rt>さとう</rt></ruby>さん:** 二人とも（cả hai người）、<ruby>電源<rt>でんげん</rt></ruby>は 入れましたか。
+- **<ruby>佐藤<rt>さとう</rt></ruby>さん:** 二人とも（cả hai người）、<ruby>電源<rt>でんげん</rt></ruby>は <ruby>入<rt>い</rt></ruby>れましたか。
 - **田中さん:** ……あ。
 
 **Hỏi:** (1) Linh hỏi cách làm của những việc gì? (2) Thật ra vì sao màn hình tối?
@@ -166,7 +166,7 @@ Phát âm: そうさ: そう dài hai nhịp, さ ngắn. せってい: せ・�
 
 Thứ Ba. Còn máy chiếu. Lần này chị Sato giúp.
 
-- **リン:** 佐藤さん、プロジェクターの リモコンの 使い<ruby>方<rt>かた</rt></ruby>が 分かりません。
+- **リン:** 佐藤さん、プロジェクターの リモコンの 使い<ruby>方<rt>かた</rt></ruby>が <ruby>分<rt>わ</rt></ruby>かりません。
 - **佐藤さん:** パソコンを つないでください。それから、この ボタンを <ruby>押<rt>お</rt></ruby>してください。
 - **リン:** <ruby>押<rt>お</rt></ruby>しましたが、つきません。
 - **佐藤さん:** <ruby>電池<rt>でんち</rt></ruby>が ないかもしれません。
@@ -284,7 +284,7 @@ Phát âm: じゅうでん: じゅう dài. でんち: ん đủ một nhịp.
 
 <a id="ngay-3"></a>
 
-## Ngày 3. どこか分かりません: câu hỏi nằm trong câu
+## Ngày 3. どこか<ruby>分<rt>わ</rt></ruby>かりません: câu hỏi nằm trong câu
 
 ### ★ 1. Nhớ lại (6 phút)
 
@@ -313,7 +313,7 @@ Thứ Tư. Linh đã tự bỏ tiền mua pin mới, giờ muốn xin lại. Ti�
 - **佐藤さん:** <ruby>5階<rt>ごかい</rt></ruby>の <ruby>奥<rt>おく</rt></ruby>（phía trong cùng）です。
 - **リン:** いつまでに <ruby>申請<rt>しんせい</rt></ruby>するか 分かりますか。
 - **佐藤さん:** いつまでか <ruby>忘<rt>わす</rt></ruby>れました。それも <ruby>窓口<rt>まどぐち</rt></ruby>で 聞いてください。
-- **田中さん:** <ruby>手続<rt>てつづ</rt></ruby>きは <ruby>簡単<rt>かんたん</rt></ruby>ですよ。<ruby>領収書<rt>りょうしゅうしょ</rt></ruby>を 出すだけです。
+- **田中さん:** <ruby>手続<rt>てつづ</rt></ruby>きは <ruby>簡単<rt>かんたん</rt></ruby>ですよ。<ruby>領収書<rt>りょうしゅうしょ</rt></ruby>を <ruby>出<rt>だ</rt></ruby>すだけです。
 - **リン:** <ruby>領収書<rt>りょうしゅうしょ</rt></ruby>……どこに <ruby>置<rt>お</rt></ruby>いたか 分かりません。
 
 **Hỏi:** (1) Linh phải đi đâu để hỏi? (2) Cuối đoạn Linh gặp chuyện gì?
@@ -358,7 +358,7 @@ Thứ Tư. Linh đã tự bỏ tiền mua pin mới, giờ muốn xin lại. Ti�
 | Câu hỏi riêng | Nằm trong câu |
 |---|---|
 | <ruby>窓口<rt>まどぐち</rt></ruby>は どこですか。 | <ruby>窓口<rt>まどぐち</rt></ruby>が **どこか** 分かりません。 |
-| いつ 来ますか。 | いつ 来**るか** 知っていますか。 |
+| いつ <ruby>来<rt>き</rt></ruby>ますか。 | いつ <ruby>来<rt>く</rt></ruby>**るか** 知っていますか。 |
 | どれを 出しますか。 | どれを 出す**か** <ruby>教<rt>おし</rt></ruby>えてください。 |
 
 **Bạn thấy gì giống nhau?** Cột phải, trước か còn です, ます không?
@@ -435,9 +435,9 @@ Phát âm: てつづき: bốn nhịp て・つ・づ・き, đọc rõ cả つ
 
 Thứ Năm, ở quầy phòng kế toán, tầng 5. Linh gặp một nhân viên chưa quen, cùng công ty.
 
-- **リン:** すみません、<ruby>開発部<rt>かいはつぶ</rt></ruby>の リンです。用紙が 二<ruby>種類<rt>しゅるい</rt></ruby>ありますが、<ruby>違<rt>ちが</rt></ruby>いが 分かりません。
-- **<ruby>窓口<rt>まどぐち</rt></ruby>の 人:** <ruby>記号<rt>きごう</rt></ruby>が Aの 用紙は <ruby>出張<rt>しゅっちょう</rt></ruby>の <ruby>費用<rt>ひよう</rt></ruby>です。<ruby>他<rt>ほか</rt></ruby>の（khác） <ruby>費用<rt>ひよう</rt></ruby>は Bです。
-- **リン:** じゃあ、Bですね。だれに 出すか <ruby>教<rt>おし</rt></ruby>えてください。
+- **リン:** すみません、<ruby>開発部<rt>かいはつぶ</rt></ruby>の リンです。用紙が <ruby>二<rt>に</rt></ruby><ruby>種類<rt>しゅるい</rt></ruby>ありますが、<ruby>違<rt>ちが</rt></ruby>いが <ruby>分<rt>わ</rt></ruby>かりません。
+- **<ruby>窓口<rt>まどぐち</rt></ruby>の <ruby>人<rt>ひと</rt></ruby>:** <ruby>記号<rt>きごう</rt></ruby>が Aの 用紙は <ruby>出張<rt>しゅっちょう</rt></ruby>の <ruby>費用<rt>ひよう</rt></ruby>です。<ruby>他<rt>ほか</rt></ruby>の（khác） <ruby>費用<rt>ひよう</rt></ruby>は Bです。
+- **リン:** じゃあ、Bですね。だれに <ruby>出<rt>だ</rt></ruby>すか <ruby>教<rt>おし</rt></ruby>えてください。
 - **<ruby>窓口<rt>まどぐち</rt></ruby>の 人:** <ruby>上司<rt>じょうし</rt></ruby>の はんこを もらってから、ここに 出してください。
 - **リン:** はんこは どうして <ruby>要<rt>い</rt></ruby>るんですか。
 - **<ruby>窓口<rt>まどぐち</rt></ruby>の 人:** <ruby>決<rt>き</rt></ruby>まりです。
@@ -492,7 +492,7 @@ Thứ Năm, ở quầy phòng kế toán, tầng 5. Linh gặp một nhân viên
 5. だれが <ruby>決<rt>き</rt></ruby>めましたか。（知りません）
 6. いくら かかりますか。（<ruby>教<rt>おし</rt></ruby>えてください）
 7. いつ <ruby>決<rt>き</rt></ruby>まりますか。（分かりません）
-8. どうして 遅れましたか。（聞いてください）
+8. どうして <ruby>遅<rt>おく</rt></ruby>れましたか。（聞いてください）
 
 <details>
 <summary>Đáp án</summary>
@@ -572,12 +572,12 @@ Thứ Sáu, 4 giờ chiều. Hạn nộp là 5 giờ. Linh nhờ chị Sato xem 
 
 - **リン:** 佐藤さん、すみませんが、<ruby>申請<rt>しんせい</rt></ruby>の <ruby>内容<rt>ないよう</rt></ruby>が <ruby>正<rt>ただ</rt></ruby>しいかどうか、<ruby>確<rt>たし</rt></ruby>かめてください。
 - **佐藤さん:** はい。お金は <ruby>合<rt>あ</rt></ruby>っていますね。
-- **リン:** <ruby>社員証<rt>しゃいんしょう</rt></ruby>の コピーが <ruby>必要<rt>ひつよう</rt></ruby>かどうか 分かりません。
+- **リン:** <ruby>社員証<rt>しゃいんしょう</rt></ruby>の コピーが <ruby>必要<rt>ひつよう</rt></ruby>かどうか <ruby>分<rt>わ</rt></ruby>かりません。
 - **佐藤さん:** <ruby>必要<rt>ひつよう</rt></ruby>ありません。あれ、この <ruby>領収書<rt>りょうしゅうしょ</rt></ruby>、<ruby>去年<rt>きょねん</rt></ruby>のですよ。
 - **リン:** えっ！
 - **佐藤さん:** <ruby>去年<rt>きょねん</rt></ruby>のは <ruby>有効<rt>ゆうこう</rt></ruby>じゃありません。
-- **リン:** かばんの 中に あるかどうか、<ruby>確<rt>たし</rt></ruby>かめます。……ありました！
-- **佐藤さん:** よかった。<ruby>申請<rt>しんせい</rt></ruby>は <ruby>5時<rt>ごじ</rt></ruby>まで <ruby>可能<rt>かのう</rt></ruby>ですよ。急いでください。
+- **リン:** かばんの <ruby>中<rt>なか</rt></ruby>に あるかどうか、<ruby>確<rt>たし</rt></ruby>かめます。……ありました！
+- **佐藤さん:** よかった。<ruby>申請<rt>しんせい</rt></ruby>は <ruby>5時<rt>ごじ</rt></ruby>まで <ruby>可能<rt>かのう</rt></ruby>ですよ。<ruby>急<rt>いそ</rt></ruby>いでください。
 
 **Hỏi:** (1) Sai ở đâu? (2) Còn kịp nộp không?
 
@@ -635,7 +635,7 @@ Câu hỏi **có** từ để hỏi: …か. Câu hỏi **có/không**: …か�
 
 1. "Không biết anh Tanaka có đến không."
 2. "Hãy kiểm lại cho chắc: cửa đã khóa hay chưa." (<ruby>鍵<rt>かぎ</rt></ruby>を かけた)
-3. Điền か hoặc かどうか: どこに 出す（　）分かりません。
+3. Điền か hoặc かどうか: どこに <ruby>出<rt>だ</rt></ruby>す（　）分かりません。
 4. Điền か hoặc かどうか: <ruby>今日<rt>きょう</rt></ruby> 出す（　）分かりません。
 5. "Bạn có biết thẻ này còn hiệu lực không?"
 6. "Không biết có cần thẻ bảo hiểm không."
@@ -677,11 +677,11 @@ Phát âm: ひつよう: ひ đọc nhẹ, よう dài. かどうか: どう dà
 Viết ra giấy, làm hết rồi mới mở.
 
 1. "Cách viết."
-2. Sửa một chỗ sai: この <ruby>機械<rt>きかい</rt></ruby>を 使い<ruby>方<rt>かた</rt></ruby>が 分かりません。
+2. Sửa một chỗ sai: この <ruby>機械<rt>きかい</rt></ruby>を 使い<ruby>方<rt>かた</rt></ruby>が <ruby>分<rt>わ</rt></ruby>かりません。
 3. "Cách đăng ký." (<ruby>申<rt>もう</rt></ruby>し<ruby>込<rt>こ</rt></ruby>みます)
 4. "Hãy sạc pin." (<ruby>充電<rt>じゅうでん</rt></ruby>する)
 5. "Tôi không biết phòng kế toán ở đâu."
-6. Sửa một chỗ sai: いつ 来ますか 知っていますか。
+6. Sửa một chỗ sai: いつ <ruby>来<rt>き</rt></ruby>ますか 知っていますか。
 7. "Hãy chỉ tôi phải viết gì."
 8. "Không biết có cần con dấu không."
 9. Điền か hoặc かどうか: だれが 行く（　）知っていますか。

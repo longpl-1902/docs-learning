@@ -48,7 +48,7 @@ Thứ Năm. Linh đi làm lại sau ba ngày sốt. Trong đầu chỉ có một
 - **リン:** はい、おかげさまで。あの、みどり商事の <ruby>見積書<rt>みつもりしょ</rt></ruby>は…。
 - **佐藤さん:** <ruby>大丈夫<rt>だいじょうぶ</rt></ruby>ですよ。<ruby>田中<rt>たなか</rt></ruby>さんに 作ってもらいました。
 - **リン:** よかった…。あれ？ わたしの パソコンが ありません。
-- **田中さん:** <ruby>見積書<rt>みつもりしょ</rt></ruby>を 作っている とき、急に <ruby>画面<rt>がめん</rt></ruby>が <ruby>暗<rt>くら</rt></ruby>く なったんです。店の 人に <ruby>修理<rt>しゅうり</rt></ruby>してもらいました。午後、<ruby>配達<rt>はいたつ</rt></ruby>してもらいます。
+- **田中さん:** <ruby>見積書<rt>みつもりしょ</rt></ruby>を 作っている とき、<ruby>急<rt>きゅう</rt></ruby>に <ruby>画面<rt>がめん</rt></ruby>が <ruby>暗<rt>くら</rt></ruby>く なったんです。店の <ruby>人<rt>ひと</rt></ruby>に <ruby>修理<rt>しゅうり</rt></ruby>してもらいました。午後、<ruby>配達<rt>はいたつ</rt></ruby>してもらいます。
 - **リン:** 午後ですか。じゃあ、午前は…。
 - **佐藤さん:** <ruby>注文書<rt>ちゅうもんしょ</rt></ruby>の チェックを お<ruby>願<rt>ねが</rt></ruby>いします。<ruby>三日分<rt>みっかぶん</rt></ruby>（phần của ba ngày） ありますよ。
 
@@ -178,7 +178,7 @@ Phát âm: しゅうり có しゅう dài hai nhịp. はいたつ: はい hai 
 
 Thứ Năm, 2 giờ chiều. Anh Tanaka vừa đặt điện thoại xuống, mặt hơi căng: gói hàng gửi sang みどり商事 tuần trước có chuyện.
 
-- **田中さん:** リンさん、<ruby>鈴木<rt>すずき</rt></ruby>さんから 電話が ありました。先週 <ruby>届<rt>とど</rt></ruby>けた <ruby>小包<rt>こづつみ</rt></ruby>に <ruby>違<rt>ちが</rt></ruby>う ケーブル（dây cáp）が 入っていたと 言っていました。
+- **田中さん:** リンさん、<ruby>鈴木<rt>すずき</rt></ruby>さんから 電話が ありました。先週 <ruby>届<rt>とど</rt></ruby>けた <ruby>小包<rt>こづつみ</rt></ruby>に <ruby>違<rt>ちが</rt></ruby>う ケーブル（dây cáp）が <ruby>入<rt>はい</rt></ruby>っていたと 言っていました。
 - **リン:** えっ！ すみません、わたしが <ruby>包<rt>つつ</rt></ruby>んだ <ruby>小包<rt>こづつみ</rt></ruby>です。
 - **田中さん:** <ruby>明日<rt>あした</rt></ruby>までに 新しいのと <ruby>交換<rt>こうかん</rt></ruby>してくださいと 言っていました。
 - **リン:** じゃあ、すぐ 取り<ruby>替<rt>か</rt></ruby>えて、<ruby>速達<rt>そくたつ</rt></ruby>で <ruby>送<rt>おく</rt></ruby>ります。
@@ -189,7 +189,7 @@ Thứ Năm, 2 giờ chiều. Anh Tanaka vừa đặt điện thoại xuống, m�
 
 - **佐藤さん:** リンさん、<ruby>小包<rt>こづつみ</rt></ruby>は もう <ruby>送<rt>おく</rt></ruby>りましたか。
 - **リン:** はい、田中さんに <ruby>送<rt>おく</rt></ruby>ってもらいました。
-- **佐藤さん:** え？ でも、田中さんの <ruby>机<rt>つくえ</rt></ruby>の 上に ありますよ。
+- **佐藤さん:** え？ でも、田中さんの <ruby>机<rt>つくえ</rt></ruby>の <ruby>上<rt>うえ</rt></ruby>に ありますよ。
 
 **Hỏi:** (1) みどり商事 cần gì, chậm nhất khi nào? (2) Gói hàng mới đang ở đâu?
 
@@ -239,7 +239,7 @@ Một việc, hai cách kể. Đọc to từng cặp.
 | 〜て くれる (chủ ngữ là người làm) | 〜て もらう (chủ ngữ là người được) |
 |---|---|
 | 田中さん**が** <ruby>小包<rt>こづつみ</rt></ruby>を <ruby>届<rt>とど</rt></ruby>けてくれました。 | 田中さん**に** <ruby>小包<rt>こづつみ</rt></ruby>を <ruby>届<rt>とど</rt></ruby>けてもらいました。 |
-| 母**が** <ruby>薬<rt>くすり</rt></ruby>を <ruby>塗<rt>ぬ</rt></ruby>ってくれました。 | 母**に** <ruby>薬<rt>くすり</rt></ruby>を <ruby>塗<rt>ぬ</rt></ruby>ってもらいました。 |
+| <ruby>母<rt>はは</rt></ruby>**が** <ruby>薬<rt>くすり</rt></ruby>を <ruby>塗<rt>ぬ</rt></ruby>ってくれました。 | 母**に** <ruby>薬<rt>くすり</rt></ruby>を <ruby>塗<rt>ぬ</rt></ruby>ってもらいました。 |
 
 - 母 ──<ruby>薬<rt>くすり</rt></ruby>を <ruby>塗<rt>ぬ</rt></ruby>る──▶ **わたし**. Mũi tên như nhau, chỉ đổi người đứng làm chủ.
 
@@ -253,7 +253,7 @@ Khác nhau ở sắc thái: くれる nhấn vào **lòng tốt** của người
 
 1. Điền くれました hoặc もらいました: 田中さんが <ruby>箱<rt>はこ</rt></ruby>を <ruby>包<rt>つつ</rt></ruby>んで（　）。
 2. Điền くれました hoặc もらいました: 田中さんに <ruby>箱<rt>はこ</rt></ruby>を <ruby>包<rt>つつ</rt></ruby>んで（　）。
-3. Điền が hoặc に: 店の 人（　） 新しいのと <ruby>交換<rt>こうかん</rt></ruby>してもらいました。
+3. Điền が hoặc に: 店の <ruby>人<rt>ひと</rt></ruby>（　） 新しいのと <ruby>交換<rt>こうかん</rt></ruby>してもらいました。
 4. Điền が hoặc に: <ruby>弟<rt>おとうと</rt></ruby>（　） <ruby>壁<rt>かべ</rt></ruby>（tường）を <ruby>塗<rt>ぬ</rt></ruby>ってくれました。
 5. Chọn câu "Bạn tôi dạy tôi" đúng: (a) <ruby>友達<rt>ともだち</rt></ruby>に <ruby>教<rt>おし</rt></ruby>えてくれました。 (b) <ruby>友達<rt>ともだち</rt></ruby>が <ruby>教<rt>おし</rt></ruby>えてもらいました。 (c) <ruby>友達<rt>ともだち</rt></ruby>に <ruby>教<rt>おし</rt></ruby>えてもらいました。
 6. Đổi sang câu có てもらいました: <ruby>弟<rt>おとうと</rt></ruby>が <ruby>書類<rt>しょるい</rt></ruby>を 会社まで <ruby>届<rt>とど</rt></ruby>けてくれました。
@@ -320,7 +320,7 @@ Sáng thứ Sáu. Trưởng phòng Yamamoto ì ạch bê hai thùng tài liệu 
 - **田中さん:** リンさん、ちょっと。部長に「持ってあげます」は よくないですよ。
 - **リン:** えっ、どうしてですか。
 - **田中さん:** 「あげます」は、<ruby>上司<rt>じょうし</rt></ruby>や お<ruby>客様<rt>きゃくさま</rt></ruby>に 使わないほうが いいです。「持ちましょうか」が いいですよ。
-- **リン:** わかりました。…部長、一つ 持ちましょうか。
+- **リン:** わかりました。…部長、<ruby>一<rt>ひと</rt></ruby>つ 持ちましょうか。
 - **山本部長:** ああ、お<ruby>願<rt>ねが</rt></ruby>いします。手を <ruby>貸<rt>か</rt></ruby>してくれて、<ruby>助<rt>たす</rt></ruby>かります。
 
 **Hỏi:** (1) Linh nói gì làm anh Tanaka phải nhắc? (2) Lần sau Linh nói thế nào, và trưởng phòng đáp ra sao?
@@ -446,7 +446,7 @@ Phát âm: おとしより năm nhịp. かわいそう: そう dài.
 
 - **リン:** 部長、今、お時間 ありますか。
 - **山本部長:** はい、どうしましたか。
-- **リン:** お<ruby>手数<rt>てすう</rt></ruby>ですが、この <ruby>見積書<rt>みつもりしょ</rt></ruby>を チェックしていただけませんか。急ぎなんです。<ruby>3時<rt>さんじ</rt></ruby>までに <ruby>送信<rt>そうしん</rt></ruby>しなければなりません。
+- **リン:** お<ruby>手数<rt>てすう</rt></ruby>ですが、この <ruby>見積書<rt>みつもりしょ</rt></ruby>を チェックしていただけませんか。<ruby>急<rt>いそ</rt></ruby>ぎなんです。<ruby>3時<rt>さんじ</rt></ruby>までに <ruby>送信<rt>そうしん</rt></ruby>しなければなりません。
 - **山本部長:** いいですよ。わたしに メールで <ruby>送<rt>おく</rt></ruby>ってください。
 - **リン:** はい。…今、<ruby>送<rt>おく</rt></ruby>りました。
 - **山本部長:** リンさん、<ruby>見積書<rt>みつもりしょ</rt></ruby>が ありませんよ。
