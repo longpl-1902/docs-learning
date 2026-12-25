@@ -4,11 +4,14 @@
 
 Khóa tự học cho người Việt chưa biết chữ Nhật nào, cần nghe, nói, đọc, viết được để làm việc với người Nhật. Mỗi tuần một trang, mỗi ngày một phần khoảng 45 phút. Bạn mở đúng ngày đang học và làm lần lượt từ trên xuống.
 
+**[Bắt đầu học: Tuần 1, Ngày 1](chang-01/tuan-001.md#ngay-1)**
+
 ## Các chặng đã có
 
 <!-- chang -->
 | Chặng | Tuần | Trình độ | Nội dung |
 |---|---|---|---|
+| [Chặng 1](chang-01/README.md) | 1–6 | Bảng chữ | Phát âm và bảng chữ |
 | [Chặng 2](chang-02/README.md) | 7–11 | N5 | Tự giới thiệu ở công ty trong 1 phút |
 <!-- /chang -->
 

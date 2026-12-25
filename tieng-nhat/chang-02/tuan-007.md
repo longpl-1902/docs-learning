@@ -1,7 +1,7 @@
 # Tuần 7. Ngày đầu đi làm: nói tên và công ty
 
 <!-- nav -->
-[Mục lục khóa](../README.md) · [Chặng 2](README.md) · [Tuần 8 →](../chang-02/tuan-008.md)
+[Mục lục khóa](../README.md) · [Chặng 2](README.md) · [← Tuần 6](../chang-01/tuan-006.md) · [Tuần 8 →](../chang-02/tuan-008.md)
 
 **Cuối tuần bạn làm được:** Nói tên, công ty, bộ phận khi được giới thiệu.
 
@@ -826,4 +826,4 @@ Rồi tự sửa bằng ba câu hỏi: です có ở cuối mỗi câu chưa? T
 ---
 
 <!-- nav -->
-[Mục lục khóa](../README.md) · [Chặng 2](README.md) · [Tuần 8 →](../chang-02/tuan-008.md)
+[Mục lục khóa](../README.md) · [Chặng 2](README.md) · [← Tuần 6](../chang-01/tuan-006.md) · [Tuần 8 →](../chang-02/tuan-008.md)
