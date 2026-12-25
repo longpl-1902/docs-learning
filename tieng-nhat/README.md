@@ -37,6 +37,12 @@ Khóa tự học cho người Việt chưa biết chữ Nhật nào, cần nghe,
 | [Chặng 24](chang-24/README.md) | 117–121 | N3 | Xử lý phàn nàn đơn giản |
 | [Chặng 25](chang-25/README.md) | 122–126 | N3 | Trao đổi nguyện vọng, phỏng vấn |
 | [Chặng 26](chang-26/README.md) | 127–131 | N3 | Báo cáo công tác ngắn |
+| [Chặng 27](chang-27/README.md) | 132–136 | N3 | Tổng hợp N3 |
+| [Chặng 28](chang-28/README.md) | 137–141 | N2 | Báo cáo tuần bằng văn viết |
+| [Chặng 29](chang-29/README.md) | 142–146 | N2 | Nêu quan điểm có căn cứ |
+| [Chặng 30](chang-30/README.md) | 147–151 | N2 | Email ra ngoài: hỏi, hẹn, xác nhận |
+| [Chặng 31](chang-31/README.md) | 152–156 | N2 | Email ra ngoài: từ chối, xin lỗi, thay thế |
+| [Chặng 32](chang-32/README.md) | 157–161 | N2 | Điện thoại với khách |
 <!-- /chang -->
 
 Khóa dài 48 chặng và đang được đưa lên lần lượt. Xem cả đường đi ở [lộ trình](lo-trinh.md); nguồn học thêm ở [tài nguyên học kèm](tai-nguyen.md).

@@ -1,7 +1,7 @@
 # Tuần 131. Tuần gom: báo cáo công tác ngắn
 
 <!-- nav -->
-[Mục lục khóa](../README.md) · [Chặng 26](README.md) · [← Tuần 130](../chang-26/tuan-130.md)
+[Mục lục khóa](../README.md) · [Chặng 26](README.md) · [← Tuần 130](../chang-26/tuan-130.md) · [Tuần 132 →](../chang-27/tuan-132.md)
 
 **Cuối tuần bạn làm được:** Viết báo cáo công tác 300 chữ bằng văn viết thống nhất và báo cáo miệng.
 
@@ -471,4 +471,4 @@ Giữ bản hôm nay. Tuần 137 bạn bắt đầu viết <ruby>週報<rt>し�
 ---
 
 <!-- nav -->
-[Mục lục khóa](../README.md) · [Chặng 26](README.md) · [← Tuần 130](../chang-26/tuan-130.md)
+[Mục lục khóa](../README.md) · [Chặng 26](README.md) · [← Tuần 130](../chang-26/tuan-130.md) · [Tuần 132 →](../chang-27/tuan-132.md)
