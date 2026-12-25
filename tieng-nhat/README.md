@@ -32,6 +32,8 @@ Khóa tự học cho người Việt chưa biết chữ Nhật nào, cần nghe,
 | [Chặng 19](chang-19/README.md) | 92–96 | N3 | Nêu ý kiến trong họp định kỳ |
 | [Chặng 20](chang-20/README.md) | 97–101 | N3 | Họp rút kinh nghiệm |
 | [Chặng 21](chang-21/README.md) | 102–106 | N3 | Đổi danh thiếp, giới thiệu việc mình làm |
+| [Chặng 22](chang-22/README.md) | 107–111 | N3 | Dẫn khách xem nơi làm việc |
+| [Chặng 23](chang-23/README.md) | 112–116 | N3 | Đọc thông báo và quy định dài |
 <!-- /chang -->
 
 Khóa dài 48 chặng và đang được đưa lên lần lượt. Xem cả đường đi ở [lộ trình](lo-trinh.md); nguồn học thêm ở [tài nguyên học kèm](tai-nguyen.md).

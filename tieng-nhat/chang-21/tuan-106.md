@@ -1,7 +1,7 @@
 # Tuần 106. Tuần gom: đổi danh thiếp, giới thiệu việc mình làm
 
 <!-- nav -->
-[Mục lục khóa](../README.md) · [Chặng 21](README.md) · [← Tuần 105](../chang-21/tuan-105.md)
+[Mục lục khóa](../README.md) · [Chặng 21](README.md) · [← Tuần 105](../chang-21/tuan-105.md) · [Tuần 107 →](../chang-22/tuan-107.md)
 
 **Cuối tuần bạn làm được:** Giới thiệu khá chi tiết trong 3 phút với khách, dùng kính ngữ không lẫn hai phía.
 
@@ -511,4 +511,4 @@ Nói ba câu bằng tiếng Nhật: bạn làm được gì, gọi là được 
 ---
 
 <!-- nav -->
-[Mục lục khóa](../README.md) · [Chặng 21](README.md) · [← Tuần 105](../chang-21/tuan-105.md)
+[Mục lục khóa](../README.md) · [Chặng 21](README.md) · [← Tuần 105](../chang-21/tuan-105.md) · [Tuần 107 →](../chang-22/tuan-107.md)
