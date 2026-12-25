@@ -2,7 +2,7 @@
 
 [← Mục lục khóa](../README.md)
 
-> **Đã có** chương 01–03. **Đang soạn** chương 04–08, link tới các chương đó chưa mở được.
+> **Đã có** chương 01–03 và 06. **Đang soạn** chương 04, 05, 07, 08, link tới các chương đó chưa mở được.
 
 ## Cách dùng
 
