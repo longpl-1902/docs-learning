@@ -1,6 +1,6 @@
 # 06 – Backend cho AI
 
-**Thời lượng:** 3 tuần · **Code:** [`code/ch06`](code/ch06)
+**Thời lượng:** 4 tuần · **Code:** [`code/ch06`](code/ch06)
 
 Một script gọi model chạy tốt trên máy bạn. Đưa cho mười người dùng thì câu hỏi đổi hẳn: ai được gọi, ai được xem kết quả của ai, mạng đứt giữa chừng thì sao, việc chạy năm phút thì trả lời thế nào. Chương này trả lời từng câu bằng một dịch vụ nhỏ. "Model" ở đây là hàm sinh token **giả** ([`token_gia.py`](code/ch06/token_gia.py)), nên mọi số đo về nó là **mô phỏng**. Chương 07 thay bằng model thật.
 

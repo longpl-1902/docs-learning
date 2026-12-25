@@ -1,6 +1,6 @@
 # 10 – Chuẩn của đội ngũ giỏi
 
-**Thời lượng:** học song song từ chương 03, khoảng 1 giờ mỗi tuần, không tính thêm vào 52 tuần · **Code:** không có
+**Thời lượng:** học song song từ chương 03, khoảng 1 giờ mỗi tuần, không tính thêm vào 54 tuần · **Code:** không có
 
 Viết được code chưa đủ để một đội tin giao việc. Họ cần bạn chốt đúng bài toán, chứng minh bằng số, viết ra để người khác phản biện, và nói thật khi chưa biết. Chương này luyện các việc đó.
 
@@ -247,6 +247,8 @@ Dùng [mau/design-doc.md](mau/design-doc.md). Viết để một người chưa 
 (Số recall trong bản sửa để trống vì bạn phải đo, không được đoán.)
 
 **Khi review**, hỏi theo thứ tự: bài toán đúng chưa; tiêu chí đo được chưa; baseline đâu; giả định nào làm sập thiết kế nếu sai; hỏng thì ai biết; phương án nào bị bỏ qua. Góp ý ghi rõ **chặn** hay **gợi ý**, và phản biện bản thiết kế, không phản biện người viết.
+
+Tự học, không có người thứ hai: để bản thiết kế qua một ngày rồi tự review theo các câu trên, hoặc nhờ trợ lý AI đóng vai người phản biện. Bạn tự quyết góp ý nào đúng và ghi lý do; lời khen của nó không phải bằng chứng thiết kế đã đạt.
 
 ## 8. Đọc paper
 
@@ -543,9 +545,9 @@ Nhiều tin nước ngoài trong mẫu yêu cầu từ 5 năm kinh nghiệm: đ�
 
 Qua dần trong suốt khóa; chốt sau đồ án.
 
-- [ ] Có 2 design doc đã được người khác review và đã sửa theo góp ý.
+- [ ] Có 2 design doc đã được review (người khác, hoặc theo cách tự học ở mục 7) và đã sửa theo góp ý.
 - [ ] Có 6 ghi chú paper theo mẫu.
-- [ ] Đã qua 3 buổi phỏng vấn thử, mỗi buổi 45–60 phút: một system design, câu hỏi kỹ thuật, một câu hành vi. Người hỏi ghi điểm yếu; buổi sau phải đỡ hơn ở đúng điểm đó.
+- [ ] Đã qua 3 buổi phỏng vấn thử, mỗi buổi 45–60 phút: một system design, câu hỏi kỹ thuật, một câu hành vi. Người hỏi ghi điểm yếu; buổi sau phải đỡ hơn ở đúng điểm đó. Không có người hỏi thì ghi âm câu trả lời, hôm sau tự chấm theo đáp án ở mục 9 và khung mục 3; trợ lý AI có thể đóng vai người phỏng vấn, nhưng bạn chấm theo các tiêu chí đó, không lấy lời khen của nó làm điểm.
 
 ## 15. Tài liệu chính
 

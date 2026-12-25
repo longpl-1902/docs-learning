@@ -1,6 +1,6 @@
 # 09 – Đồ án
 
-**Thời lượng:** 5 tuần · **Code:** bạn tự viết, đặt ở `bai-lam/ch09/`
+**Thời lượng:** 6 tuần · **Code:** bạn tự viết, đặt ở `bai-lam/ch09/`
 
 Chương này không dạy thuật toán mới. Bạn ghép những gì đã học thành một sản phẩm cho người khác dùng, rồi để người khác chấm. Phần khó nhất thường là chốt bài toán và chứng minh sản phẩm đáng tin.
 
@@ -51,7 +51,7 @@ for door in model.by_type("IfcDoor"):
 
 Thiếu thuộc tính là chuyện thường. Câu trả lời đúng khi đó là "mô hình không ghi", không phải "không có cửa chống cháy".
 
-Máy không có GPU thì gọi model qua API, có trần chi phí (chương 07 và 08). Ước lượng với các **giả định** 15.000 token vào và 1.000 token ra mỗi câu (gồm vài bước agent), 100 câu mỗi lượt eval (lấy dư, vì dev chỉ 40 câu và test chỉ chạy ở tuần 5), 20 lượt trong cả đồ án:
+Máy không có GPU thì gọi model qua API, có trần chi phí (chương 07 và 08). Ước lượng với các **giả định** 15.000 token vào và 1.000 token ra mỗi câu (gồm vài bước agent), 100 câu mỗi lượt eval (lấy dư, vì dev chỉ 40 câu và test chỉ chạy ở tuần 6), 20 lượt trong cả đồ án:
 
 | Model | Mỗi câu (USD) | Mỗi lượt eval | 20 lượt |
 |---|---|---|---|
@@ -88,17 +88,18 @@ Bảng trên là cách hiểu giấy phép, **không phải tư vấn pháp lý*
 
 **Không dùng dữ liệu ở nơi làm việc khi chưa được phép bằng văn bản.** Điều này gồm cả mô hình, bản vẽ, ảnh chụp màn hình, log, và việc gửi chúng tới API bên ngoài. "Tôi chỉ thử trên máy mình" không phải là được phép.
 
-## 3. Lịch 5 tuần
+## 3. Lịch 6 tuần
 
 Mỗi tuần kết thúc bằng một sản phẩm người khác kiểm được. Trễ thì cắt phạm vi, đừng cắt eval.
 
 | Tuần | Việc | Sản phẩm kiểm được |
 |---|---|---|
 | 1 | Chốt bài toán, xem dữ liệu, viết câu hỏi hoặc nhãn đầu tiên | Design doc theo [mau/design-doc.md](mau/design-doc.md), sổ giấy phép, 20 mẫu dev |
-| 2 | Bộ eval và baseline | Một lệnh in bảng điểm baseline **trên dev**; tập test đã khóa. Đề (a): dev đủ 40 câu, 100 câu hỏi test đã khóa, 50 câu có đáp án (mục 3.1) |
-| 3 | Đề (a): làm nốt 50 đáp án test trước. Sau đó hệ thống bản đầu, phân tích lỗi, sửa nhóm lỗi lớn nhất | Tập test đủ đáp án; bảng so với baseline trên dev; bảng phân tích mọi lỗi trên dev, nhiều nhất 30 |
-| 4 | Dịch vụ, trace, chi phí, ca bảo mật, cổng phát hành (dùng lại code chương 06–08 của bạn, không viết từ đầu) | Người khác chạy theo README được; bản hỏng bị cổng chặn |
-| 5 | Chạy test một lần, viết báo cáo, demo, chấm | [eval report](mau/eval-report.md), [model card](mau/model-card.md), demo, bảng điểm |
+| 2 | Bộ eval | Tập dev và test đã khóa. Đề (a): dev đủ 40 câu; 100 câu hỏi test khóa bằng một commit; 50 câu có đáp án (mục 3.1) |
+| 3 | Baseline chạy trên dev. Đề (a): làm nốt 50 đáp án test trước lần chạy đầu tiên của hệ thống | Một lệnh in bảng điểm baseline trên dev; tập test đủ đáp án |
+| 4 | Hệ thống bản đầu, phân tích lỗi trên dev, sửa nhóm lỗi lớn nhất | Bảng so với baseline trên dev; bảng phân tích mọi lỗi trên dev, nhiều nhất 30 |
+| 5 | Dịch vụ, trace, chi phí, ca bảo mật, cổng phát hành (dùng lại code chương 06–08 của bạn, không viết từ đầu) | Người khác chạy theo README được; bản hỏng bị cổng chặn |
+| 6 | Chạy test một lần cho cả baseline lẫn hệ thống, viết báo cáo, demo, chấm | [eval report](mau/eval-report.md), [model card](mau/model-card.md), demo, bảng điểm |
 
 ### 3.1 Tuần 1: từ yêu cầu mơ hồ ra tiêu chí đo được
 
@@ -120,7 +121,7 @@ Làm theo thứ tự: ai dùng, quyết định gì, đo bằng gì, ngưỡng n
 | Ngưỡng chấp nhận | Đúng từ 80/100; hơn baseline theo so cặp; từ chối đúng từ 12/15 câu không trả lời được; 0 câu trích `GlobalId` không tồn tại; chi phí tối đa 0,05 USD mỗi câu; p95 tối đa 30 giây |
 | Điều KHÔNG làm | Không sửa mô hình; không tính khối lượng để thanh toán; không kết luận đạt tiêu chuẩn phòng cháy; không nhận hình ảnh |
 
-100 câu test và 20 câu dev còn lại tốn khoảng 10 giờ nếu mỗi câu 5 phút (giả định; hãy đo ở 20 câu đầu), nên chia hai đợt. **Tuần 2:** viết đủ 100 câu hỏi và khóa bằng một commit trước khi chạy baseline, rồi làm đáp án cho 50 câu. **Tuần 3:** làm 50 đáp án còn lại trước lần chạy đầu tiên của hệ thống. Mỗi đợt có đủ các mô hình và loại câu theo cùng tỷ lệ. Chỉ chạy test ở tuần 5, cho cả baseline lẫn hệ thống. Không kịp thì bớt câu và tính lại ngưỡng **trước** khi chạy test. Được lấy một phần câu từ IFC-Bench (phần hỏi–đáp CC BY 4.0, model lọc theo giấy phép). Đừng sinh đáp án bằng chính hàm mà tool dùng, nếu không lỗi nằm ở cả hai phía.
+100 câu test và 20 câu dev còn lại tốn khoảng 10 giờ nếu mỗi câu 5 phút (giả định; hãy đo ở 20 câu đầu), nên chia hai đợt. **Tuần 2:** viết đủ 100 câu hỏi và khóa bằng một commit trước khi chạy baseline, rồi làm đáp án cho 50 câu. **Tuần 3:** chạy baseline trên dev và làm 50 đáp án còn lại trước lần chạy đầu tiên của hệ thống. Mỗi đợt có đủ các mô hình và loại câu theo cùng tỷ lệ. Chỉ chạy test ở tuần 6, cho cả baseline lẫn hệ thống. Không kịp thì bớt câu và tính lại ngưỡng **trước** khi chạy test. Được lấy một phần câu từ IFC-Bench (phần hỏi–đáp CC BY 4.0, model lọc theo giấy phép). Đừng sinh đáp án bằng chính hàm mà tool dùng, nếu không lỗi nằm ở cả hai phía.
 
 Hiểu đúng ngưỡng: **nếu 100 câu độc lập**, 80/100 đúng có khoảng tin cậy 95% (Wilson) khoảng 71% đến 87%. Các câu cùng một mô hình thường đúng sai cùng nhau, nên khoảng thật rộng hơn: hãy báo thêm điểm từng mô hình và lấy mẫu lại theo mô hình (chương 02 mục 4.2). Chỉ có 5 mô hình thì khoảng này vẫn hẹp hơn thực tế, nên coi là ước lượng thô; có điều kiện thì dùng từ 10 mô hình. Bạn không được nói "chắc chắn trên 80%". Nếu người dùng cần cận dưới trên 80%, tỷ lệ đúng quan sát được phải cao hơn 80%: với 100 câu độc lập là từ 88 câu trở lên. Mẫu càng lớn thì mức cần vượt càng gần 80%.
 
@@ -184,7 +185,7 @@ Không tìm được người chấm: để một tuần rồi tự chấm, làm
 
 ## 7. Phần tùy chọn: giao diện TypeScript
 
-Tối đa 1 tuần, nằm **ngoài** 52 tuần và **không tính điểm**. Một trang gửi câu hỏi, hiện câu trả lời dần qua streaming và danh sách `GlobalId` là đủ. Chỉ làm khi đã đạt 80 điểm. API key nằm ở server, không bao giờ ở trình duyệt.
+Tối đa 1 tuần, nằm **ngoài** 54 tuần và **không tính điểm**. Một trang gửi câu hỏi, hiện câu trả lời dần qua streaming và danh sách `GlobalId` là đủ. Chỉ làm khi đã đạt 80 điểm. API key nằm ở server, không bao giờ ở trình duyệt.
 
 ## 8. Lỗi thường gặp
 
@@ -213,7 +214,7 @@ Tối đa 1 tuần, nằm **ngoài** 52 tuần và **không tính điểm**. M�
 
 ## 10. Cổng kiểm tra
 
-Cuối tuần 5. Được dùng mọi tài liệu của bạn.
+Cuối tuần 6. Được dùng mọi tài liệu của bạn. Nếu tự chấm thì để một tuần rồi mới chấm (mục 6.2), nên cổng lùi sang tuần sau đó.
 
 - [ ] Đồ án đạt từ 80/100, có người chấm hoặc ghi rõ là tự chấm.
 - [ ] Không phạm điều nào ở mục 5.1.
