@@ -17,3 +17,10 @@ Repo chứa nhiều khóa học viết bằng tiếng Việt. Mỗi khóa là m�
 ## Đóng góp
 
 Muốn sửa lỗi hoặc thêm khóa mới, đọc [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Giấy phép
+
+- **Bài viết** (các file `.md`, sơ đồ, dữ liệu luyện tập): [CC BY 4.0](LICENSE). Bạn được chia sẻ và chỉnh sửa, kể cả cho mục đích thương mại, miễn là ghi nguồn `longpl-1902/docs-learning` và nói rõ nếu đã sửa.
+- **Code** (các thư mục `code/`, `_cong-cu/`, và đoạn code trong bài): [MIT](LICENSE-CODE).
+- Khóa nào có file giấy phép riêng trong thư mục của mình thì theo file đó.
+- Sách, bộ dữ liệu và trang web được dẫn link giữ giấy phép riêng của chúng.

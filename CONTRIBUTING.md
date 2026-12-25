@@ -35,6 +35,10 @@ Gắn `<khoa>-v1.0` khi khóa đủ nội dung. Sau đó:
 - thêm nội dung: tăng số sau (`v1.0` → `v1.1`);
 - đổi cấu trúc làm hỏng link cũ: tăng số trước (`v1.x` → `v2.0`).
 
+## Giấy phép
+
+Bài viết theo CC BY 4.0, code theo MIT (xem [README.md](README.md#giấy-phép)). Đóng góp vào repo nghĩa là bạn đồng ý phát hành theo hai giấy phép này. Chỉ đưa vào nội dung bạn tự viết hoặc có quyền phát hành lại; nội dung có giấy phép khác thì đặt file giấy phép riêng trong thư mục khóa.
+
 ## Không commit
 
 - Dữ liệu, model, bí mật (API key, token, file `.env`), thông tin nội bộ của nơi làm việc.
