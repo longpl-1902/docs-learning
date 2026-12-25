@@ -1,0 +1,33 @@
+# MẪU, CHƯA CHẠY. Muốn dùng thì chép file này vào .github/workflows/ ở gốc repo.
+# Phiên bản action xem ở trang releases ngày 2026-12-25; kiểm lại trước khi dùng.
+# gate.py ở đây chạy với ứng viên dựng sẵn; dự án thật thay bằng model vừa huấn luyện.
+name: ch08-gate
+
+on:
+  pull_request:
+    paths:
+      - "ai-engineer/**"
+
+permissions:
+  contents: read
+
+jobs:
+  test-and-gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      PYTHONUTF8: "1"
+      OMP_NUM_THREADS: "1"
+    defaults:
+      run:
+        working-directory: ai-engineer
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python -m pytest code/ch08 -q
+      # Mã thoát 1 của gate làm job đỏ. Job đỏ chỉ THẬT SỰ chặn khi nó là required check của nhánh,
+      # hoặc job deploy khai báo needs: tới nó.
+      - run: python code/ch08/gate.py --candidate good

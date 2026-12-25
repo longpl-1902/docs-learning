@@ -39,7 +39,7 @@ flowchart LR
 
 **→ [Lịch học theo tuần](lich-hoc.md):** tuần nào đọc mục nào, làm bài nào, nộp gì.
 
-> **Đang soạn:** chương 05, 08 và lời giải chương 04, 05, 08. Link tới các phần này chưa mở được.
+> **Đang soạn:** chương 05 và lời giải chương 04, 05. Link tới các phần này chưa mở được.
 
 **Thời gian:** khoảng 650 giờ (ước lượng, chưa đo trên người học nào), chia thành 54 tuần ở nhịp 12 giờ. Học 10 giờ mỗi tuần thì khoảng 65 tuần; 5–7 giờ mỗi tuần thì khoảng hai năm. Nên dự trù thêm 4–6 tuần, chưa tính nghỉ. Ở phần bài ★★★, mỗi chương chỉ bắt buộc một bài. Làm giao diện bằng TypeScript là tùy chọn, tối đa 1 tuần, nằm ngoài 54 tuần.
 
