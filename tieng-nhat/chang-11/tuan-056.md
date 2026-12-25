@@ -1,7 +1,7 @@
 # Tuần 56. Tuần gom: báo kế hoạch tuần trong họp
 
 <!-- nav -->
-[Mục lục khóa](../README.md) · [Chặng 11](README.md) · [← Tuần 55](../chang-11/tuan-055.md)
+[Mục lục khóa](../README.md) · [Chặng 11](README.md) · [← Tuần 55](../chang-11/tuan-055.md) · [Tuần 57 →](../chang-12/tuan-057.md)
 
 **Cuối tuần bạn làm được:** Nói 2 phút về kế hoạch và mục tiêu; trả lời 3 câu hỏi.
 
@@ -542,4 +542,4 @@ Tổng: 19 + 10 + 8 + 15 + 8 + 8 = **68**. Qua. Nên luyện tiếp âm dài, ng
 ---
 
 <!-- nav -->
-[Mục lục khóa](../README.md) · [Chặng 11](README.md) · [← Tuần 55](../chang-11/tuan-055.md)
+[Mục lục khóa](../README.md) · [Chặng 11](README.md) · [← Tuần 55](../chang-11/tuan-055.md) · [Tuần 57 →](../chang-12/tuan-057.md)
