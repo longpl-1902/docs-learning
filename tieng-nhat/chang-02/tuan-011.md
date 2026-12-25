@@ -1,7 +1,7 @@
 # Tuần 11. Tuần gom: tự giới thiệu ở công ty trong 1 phút
 
 <!-- nav -->
-[Mục lục khóa](../README.md) · [Chặng 2](README.md) · [← Tuần 10](../chang-02/tuan-010.md)
+[Mục lục khóa](../README.md) · [Chặng 2](README.md) · [← Tuần 10](../chang-02/tuan-010.md) · [Tuần 12 →](../chang-03/tuan-012.md)
 
 **Cuối tuần bạn làm được:** Nói 1 phút, không nhìn giấy: tên, nước, công ty, bộ phận, giờ làm, sở thích (dạng danh từ). Ghi âm. Kèm 5 câu viết tay.
 
@@ -570,4 +570,4 @@ Mở bản ghi "Mốc chặng 1" của tuần 6, nghe liền với bản hôm na
 ---
 
 <!-- nav -->
-[Mục lục khóa](../README.md) · [Chặng 2](README.md) · [← Tuần 10](../chang-02/tuan-010.md)
+[Mục lục khóa](../README.md) · [Chặng 2](README.md) · [← Tuần 10](../chang-02/tuan-010.md) · [Tuần 12 →](../chang-03/tuan-012.md)
