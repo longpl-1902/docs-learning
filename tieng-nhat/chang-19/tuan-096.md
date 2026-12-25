@@ -1,7 +1,7 @@
 # Tuần 96. Tuần gom: nêu ý kiến trong họp định kỳ
 
 <!-- nav -->
-[Mục lục khóa](../README.md) · [Chặng 19](README.md) · [← Tuần 95](../chang-19/tuan-095.md)
+[Mục lục khóa](../README.md) · [Chặng 19](README.md) · [← Tuần 95](../chang-19/tuan-095.md) · [Tuần 97 →](../chang-20/tuan-097.md)
 
 **Cuối tuần bạn làm được:** Tham gia 5 phút bàn một đề xuất: nêu ý, đáp ý người khác, cùng chốt.
 
@@ -575,4 +575,4 @@ Nói ba câu: việc gì làm được, so với đầu chặng khác thế nào
 ---
 
 <!-- nav -->
-[Mục lục khóa](../README.md) · [Chặng 19](README.md) · [← Tuần 95](../chang-19/tuan-095.md)
+[Mục lục khóa](../README.md) · [Chặng 19](README.md) · [← Tuần 95](../chang-19/tuan-095.md) · [Tuần 97 →](../chang-20/tuan-097.md)
