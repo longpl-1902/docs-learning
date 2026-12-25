@@ -1,0 +1,52 @@
+# Tiếng Nhật cho công việc: từ số 0 đến N2
+
+[← Trang chủ: các khóa học](../README.md)
+
+Khóa tự học cho người Việt chưa biết chữ Nhật nào, cần nghe, nói, đọc, viết được để làm việc với người Nhật. Mỗi tuần một trang, mỗi ngày một phần khoảng 45 phút. Bạn mở đúng ngày đang học và làm lần lượt từ trên xuống.
+
+> **Đang soạn.** Bài học được đưa lên theo từng chặng. Hiện có [lộ trình](lo-trinh.md) và [tài nguyên học kèm](tai-nguyen.md).
+
+## Bạn cần chuẩn bị
+
+- Một quyển vở và bút.
+- Điện thoại để nghe và ghi âm giọng mình.
+- Tai nghe, nếu học ở chỗ đông người.
+
+## Một ngày học có gì
+
+| Phần | Bạn làm gì |
+|---|---|
+| ★ Nhớ lại | Trả lời vài câu về bài cũ, rồi mới mở đáp án |
+| ★ Tình huống | Đọc to một đoạn nói chuyện ngắn ở công ty, đoán ý trước khi xem bản dịch |
+| Từ mới | Năm đến bảy từ, một hoặc hai chữ Hán |
+| Mẫu câu | Xem ví dụ, tự đoán quy luật, rồi đọc lời giải thích ngắn |
+| Luyện | Sáu đến tám câu, đáp án có giải thích vì sao |
+| ★ Tự dùng | Nói hoặc viết về chính bạn |
+
+Ngày 6 để ôn: kiểm tra lại cả tuần, nghe người Nhật nói, đóng vai và viết. Ngày 7 nghỉ. Sáu tuần đầu học phát âm và bảng chữ nên có cách sắp xếp riêng, nhẹ hơn.
+
+Lời giải và bản dịch nằm trong khung gập. Hãy tự làm trước rồi mới mở.
+
+## Khi không theo kịp
+
+- **Hôm nay bận:** chỉ làm các phần có dấu ★, khoảng 15 phút. Hôm sau làm nốt phần còn lại rồi mới sang ngày mới.
+- **Nghỉ một ngày:** học tiếp ngày kế, đừng gộp hai ngày.
+- **Nghỉ vài ngày:** dành một buổi đọc to lại hai bài gần nhất và nhớ lại từ, hôm sau học bài mới.
+- **Nghỉ vài tuần:** làm lại Ngày 6 của tuần gần nhất. Đúng khoảng 70% thì đi tiếp, ít hơn thì học lại tuần đó.
+
+Bài đánh số theo tuần, không theo lịch, nên không có bài nào bị "trễ".
+
+## Nghe và nói
+
+Tài liệu này là chữ, nên có hai việc cần làm thêm ngoài trang:
+
+- **Nghe:** mỗi tuần có link tới một bài nghe cụ thể do người Nhật đọc hoặc nói. Đừng bỏ phần này; chỉ đọc chữ thì không nghe được.
+- **Nói:** đọc to, ghi âm rồi nghe lại. Nên có một buổi với giáo viên người Nhật vào tuần 3–4 để sửa phát âm sớm, rồi đều hơn từ khi học xong N5. Chỗ tìm có trong [tài nguyên học kèm](tai-nguyen.md).
+
+## Đi tới đâu, mất bao lâu
+
+Với 5–7 giờ mỗi tuần, tới N2 mất khoảng **5 năm**. Bạn không phải đợi tới lúc đó mới dùng được: cứ khoảng năm tuần lại làm được một việc thật ở công ty. Xem [lộ trình](lo-trinh.md).
+
+## Độ tin cậy
+
+Bài do AI soạn, có một lượt AI khác phản biện và công cụ đối chiếu cách đọc với từ điển. Chưa có người Nhật nào duyệt toàn bộ. Thấy câu nào lạ, hãy hỏi giáo viên hoặc đồng nghiệp người Nhật.
