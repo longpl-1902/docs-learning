@@ -1,7 +1,7 @@
 # Tuần 51. Tuần gom: nhờ vả và cảm ơn đúng mực
 
 <!-- nav -->
-[Mục lục khóa](../README.md) · [Chặng 10](README.md) · [← Tuần 50](../chang-10/tuan-050.md)
+[Mục lục khóa](../README.md) · [Chặng 10](README.md) · [← Tuần 50](../chang-10/tuan-050.md) · [Tuần 52 →](../chang-11/tuan-052.md)
 
 **Cuối tuần bạn làm được:** Đóng vai: nhờ đồng nghiệp chuẩn bị phòng họp; viết tin cảm ơn 5 câu.
 
@@ -549,4 +549,4 @@ Mở bản ghi đóng vai ở tuần 47 (hoặc 48), nghe liền với hôm nay.
 ---
 
 <!-- nav -->
-[Mục lục khóa](../README.md) · [Chặng 10](README.md) · [← Tuần 50](../chang-10/tuan-050.md)
+[Mục lục khóa](../README.md) · [Chặng 10](README.md) · [← Tuần 50](../chang-10/tuan-050.md) · [Tuần 52 →](../chang-11/tuan-052.md)
