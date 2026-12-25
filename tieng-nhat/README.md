@@ -4,7 +4,15 @@
 
 Khóa tự học cho người Việt chưa biết chữ Nhật nào, cần nghe, nói, đọc, viết được để làm việc với người Nhật. Mỗi tuần một trang, mỗi ngày một phần khoảng 45 phút. Bạn mở đúng ngày đang học và làm lần lượt từ trên xuống.
 
-> **Đang soạn.** Bài học được đưa lên theo từng chặng. Hiện có [lộ trình](lo-trinh.md) và [tài nguyên học kèm](tai-nguyen.md).
+## Các chặng đã có
+
+<!-- chang -->
+| Chặng | Tuần | Trình độ | Nội dung |
+|---|---|---|---|
+| [Chặng 2](chang-02/README.md) | 7–11 | N5 | Tự giới thiệu ở công ty trong 1 phút |
+<!-- /chang -->
+
+Khóa dài 48 chặng và đang được đưa lên lần lượt. Xem cả đường đi ở [lộ trình](lo-trinh.md); nguồn học thêm ở [tài nguyên học kèm](tai-nguyen.md).
 
 ## Bạn cần chuẩn bị
 
@@ -29,7 +37,7 @@ Lời giải và bản dịch nằm trong khung gập. Hãy tự làm trước r
 
 ## Khi không theo kịp
 
-- **Hôm nay bận:** chỉ làm các phần có dấu ★, khoảng 15 phút. Hôm sau làm nốt phần còn lại rồi mới sang ngày mới.
+- **Hôm nay bận:** chỉ làm các phần có dấu ★, khoảng 15 đến 20 phút. Hôm sau làm nốt phần còn lại rồi mới sang ngày mới.
 - **Nghỉ một ngày:** học tiếp ngày kế, đừng gộp hai ngày.
 - **Nghỉ vài ngày:** dành một buổi đọc to lại hai bài gần nhất và nhớ lại từ, hôm sau học bài mới.
 - **Nghỉ vài tuần:** làm lại Ngày 6 của tuần gần nhất. Đúng khoảng 70% thì đi tiếp, ít hơn thì học lại tuần đó.
@@ -49,4 +57,10 @@ Với 5–7 giờ mỗi tuần, tới N2 mất khoảng **5 năm**. Bạn không
 
 ## Độ tin cậy
 
-Bài do AI soạn, có một lượt AI khác phản biện và công cụ đối chiếu cách đọc với từ điển. Chưa có người Nhật nào duyệt toàn bộ. Thấy câu nào lạ, hãy hỏi giáo viên hoặc đồng nghiệp người Nhật.
+Bài do AI soạn, có một lượt AI khác phản biện và công cụ đối chiếu cách đọc, trọng âm với từ điển. Chưa có người Nhật nào duyệt toàn bộ. Thấy câu nào lạ, hãy hỏi giáo viên hoặc đồng nghiệp người Nhật.
+
+## Ghi công dữ liệu
+
+- Âm Hán Việt và cách đọc chữ Hán được đối chiếu với [KANJIDIC2](https://www.edrdg.org/wiki/index.php/KANJIDIC_Project) của Electronic Dictionary Research and Development Group, dùng theo [giấy phép của nhóm](https://www.edrdg.org/edrdg/licence.html).
+- Trọng âm tra từ [UniDic](https://clrd.ninjal.ac.jp/unidic/) và [Kanjium](https://github.com/mifunetoshiro/kanjium).
+- Phần nghe chỉ dẫn link tới trang gốc, không chép nội dung.
