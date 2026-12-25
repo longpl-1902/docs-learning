@@ -1,0 +1,40 @@
+{"id": 1, "cau_hoi": "Tên file mô hình gồm những phần nào?", "muc_dung": ["dat-ten-file#Cấu trúc tên"], "loai": "tu_khoa"}
+{"id": 2, "cau_hoi": "Mã bộ môn của hệ phòng cháy là gì?", "muc_dung": ["dat-ten-file#Mã bộ môn"], "loai": "tu_khoa"}
+{"id": 3, "cau_hoi": "Đường dựng hình nên đặt trên layer không in nào?", "muc_dung": ["layer#Layer không in"], "loai": "tu_khoa"}
+{"id": 4, "cau_hoi": "Bề rộng nét cắt và nét thấy là bao nhiêu?", "muc_dung": ["layer#Màu và nét"], "loai": "tu_khoa"}
+{"id": 5, "cau_hoi": "Giai đoạn thiết kế kỹ thuật dùng LOD nào?", "muc_dung": ["muc-do-chi-tiet#Mức yêu cầu theo giai đoạn"], "loai": "tu_khoa"}
+{"id": 6, "cau_hoi": "Đối tượng rơi vào IfcBuildingElementProxy nghĩa là gì?", "muc_dung": ["xuat-ifc#Ánh xạ loại đối tượng"], "loai": "tu_khoa"}
+{"id": 7, "cau_hoi": "Va chạm cứng và va chạm mềm khác nhau thế nào?", "muc_dung": ["kiem-va-cham#Phân loại xung đột"], "loai": "tu_khoa"}
+{"id": 8, "cau_hoi": "Gốc tọa độ công trình đặt ở đâu?", "muc_dung": ["he-toa-do#Gốc tọa độ công trình"], "loai": "tu_khoa"}
+{"id": 9, "cau_hoi": "Bản được duyệt để thi công mang số phiên bản gì?", "muc_dung": ["quan-ly-phien-ban#Đánh số bản phát hành"], "loai": "tu_khoa"}
+{"id": 10, "cau_hoi": "Lịch sao lưu toàn bộ máy chủ dự án là khi nào?", "muc_dung": ["sao-luu#Lịch sao lưu"], "loai": "tu_khoa"}
+{"id": 11, "cau_hoi": "Xuất PDF hàng loạt từ danh sách tờ thế nào?", "muc_dung": ["xuat-ban-ve#Xuất PDF hàng loạt"], "loai": "tu_khoa"}
+{"id": 12, "cau_hoi": "Dung lượng family mới nên dưới bao nhiêu?", "muc_dung": ["thu-vien-doi-tuong#Yêu cầu khi tạo mới"], "loai": "tu_khoa"}
+{"id": 13, "cau_hoi": "Liên kết file bộ môn khác bằng đường dẫn tương đối để làm gì?", "muc_dung": ["lien-ket-mo-hinh#Gắn link đúng cách"], "loai": "tu_khoa"}
+{"id": 14, "cau_hoi": "Tài khoản đối tác bên ngoài có thời hạn tối đa bao lâu?", "muc_dung": ["phan-quyen#Cấp quyền cho người mới"], "loai": "tu_khoa"}
+{"id": 15, "cau_hoi": "Hợp đồng chia mấy đợt thanh toán, tạm ứng bao nhiêu phần trăm?", "muc_dung": ["chi-phi-du-an#Mốc thanh toán"], "loai": "tu_khoa"}
+{"id": 16, "cau_hoi": "Sự cố mức một phải báo giám đốc trong bao lâu?", "muc_dung": ["su-co-du-lieu#Phân mức sự cố"], "loai": "tu_khoa"}
+{"id": 17, "cau_hoi": "Đối tác đã nhận tập tin rồi tôi mới thấy mình gọi nó sai quy cách, giờ đổi lại cách gọi có được không?", "muc_dung": ["dat-ten-file#Đổi tên file đã phát hành"], "loai": "dien_dat_lai"}
+{"id": 18, "cau_hoi": "Làm sao dọn bớt rác trong tệp do công ty khác chuyển tới?", "muc_dung": ["layer#Dọn layer thừa"], "loai": "dien_dat_lai"}
+{"id": 19, "cau_hoi": "Có cần vẽ từng con ốc vít dạng khối 3D từ sớm không?", "muc_dung": ["muc-do-chi-tiet#Không dựng quá mức"], "loai": "dien_dat_lai"}
+{"id": 20, "cau_hoi": "Trước khi gửi mô hình cho đối tác, tôi soát gì để chắc bản xuất không bị sai lệch?", "muc_dung": ["xuat-ifc#Kiểm tra sau khi xuất"], "loai": "dien_dat_lai"}
+{"id": 21, "cau_hoi": "Cống thải và bó dây điện đụng nhau, bên nào phải né?", "muc_dung": ["kiem-va-cham#Thứ tự nhường đường"], "loai": "dien_dat_lai"}
+{"id": 22, "cau_hoi": "Nét cứ rung rinh, kích cỡ lẻ tẻ do dựng nhà cách điểm xuất phát quá xa, giới hạn mấy cây số?", "muc_dung": ["he-toa-do#Gốc tọa độ công trình"], "loai": "dien_dat_lai"}
+{"id": 23, "cau_hoi": "Tôi cần mô hình trở về y như hôm bàn giao cho khách mà chẳng làm bay những gì đồng nghiệp vừa vẽ thêm, tiến hành kiểu nào?", "muc_dung": ["quan-ly-phien-ban#Quay lại bản cũ"], "loai": "dien_dat_lai"}
+{"id": 24, "cau_hoi": "Tôi xóa nhầm tài liệu, nhờ ai cứu lại được?", "muc_dung": ["sao-luu#Khôi phục file"], "loai": "dien_dat_lai"}
+{"id": 25, "cau_hoi": "Làm sao biết dữ liệu dự phòng thật sự xài được khi cần?", "muc_dung": ["sao-luu#Diễn tập phục hồi"], "loai": "dien_dat_lai"}
+{"id": 26, "cau_hoi": "Tờ mặt bằng chủ nhiệm đã đặt bút ký rồi mới lòi chỗ nhầm, tôi lặng lẽ chữa ngay trong tệp ấy có ổn không?", "muc_dung": ["xuat-ban-ve#Ký và đóng dấu"], "loai": "dien_dat_lai"}
+{"id": 27, "cau_hoi": "Cấu kiện lấy trên mạng có được đưa ngay vào dự án không?", "muc_dung": ["thu-vien-doi-tuong#Nguồn family được dùng"], "loai": "dien_dat_lai"}
+{"id": 28, "cau_hoi": "Phát hiện tổ kết cấu dựng trụ lệch chỗ, tôi tự chỉnh giúp được chứ?", "muc_dung": ["lien-ket-mo-hinh#Không sửa nội dung của bộ môn khác"], "loai": "dien_dat_lai"}
+{"id": 29, "cau_hoi": "Một đồng nghiệp xin thôi việc, cần làm gì với quyền đăng nhập của họ?", "muc_dung": ["phan-quyen#Thu hồi khi nghỉ việc"], "loai": "dien_dat_lai"}
+{"id": 30, "cau_hoi": "Khách đòi đổi thiết kế đã chốt thì cần làm thủ tục gì trước khi bắt tay làm?", "muc_dung": ["chi-phi-du-an#Phát sinh ngoài phạm vi"], "loai": "dien_dat_lai"}
+{"id": 31, "cau_hoi": "Nghi máy tính dính virus, bước đầu tiên nên làm gì?", "muc_dung": ["su-co-du-lieu#Việc làm ngay"], "loai": "dien_dat_lai"}
+{"id": 32, "cau_hoi": "Ai là người được nói chuyện với bên mua dịch vụ khi thông tin của họ bị rò rỉ?", "muc_dung": ["su-co-du-lieu#Thông báo cho khách hàng"], "loai": "dien_dat_lai"}
+{"id": 33, "cau_hoi": "Quy trình xin nghỉ phép năm gồm những bước nào?", "muc_dung": [], "loai": "khong_co_dap_an"}
+{"id": 34, "cau_hoi": "Cấu hình máy trạm tối thiểu cần bao nhiêu RAM và card đồ họa nào?", "muc_dung": [], "loai": "khong_co_dap_an"}
+{"id": 35, "cau_hoi": "Cách tính tải trọng gió cho mái kết cấu thép?", "muc_dung": [], "loai": "khong_co_dap_an"}
+{"id": 36, "cau_hoi": "Công ty hỗ trợ tiền ăn trưa bao nhiêu mỗi tháng?", "muc_dung": [], "loai": "khong_co_dap_an"}
+{"id": 37, "cau_hoi": "Làm thế nào để render ảnh phối cảnh ban đêm cho đẹp?", "muc_dung": [], "loai": "khong_co_dap_an"}
+{"id": 38, "cau_hoi": "Mật khẩu wifi phòng họp là gì?", "muc_dung": [], "loai": "khong_co_dap_an"}
+{"id": 39, "cau_hoi": "Lập tiến độ 4D liên kết mô hình với sơ đồ Gantt ra sao?", "muc_dung": [], "loai": "khong_co_dap_an"}
+{"id": 40, "cau_hoi": "Định mức dự toán bê tông móng được lấy từ văn bản nào?", "muc_dung": [], "loai": "khong_co_dap_an"}

@@ -6,7 +6,7 @@ Repo chứa nhiều khóa học viết bằng tiếng Việt. Mỗi khóa là m�
 
 | Khóa | Bạn học được gì | Trạng thái | Bắt đầu |
 |---|---|---|---|
-| AI Engineer | Xây, đo và vận hành hệ thống AI, từ lập trình và toán đến LLM | Đã có chương 00–04, 06, 09, 10; chương 05, 07, 08 đang soạn | [ai-engineer/](ai-engineer/README.md) |
+| AI Engineer | Xây, đo và vận hành hệ thống AI, từ lập trình và toán đến LLM | Đã có chương 00–04, 06, 07, 09, 10; chương 05 và 08 đang soạn | [ai-engineer/](ai-engineer/README.md) |
 
 ## Cách học
 
