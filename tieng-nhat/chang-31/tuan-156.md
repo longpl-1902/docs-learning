@@ -195,11 +195,11 @@ Thứ Ba, mùng 2 tháng 3. Ba cuộc nói chuyện quanh cùng một lời xin 
 <details>
 <summary>Lời ba đoạn (chỉ mở để cho máy đọc)</summary>
 
-**Đoạn 1. <ruby>鈴木<rt>すずき</rt></ruby>:** いつもお<ruby>世話<rt>せわ</rt></ruby>になっております。みどり<ruby>商事<rt>しょうじ</rt></ruby>の<ruby>鈴木<rt>すずき</rt></ruby>です。<ruby>急<rt>きゅう</rt></ruby>なお<ruby>願<rt>ねが</rt></ruby>いで<ruby>申<rt>もう</rt></ruby>し<ruby>訳<rt>わけ</rt></ruby>ないんですが、<ruby>支店<rt>してん</rt></ruby>ごとの<ruby>月<rt>つき</rt></ruby>の<ruby>集計<rt>しゅうけい</rt></ruby>を<ruby>見<rt>み</rt></ruby>られる<ruby>画面<rt>がめん</rt></ruby>を、<ruby>3月<rt>さんがつ</rt></ruby><ruby>15日<rt>じゅうごにち</rt></ruby>までに<ruby>追加<rt>ついか</rt></ruby>していただけないでしょうか。<ruby>決算<rt>けっさん</rt></ruby>の<ruby>会議<rt>かいぎ</rt></ruby>で<ruby>使<rt>つか</rt></ruby>いたいんです。
+**Đoạn 1. 鈴木:** いつもお世話になっております。みどり商事の鈴木です。急なお願いで申し訳ないんですが、支店ごとの月の集計を見られる画面を、3月15日までに追加していただけないでしょうか。決算の会議で使いたいんです。
 
-**Đoạn 2. <ruby>山本<rt>やまもと</rt></ruby>:** <ruby>画面<rt>がめん</rt></ruby>を<ruby>作<rt>つく</rt></ruby>ると、テストも<ruby>入<rt>い</rt></ruby>れて<ruby>4週間<rt>よんしゅうかん</rt></ruby>はかかる。<ruby>15日<rt>じゅうごにち</rt></ruby>は<ruby>無理<rt>むり</rt></ruby>だね。ただ、データだけなら、<ruby>手作業<rt>てさぎょう</rt></ruby>で<ruby>表<rt>ひょう</rt></ruby>にして<ruby>出<rt>だ</rt></ruby>せるでしょう。<ruby>画面<rt>がめん</rt></ruby>のほうは、ほかの<ruby>仕事<rt>しごと</rt></ruby>もあるから、<ruby>4月<rt>しがつ</rt></ruby><ruby>16日<rt>じゅうろくにち</rt></ruby>なら<ruby>約束<rt>やくそく</rt></ruby>できる。<ruby>費用<rt>ひよう</rt></ruby>は<ruby>30万円<rt>さんじゅうまんえん</rt></ruby>。
+**Đoạn 2. 山本:** 画面を作ると、テストも入れて4週間はかかる。15日は無理だね。ただ、データだけなら、手作業で表にして出せるでしょう。画面のほうは、ほかの仕事もあるから、4月16日なら約束できる。費用は30万円。
 
-**Đoạn 3. リン:** <ruby>鈴木<rt>すずき</rt></ruby>さん、<ruby>昨日<rt>きのう</rt></ruby>のご<ruby>依頼<rt>いらい</rt></ruby>の<ruby>件<rt>けん</rt></ruby>です。<ruby>申<rt>もう</rt></ruby>し<ruby>訳<rt>わけ</rt></ruby>ございませんが、<ruby>15日<rt>じゅうごにち</rt></ruby>までの<ruby>画面<rt>がめん</rt></ruby>の<ruby>追加<rt>ついか</rt></ruby>はいたしかねます。ただ、<ruby>15日<rt>じゅうごにち</rt></ruby>には、<ruby>支店<rt>してん</rt></ruby>ごとのデータをCSVの<ruby>形<rt>かたち</rt></ruby>でご<ruby>用意<rt>ようい</rt></ruby>できます。こちらは<ruby>無料<rt>むりょう</rt></ruby>です。<ruby>画面<rt>がめん</rt></ruby>は<ruby>4月<rt>しがつ</rt></ruby><ruby>16日<rt>じゅうろくにち</rt></ruby>でしたら、<ruby>30万円<rt>さんじゅうまんえん</rt></ruby>でお<ruby>作<rt>つく</rt></ruby>りできます。
+**Đoạn 3. リン:** 鈴木さん、昨日のご依頼の件です。申し訳ございませんが、15日までの画面の追加はいたしかねます。ただ、15日には、支店ごとのデータをCSVの形でご用意できます。こちらは無料です。画面は4月16日でしたら、30万円でお作りできます。
 
 </details>
 

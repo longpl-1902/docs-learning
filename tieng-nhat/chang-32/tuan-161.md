@@ -1,7 +1,7 @@
 # Tuần 161. Tuần gom: nghe, hỏi lại, tóm tắt, xác nhận
 
 <!-- nav -->
-[Mục lục khóa](../README.md) · [Chặng 32](README.md) · [← Tuần 160](../chang-32/tuan-160.md)
+[Mục lục khóa](../README.md) · [Chặng 32](README.md) · [← Tuần 160](../chang-32/tuan-160.md) · [Tuần 162 →](../chang-33/tuan-162.md)
 
 **Cuối tuần bạn làm được:** Nghe một cuộc gọi 2–3 phút, hỏi lại chỗ chưa rõ, tóm tắt và xác nhận đủ ý.
 
@@ -558,4 +558,4 @@ Mở giấy nhắn bạn viết ở [tuần 157, ngày 6](tuan-157.md#ngay-6), �
 ---
 
 <!-- nav -->
-[Mục lục khóa](../README.md) · [Chặng 32](README.md) · [← Tuần 160](../chang-32/tuan-160.md)
+[Mục lục khóa](../README.md) · [Chặng 32](README.md) · [← Tuần 160](../chang-32/tuan-160.md) · [Tuần 162 →](../chang-33/tuan-162.md)

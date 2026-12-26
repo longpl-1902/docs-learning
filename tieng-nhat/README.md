@@ -43,6 +43,7 @@ Khóa tự học cho người Việt chưa biết chữ Nhật nào, cần nghe,
 | [Chặng 30](chang-30/README.md) | 147–151 | N2 | Email ra ngoài: hỏi, hẹn, xác nhận |
 | [Chặng 31](chang-31/README.md) | 152–156 | N2 | Email ra ngoài: từ chối, xin lỗi, thay thế |
 | [Chặng 32](chang-32/README.md) | 157–161 | N2 | Điện thoại với khách |
+| [Chặng 33](chang-33/README.md) | 162–166 | N2 | Nhận việc: nghe chỉ dẫn chi tiết |
 <!-- /chang -->
 
 Khóa dài 48 chặng và đang được đưa lên lần lượt. Xem cả đường đi ở [lộ trình](lo-trinh.md); nguồn học thêm ở [tài nguyên học kèm](tai-nguyen.md).

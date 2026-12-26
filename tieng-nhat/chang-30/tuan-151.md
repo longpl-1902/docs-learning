@@ -195,11 +195,11 @@ Còn vướng: tuần 150.
 <details>
 <summary>Lời ba cuộc gọi (chỉ mở để cho máy đọc)</summary>
 
-**Cuộc 1.** さくら：<ruby>鈴木<rt>すずき</rt></ruby>さん、<ruby>打<rt>う</rt></ruby>ち<ruby>合<rt>あ</rt></ruby>わせは<ruby>来週<rt>らいしゅう</rt></ruby>の<ruby>木曜日<rt>もくようび</rt></ruby>、<ruby>25日<rt>にじゅうごにち</rt></ruby>の<ruby>10時<rt>じゅうじ</rt></ruby>でいかがでしょうか。 <ruby>鈴木<rt>すずき</rt></ruby>：<ruby>25日<rt>にじゅうごにち</rt></ruby>は<ruby>午前中<rt>ごぜんちゅう</rt></ruby>、<ruby>会議<rt>かいぎ</rt></ruby>があるんです。<ruby>2時<rt>にじ</rt></ruby>からなら<ruby>大丈夫<rt>だいじょうぶ</rt></ruby>です。 さくら：では、<ruby>25日<rt>にじゅうごにち</rt></ruby>の<ruby>14時<rt>じゅうよじ</rt></ruby>に<ruby>伺<rt>うかが</rt></ruby>います。のちほど、<ruby>確認<rt>かくにん</rt></ruby>のメールをお<ruby>送<rt>おく</rt></ruby>りいたします。
+**Cuộc 1.** さくら：鈴木さん、打ち合わせは来週の木曜日、25日の10時でいかがでしょうか。  鈴木：25日は午前中、会議があるんです。2時からなら大丈夫です。 さくら：では、25日の14時に伺います。のちほど、確認のメールをお送りいたします。
 
-**Cuộc 2.** <ruby>岡田<rt>おかだ</rt></ruby>：<ruby>恐<rt>おそ</rt></ruby>れ<ruby>入<rt>い</rt></ruby>りますが、<ruby>金曜日<rt>きんようび</rt></ruby>の<ruby>打<rt>う</rt></ruby>ち<ruby>合<rt>あ</rt></ruby>わせを<ruby>月曜日<rt>げつようび</rt></ruby>に<ruby>変更<rt>へんこう</rt></ruby>していただけますでしょうか。 リン：<ruby>月曜日<rt>げつようび</rt></ruby>は<ruby>終日<rt>しゅうじつ</rt></ruby>、<ruby>出<rt>で</rt></ruby>ておりまして。<ruby>火曜日<rt>かようび</rt></ruby>の<ruby>15時<rt>じゅうごじ</rt></ruby>はいかがでしょうか。 <ruby>岡田<rt>おかだ</rt></ruby>：<ruby>火曜日<rt>かようび</rt></ruby>ですね。<ruby>上<rt>うえ</rt></ruby>の<ruby>者<rt>もの</rt></ruby>に<ruby>確認<rt>かくにん</rt></ruby>して、<ruby>今日中<rt>きょうじゅう</rt></ruby>にお<ruby>返事<rt>へんじ</rt></ruby>いたします。
+**Cuộc 2.** 岡田：恐れ入りますが、金曜日の打ち合わせを月曜日に変更していただけますでしょうか。 リン：月曜日は終日、出ておりまして。火曜日の15時はいかがでしょうか。  岡田：火曜日ですね。上の者に確認して、今日中にお返事いたします。
 
-**Cuộc 3.** <ruby>野田<rt>のだ</rt></ruby>：<ruby>18日<rt>じゅうはちにち</rt></ruby>のご<ruby>説明<rt>せつめい</rt></ruby>ですが、<ruby>何名<rt>なんめい</rt></ruby>でいらっしゃいますか。 <ruby>佐藤<rt>さとう</rt></ruby>：<ruby>二名<rt>にめい</rt></ruby>で<ruby>伺<rt>うかが</rt></ruby>う<ruby>予定<rt>よてい</rt></ruby>です。 <ruby>野田<rt>のだ</rt></ruby>：<ruby>実<rt>じつ</rt></ruby>は、<ruby>18日<rt>じゅうはちにち</rt></ruby>は<ruby>店<rt>みせ</rt></ruby>の<ruby>工事<rt>こうじ</rt></ruby>が<ruby>入<rt>はい</rt></ruby>るかもしれないんです。 <ruby>佐藤<rt>さとう</rt></ruby>：では、<ruby>仮<rt>かり</rt></ruby>に<ruby>25日<rt>にじゅうごにち</rt></ruby>の<ruby>同<rt>おな</rt></ruby>じ<ruby>時間<rt>じかん</rt></ruby>も<ruby>空<rt>あ</rt></ruby>けておきます。どちらになるか、いつごろお<ruby>分<rt>わ</rt></ruby>かりになりますか。 <ruby>野田<rt>のだ</rt></ruby>：<ruby>15日<rt>じゅうごにち</rt></ruby>までにはお<ruby>知<rt>し</rt></ruby>らせします。
+**Cuộc 3.** 野田：18日のご説明ですが、何名でいらっしゃいますか。  佐藤：二名で伺う予定です。  野田：実は、18日は店の工事が入るかもしれないんです。  佐藤：では、仮に25日の同じ時間も空けておきます。どちらになるか、いつごろお分かりになりますか。  野田：15日までにはお知らせします。
 
 </details>
 

@@ -133,11 +133,11 @@ Phòng bàn chuyện đổi giờ họp tuần: đang là 3 giờ chiều thứ 
 <details>
 <summary>Lời ba người (chỉ mở để cho máy đọc)</summary>
 
-**<ruby>中村<rt>なかむら</rt></ruby>さん:** <ruby>会議<rt>かいぎ</rt></ruby>の<ruby>時間<rt>じかん</rt></ruby>について、<ruby>意見<rt>いけん</rt></ruby>があります。<ruby>結論<rt>けつろん</rt></ruby>から<ruby>言<rt>い</rt></ruby>うと、<ruby>月曜日<rt>げつようび</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby>に<ruby>変<rt>か</rt></ruby>えたほうがいいと<ruby>思<rt>おも</rt></ruby>います。<ruby>先月<rt>せんげつ</rt></ruby>の<ruby>会議<rt>かいぎ</rt></ruby>は<ruby>4回<rt>よんかい</rt></ruby>ありましたが、そのうち<ruby>3回<rt>さんかい</rt></ruby>で、<ruby>決<rt>き</rt></ruby>まったことがその<ruby>週<rt>しゅう</rt></ruby>に<ruby>実行<rt>じっこう</rt></ruby>できませんでした。<ruby>水曜<rt>すいよう</rt></ruby>の<ruby>午後<rt>ごご</rt></ruby>に<ruby>決<rt>き</rt></ruby>めると、<ruby>残<rt>のこ</rt></ruby>りが<ruby>二日<rt>ふつか</rt></ruby>しかないことが<ruby>原因<rt>げんいん</rt></ruby>だと<ruby>考<rt>かんが</rt></ruby>えます。<ruby>朝<rt>あさ</rt></ruby>は<ruby>忙<rt>いそが</rt></ruby>しいという<ruby>意見<rt>いけん</rt></ruby>もあると<ruby>思<rt>おも</rt></ruby>いますが、<ruby>30分<rt>さんじゅっぷん</rt></ruby>にすれば<ruby>大丈夫<rt>だいじょうぶ</rt></ruby>ではないでしょうか。
+**中村さん:** 会議の時間について、意見があります。結論から言うと、月曜日の朝に変えたほうがいいと思います。先月の会議は4回ありましたが、そのうち3回で、決まったことがその週に実行できませんでした。水曜の午後に決めると、残りが二日しかないことが原因だと考えます。朝は忙しいという意見もあると思いますが、30分にすれば大丈夫ではないでしょうか。
 
-**アンナさん:** おっしゃる<ruby>通<rt>とお</rt></ruby>り、<ruby>二日<rt>ふつか</rt></ruby>では<ruby>短<rt>みじか</rt></ruby>いと<ruby>思<rt>おも</rt></ruby>います。ただ、<ruby>月曜<rt>げつよう</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby>はお<ruby>客様<rt>きゃくさま</rt></ruby>からの<ruby>電話<rt>でんわ</rt></ruby>が<ruby>一番<rt>いちばん</rt></ruby><ruby>多<rt>おお</rt></ruby>い<ruby>時間<rt>じかん</rt></ruby>です。<ruby>先週<rt>せんしゅう</rt></ruby>の<ruby>月曜<rt>げつよう</rt></ruby>は、<ruby>午前<rt>ごぜん</rt></ruby>だけで<ruby>12件<rt>じゅうにけん</rt></ruby>ありました。ですから、<ruby>朝<rt>あさ</rt></ruby>の<ruby>会議<rt>かいぎ</rt></ruby>には<ruby>賛成<rt>さんせい</rt></ruby>できません。<ruby>折衷案<rt>せっちゅうあん</rt></ruby>ですが、<ruby>火曜日<rt>かようび</rt></ruby>の<ruby>午後<rt>ごご</rt></ruby>はどうでしょうか。
+**アンナさん:** おっしゃる通り、二日では短いと思います。ただ、月曜の朝はお客様からの電話が一番多い時間です。先週の月曜は、午前だけで12件ありました。ですから、朝の会議には賛成できません。折衷案ですが、火曜日の午後はどうでしょうか。
 
-**<ruby>佐藤<rt>さとう</rt></ruby>さん:** <ruby>二人<rt>ふたり</rt></ruby>とも<ruby>数字<rt>すうじ</rt></ruby>があるので、<ruby>分<rt>わ</rt></ruby>かりやすいです。お<ruby>客様<rt>きゃくさま</rt></ruby>の<ruby>電話<rt>でんわ</rt></ruby>は<ruby>大事<rt>だいじ</rt></ruby>ですから、<ruby>月曜<rt>げつよう</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby>は<ruby>避<rt>さ</rt></ruby>けましょう。まず<ruby>一<rt>いっ</rt></ruby>か<ruby>月<rt>げつ</rt></ruby>、<ruby>火曜<rt>かよう</rt></ruby>の<ruby>午後<rt>ごご</rt></ruby>で<ruby>試<rt>ため</rt></ruby>します。<ruby>実行<rt>じっこう</rt></ruby>できた<ruby>件数<rt>けんすう</rt></ruby>を<ruby>数<rt>かぞ</rt></ruby>えて、<ruby>来月<rt>らいげつ</rt></ruby>もう<ruby>一度<rt>いちど</rt></ruby><ruby>話<rt>はな</rt></ruby>し<ruby>合<rt>あ</rt></ruby>いましょう。
+**佐藤さん:** 二人とも数字があるので、分かりやすいです。お客様の電話は大事ですから、月曜の朝は避けましょう。まず一か月、火曜の午後で試します。実行できた件数を数えて、来月もう一度話し合いましょう。
 
 </details>
 

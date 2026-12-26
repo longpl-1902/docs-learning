@@ -212,11 +212,11 @@ Sáng thứ Năm, mùng 5 tháng 11. Mai là buổi giới thiệu ở Midori. B
 <details>
 <summary>Lời ba người (chỉ mở để cho máy đọc)</summary>
 
-**<ruby>田中<rt>たなか</rt></ruby>さん:** おはようございます。<ruby>田中<rt>たなか</rt></ruby>です。<ruby>最終<rt>さいしゅう</rt></ruby>テストで<ruby>見<rt>み</rt></ruby>つかった<ruby>誤<rt>あやま</rt></ruby>り<ruby>7件<rt>ななけん</rt></ruby>のうち、<ruby>昨日<rt>きのう</rt></ruby>までに<ruby>6件<rt>ろっけん</rt></ruby>を<ruby>直<rt>なお</rt></ruby>しました。<ruby>残<rt>のこ</rt></ruby>りの<ruby>1件<rt>いっけん</rt></ruby>は、<ruby>古<rt>ふる</rt></ruby>いスマホだけで<ruby>起<rt>お</rt></ruby>こる<ruby>誤<rt>あやま</rt></ruby>りです。<ruby>原因<rt>げんいん</rt></ruby>は<ruby>昨日<rt>きのう</rt></ruby>の<ruby>夕方<rt>ゆうがた</rt></ruby>に<ruby>分<rt>わ</rt></ruby>かって、<ruby>直<rt>なお</rt></ruby>してはみたんですが、まだ<ruby>古<rt>ふる</rt></ruby>いスマホで<ruby>確認<rt>かくにん</rt></ruby>できていません。<ruby>今日<rt>きょう</rt></ruby>は<ruby>予備日<rt>よびび</rt></ruby>ですので、<ruby>午前中<rt>ごぜんちゅう</rt></ruby>に、<ruby>中村<rt>なかむら</rt></ruby>さんが<ruby>総務部<rt>そうむぶ</rt></ruby>から<ruby>借<rt>か</rt></ruby>りている<ruby>端末<rt>たんまつ</rt></ruby>を<ruby>使<rt>つか</rt></ruby>わせてもらいます。<ruby>正午<rt>しょうご</rt></ruby>までに<ruby>終<rt>お</rt></ruby>わらなければ、すぐにご<ruby>相談<rt>そうだん</rt></ruby>します。
+**田中さん:** おはようございます。田中です。最終テストで見つかった誤り7件のうち、昨日までに6件を直しました。残りの1件は、古いスマホだけで起こる誤りです。原因は昨日の夕方に分かって、直してはみたんですが、まだ古いスマホで確認できていません。今日は予備日ですので、午前中に、中村さんが総務部から借りている端末を使わせてもらいます。正午までに終わらなければ、すぐにご相談します。
 
-**アンナさん:** おはようございます。<ruby>説明書<rt>せつめいしょ</rt></ruby>は、<ruby>月曜日<rt>げつようび</rt></ruby>に40ページ<ruby>全部<rt>ぜんぶ</rt></ruby>が<ruby>仕上<rt>しあ</rt></ruby>がって、<ruby>昨日<rt>きのう</rt></ruby>、<ruby>15部<rt>じゅうごぶ</rt></ruby><ruby>印刷<rt>いんさつ</rt></ruby>しました。ただ、<ruby>今朝<rt>けさ</rt></ruby>、<ruby>鈴木<rt>すずき</rt></ruby>さんからメールがありまして、<ruby>参加者<rt>さんかしゃ</rt></ruby>が<ruby>12名<rt>じゅうにめい</rt></ruby>から<ruby>18名<rt>じゅうはちめい</rt></ruby>に<ruby>増<rt>ふ</rt></ruby>えるそうです。<ruby>追加<rt>ついか</rt></ruby>で<ruby>印刷<rt>いんさつ</rt></ruby>したいのですが、<ruby>午後<rt>ごご</rt></ruby>は<ruby>印刷機<rt>いんさつき</rt></ruby>の<ruby>点検<rt>てんけん</rt></ruby>があります。<ruby>何部<rt>なんぶ</rt></ruby><ruby>追加<rt>ついか</rt></ruby>するか、<ruby>今<rt>いま</rt></ruby><ruby>決<rt>き</rt></ruby>めていただけますか。
+**アンナさん:** おはようございます。説明書は、月曜日に40ページ全部が仕上がって、昨日、15部印刷しました。ただ、今朝、鈴木さんからメールがありまして、参加者が12名から18名に増えるそうです。追加で印刷したいのですが、午後は印刷機の点検があります。何部追加するか、今決めていただけますか。
 
-**<ruby>中村<rt>なかむら</rt></ruby>さん:** <ruby>中村<rt>なかむら</rt></ruby>です。<ruby>勤務表<rt>きんむひょう</rt></ruby>の<ruby>問<rt>と</rt></ruby>い<ruby>合<rt>あ</rt></ruby>わせは、<ruby>先週<rt>せんしゅう</rt></ruby>の<ruby>52件<rt>ごじゅうにけん</rt></ruby>から、<ruby>今週<rt>こんしゅう</rt></ruby>はここまで<ruby>20件<rt>にじゅっけん</rt></ruby>に<ruby>減<rt>へ</rt></ruby>っています。よくある<ruby>質問<rt>しつもん</rt></ruby>を<ruby>一枚<rt>いちまい</rt></ruby>にまとめて<ruby>配<rt>くば</rt></ruby>ったのが<ruby>良<rt>よ</rt></ruby>かったようです。<ruby>私<rt>わたし</rt></ruby>のほうは<ruby>落<rt>お</rt></ruby>ち<ruby>着<rt>つ</rt></ruby>いていますので、<ruby>午後<rt>ごご</rt></ruby>でしたら、<ruby>何<rt>なん</rt></ruby>でも<ruby>手伝<rt>てつだ</rt></ruby>えます。
+**中村さん:** 中村です。勤務表の問い合わせは、先週の52件から、今週はここまで20件に減っています。よくある質問を一枚にまとめて配ったのが良かったようです。私のほうは落ち着いていますので、午後でしたら、何でも手伝えます。
 
 </details>
 
