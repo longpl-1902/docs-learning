@@ -1,7 +1,7 @@
 # Tuần 166. Tuần gom: nghe chỉ dẫn 3 phút, ghi đủ các bước
 
 <!-- nav -->
-[Mục lục khóa](../README.md) · [Chặng 33](README.md) · [← Tuần 165](../chang-33/tuan-165.md) · [Tuần 167 →](../chang-34/tuan-167.md)
+[Mục lục khóa](../README.md) · [Chặng 33](README.md) · [← Tuần 165](../chang-33/tuan-165.md)
 
 **Cuối tuần bạn làm được:** Nghe chỉ dẫn 3 phút, ghi đủ các bước, lưu ý và hỏi lại chỗ thiếu.
 
@@ -578,4 +578,4 @@ Một người ghi được 7 bước (23), sai một con số (19), ghi đượ
 ---
 
 <!-- nav -->
-[Mục lục khóa](../README.md) · [Chặng 33](README.md) · [← Tuần 165](../chang-33/tuan-165.md) · [Tuần 167 →](../chang-34/tuan-167.md)
+[Mục lục khóa](../README.md) · [Chặng 33](README.md) · [← Tuần 165](../chang-33/tuan-165.md)
